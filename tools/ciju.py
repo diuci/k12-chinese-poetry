@@ -13,6 +13,7 @@
 """
 
 import argparse
+import copy
 import datetime
 import hashlib
 import json
@@ -20,6 +21,7 @@ import posixpath
 import re
 import sys
 import tempfile
+import unicodedata
 import zipfile
 from collections import Counter
 from pathlib import Path
@@ -32,10 +34,12 @@ DEFAULT_XLSX = CIJU_DIR / 'archive' / '词句数据.xlsx'
 JSON_PATH = DATA_DIR / 'ciju.json'
 SUMS_PATH = DATA_DIR / 'ciju-checksums.json'
 REPORT_PATH = DATA_DIR / 'ciju-migration.json'
+DEDUPE_RULES_PATH = CIJU_DIR / 'dedupe-rules.json'
+DEDUPE_REPORT_PATH = DATA_DIR / 'ciju-dedupe.json'
 SOURCE_NAME = '词句数据.xlsx'
 SOURCE_SHA256 = 'd948dc3a5ba79d2007b36892391251d1c056236c82e4238c412bc1a756994b33'
 SOURCE_FINGERPRINT = '5811cbd6287af15c'
-CONTENT_VERSION = 'ciju-md-v1'
+CONTENT_VERSION = 'ciju-md-v2-dedupe'
 SCHEMA_VERSION = 1
 
 EXPECTED = {
@@ -46,6 +50,15 @@ EXPECTED_COMPOSITION = {'classic': 6069, 'modern': 4113, 'world': 1210}
 EXPECTED_QUALITY = {
     'noTranslation': 75, 'noNote': 0, 'noScene': 0,
     'noWork': 3583, 'worldNoOriginal': 217, 'thinScenes20': 17,
+}
+EXPECTED_DEDUPED = {
+    'pieces': 11340, 'scenes': 272, 'moods': 122, 'places': 178,
+    'authors': 1114, 'works': 3049, 'authorProfiles': 492, 'groups': 12,
+}
+EXPECTED_DEDUPED_COMPOSITION = {'classic': 6028, 'modern': 4105, 'world': 1207}
+EXPECTED_DEDUPED_QUALITY = {
+    'noTranslation': 64, 'noNote': 0, 'noScene': 0,
+    'noWork': 3582, 'worldNoOriginal': 215, 'thinScenes20': 17,
 }
 
 # 与 ciju-site/build/util.mjs 的归一口径一致；复制后迁移工具不依赖站点仓。
@@ -186,6 +199,134 @@ def js_hash(value):
 
 def norm_text(value):
     return STRIP_PUNCT_RE.sub('', str(value or ''))
+
+
+def dedupe_key(value):
+    return STRIP_PUNCT_RE.sub('', unicodedata.normalize('NFKC', str(value or '')).casefold())
+
+
+def load_dedupe_rules():
+    if not DEDUPE_RULES_PATH.exists():
+        return {'version': 1, 'merge': [], 'tagMerge': [], 'recommendationExclude': []}
+    try:
+        rules = json.loads(DEDUPE_RULES_PATH.read_text(encoding='utf-8'))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise CijuError('去重规则无法读取：' + str(exc)) from exc
+    if not isinstance(rules, dict) or rules.get('version') != 1:
+        raise CijuError('ciju/dedupe-rules.json：version 必须为 1')
+    for key in ['merge', 'tagMerge', 'recommendationExclude']:
+        if not isinstance(rules.get(key, []), list):
+            raise CijuError('ciju/dedupe-rules.json：' + key + ' 必须是数组')
+    return rules
+
+
+def piece_variant(piece, reason):
+    keys = ['id', 'text', 'author', 'work', 'era', 'translation', 'note', 'original', 'source']
+    return {'reason': reason, **{key: copy.deepcopy(piece.get(key)) for key in keys}}
+
+
+def merge_piece(primary, alias, reason):
+    for field in ['scenes', 'moods', 'places']:
+        values = list(primary.get(field) or [])
+        for value in alias.get(field) or []:
+            if value not in values:
+                values.append(value)
+        primary[field] = values
+    primary.setdefault('variants', []).append(piece_variant(alias, reason))
+    primary.setdefault('merged_sources', []).append(copy.deepcopy(alias.get('source')))
+
+
+def apply_dedupe(model):
+    rules = load_dedupe_rules()
+    before = {kind: len(model[kind]) for kind in ['pieces', 'groups', 'scenes', 'moods', 'places', 'works', 'authorProfiles']}
+    audit = {'schemaVersion': 1, 'rulesVersion': rules.get('version'), 'before': before,
+             'merges': [], 'containment': [], 'tagMerges': [], 'recommendationExcluded': []}
+
+    for rule in rules.get('tagMerge', []):
+        kind = rule.get('kind')
+        if kind not in ['scenes', 'moods', 'places']:
+            raise CijuError('去重规则 tagMerge.kind 无效：' + repr(kind))
+        index = {record['id']: record for record in model[kind]}
+        primary = index.get(rule.get('primary'))
+        if not primary:
+            raise CijuError('去重规则找不到主标签：' + str(rule.get('primary')))
+        removed = []
+        for alias_id in rule.get('aliases', []):
+            alias = index.get(alias_id)
+            if not alias:
+                raise CijuError('去重规则找不到别名标签：' + alias_id)
+            primary.setdefault('aliases', [])
+            if alias_id not in primary['aliases']:
+                primary['aliases'].append(alias_id)
+            primary.setdefault('merged_sources', []).append(copy.deepcopy(alias.get('source')))
+            removed.append(alias_id)
+        removed_set = set(removed)
+        model[kind] = [record for record in model[kind] if record['id'] not in removed_set]
+        field = {'scenes': 'scenes', 'moods': 'moods', 'places': 'places'}[kind]
+        for piece in model['pieces']:
+            values = list(piece.get(field) or [])
+            merged = []
+            for value in values:
+                merged.append(primary['id'] if value in removed_set else value)
+            piece[field] = list(dict.fromkeys(merged))
+        audit['tagMerges'].append({'kind': kind, 'primary': primary['id'], 'aliases': removed,
+                                   'reason': rule.get('reason', '')})
+
+    pieces = {piece['id']: piece for piece in model['pieces']}
+    for rule in rules.get('merge', []):
+        primary = pieces.get(rule.get('primary'))
+        if not primary:
+            raise CijuError('去重规则找不到主词句：' + str(rule.get('primary')))
+        for alias_id in rule.get('aliases', []):
+            alias = pieces.get(alias_id)
+            if not alias:
+                raise CijuError('去重规则找不到重复词句：' + alias_id)
+            reason = rule.get('reason', '人工确认的近似重复')
+            merge_piece(primary, alias, reason)
+            del pieces[alias_id]
+            audit['merges'].append({'primary': primary['id'], 'alias': alias_id, 'reason': reason})
+
+    groups = {}
+    for piece in pieces.values():
+        if not piece.get('work'):
+            continue
+        groups.setdefault((piece.get('author'), piece.get('work')), []).append(piece)
+    removed_ids = set()
+    for (author, work), group in groups.items():
+        keyed = [(piece, dedupe_key(piece.get('text'))) for piece in group]
+        keepers = [(piece, key) for piece, key in keyed if not any(
+            other_key != key and len(other_key) >= 4 and other_key in key
+            for _, other_key in keyed
+        )]
+        if not keepers:
+            continue
+        for piece, key in keyed:
+            if any(piece['id'] == keeper['id'] for keeper, _ in keepers):
+                continue
+            targets = [(keeper, keeper_key) for keeper, keeper_key in keepers if keeper_key in key]
+            if not targets:
+                continue
+            reason = '同作者同作品的节选与扩写，保留短句主条'
+            for keeper, _ in targets:
+                merge_piece(keeper, piece, reason)
+            removed_ids.add(piece['id'])
+            audit['containment'].append({'primary': [keeper['id'] for keeper, _ in targets],
+                                         'alias': piece['id'], 'author': author, 'work': work,
+                                         'reason': reason})
+    for piece_id in removed_ids:
+        del pieces[piece_id]
+
+    for rule in rules.get('recommendationExclude', []):
+        piece = pieces.get(rule.get('id'))
+        if not piece:
+            raise CijuError('推荐排除规则找不到词句：' + str(rule.get('id')))
+        piece['recommendationEligible'] = False
+        audit['recommendationExcluded'].append({'id': piece['id'], 'reason': rule.get('reason', '')})
+
+    model['pieces'] = sorted(pieces.values(), key=lambda piece: (piece.get('source', {}).get('row', 0), piece['id']))
+    audit['after'] = {kind: len(model[kind]) for kind in before}
+    audit['removedPieces'] = before['pieces'] - len(model['pieces'])
+    return audit
 
 
 def char_len(value):
@@ -624,6 +765,8 @@ def load_markdown():
     extra = sorted(all_md - recognized)
     if extra:
         raise CijuError('ciju/ 有未登记 Markdown：' + '、'.join(extra[:10]))
+    if DEDUPE_RULES_PATH.exists():
+        source_hashes[DEDUPE_RULES_PATH.relative_to(ROOT).as_posix()] = hashlib.sha256(DEDUPE_RULES_PATH.read_bytes()).hexdigest()
     return model, source_hashes
 
 
@@ -659,10 +802,13 @@ def rights_errors(piece, profiles_by_name, this_year):
     return [ident + '：暂不支持直接套用 license=' + repr(license_value) + '，请补 rights 状态与证据']
 
 
-def validate_model(model, this_year=None):
+def validate_model(model, this_year=None, deduped=False):
     this_year = this_year or datetime.date.today().year
+    expected_counts = EXPECTED_DEDUPED if deduped else EXPECTED
+    expected_composition = EXPECTED_DEDUPED_COMPOSITION if deduped else EXPECTED_COMPOSITION
+    expected_quality = EXPECTED_DEDUPED_QUALITY if deduped else EXPECTED_QUALITY
     errors, warnings = [], []
-    for kind, expected in EXPECTED.items():
+    for kind, expected in expected_counts.items():
         if kind == 'authors':
             continue  # 作者数由 pieces 的归一 slug 派生，下面单独核验。
         actual = len(model[kind])
@@ -731,7 +877,7 @@ def validate_model(model, this_year=None):
         if group and scene.get('group_name') != group.get('name'):
             errors.append('场景 ' + str(scene.get('id')) + '：大类名与大辞典不一致')
     composition = Counter(origin_of(p.get('original'), p.get('era')) for p in model['pieces'])
-    if dict(composition) != EXPECTED_COMPOSITION:
+    if dict(composition) != expected_composition:
         errors.append('来源构成与定稿不一致：' + repr(dict(composition)))
     authors = {}
     for piece in model['pieces']:
@@ -741,9 +887,9 @@ def validate_model(model, this_year=None):
                              'era': era_of(piece['author'], origin_of(piece.get('original'), piece.get('era')), piece.get('era')),
                              'folk': piece['author'] in FOLK_TYPES}
         authors[slug]['count'] += 1
-    if len(authors) != EXPECTED['authors']:
-        errors.append('作者计数 %d，定稿基线要求 %d' % (len(authors), EXPECTED['authors']))
-    if len({w.get('name') for w in model['works']}) != EXPECTED['works']:
+    if len(authors) != expected_counts['authors']:
+        errors.append('作者计数 %d，定稿基线要求 %d' % (len(authors), expected_counts['authors']))
+    if len({w.get('name') for w in model['works']}) != expected_counts['works']:
         errors.append('作品元数据名称计数与定稿不一致')
     scene_uses = Counter(s for p in model['pieces'] for s in p.get('scenes', []))
     quality = {
@@ -754,7 +900,7 @@ def validate_model(model, this_year=None):
         'worldNoOriginal': sum(origin_of(p.get('original'), p.get('era')) == 'world' and not p.get('original') for p in model['pieces']),
         'thinScenes20': sum(scene_uses[s['id']] < 20 for s in model['scenes']),
     }
-    if quality != EXPECTED_QUALITY:
+    if quality != expected_quality:
         errors.append('质量指标与定稿不一致：' + repr(quality))
     unverified = sum(p.get('license') is None for p in model['pieces'])
     if unverified:
@@ -770,7 +916,7 @@ def canonical_json(value):
 def build_payload(model, stats):
     core = {kind: model[kind] for kind in ['pieces', 'groups', 'scenes', 'moods', 'places', 'works', 'authorProfiles']}
     fingerprint = hashlib.sha256(canonical_json(core).encode('utf-8')).hexdigest()[:16]
-    counts = {kind: len(model[kind]) for kind in EXPECTED if kind != 'authors'}
+    counts = {kind: len(model[kind]) for kind in ['pieces', 'groups', 'scenes', 'moods', 'places', 'works', 'authorProfiles']}
     counts['authors'] = len(stats['authors'])
     quality = dict(stats['quality'])
     quality['rightsUnverified'] = stats['rightsUnverified']
@@ -798,8 +944,10 @@ def migration_report(model, stats):
     return {
         'schemaVersion': SCHEMA_VERSION,
         'source': {'workbook': SOURCE_NAME, 'sha256': SOURCE_SHA256, 'fingerprint': SOURCE_FINGERPRINT,
-                   'sheetRows': {k: len(model[k]) for k in ['pieces', 'groups', 'scenes', 'moods', 'places', 'works', 'authorProfiles']}},
-        'baseline': {'counts': EXPECTED, 'composition': EXPECTED_COMPOSITION, 'quality': EXPECTED_QUALITY},
+                   'sheetRows': {k: EXPECTED[k] for k in ['pieces', 'groups', 'scenes', 'moods', 'places', 'works', 'authorProfiles']}},
+        'baseline': {'counts': EXPECTED, 'composition': EXPECTED_COMPOSITION, 'quality': EXPECTED_QUALITY,
+                     'dedupedCounts': EXPECTED_DEDUPED, 'dedupedComposition': EXPECTED_DEDUPED_COMPOSITION,
+                     'dedupedQuality': EXPECTED_DEDUPED_QUALITY},
         'mappings': {
             'pieces': {'id': 'normalized-text djb2 UTF-16 hash', 'text': '正文', 'author': '作者（沿用源站别名/佚名归类）',
                        'work': '作品', 'era': '年代国别', 'translation': '白话', 'note': '怎么用',
@@ -890,7 +1038,8 @@ def migrate(source):
             raise CijuError('迁移期间出现同名文件，拒绝覆盖：' + rel) from exc
     # 构建必须从刚落盘的 Markdown 读取，而不是复用 Excel 模型。
     markdown_model, source_hashes = load_markdown()
-    errors, warnings, stats = validate_model(markdown_model)
+    dedupe_audit = apply_dedupe(markdown_model)
+    errors, warnings, stats = validate_model(markdown_model, deduped=True)
     if errors:
         raise CijuError('Markdown 构建校验失败：\n  - ' + '\n  - '.join(errors[:30]))
     payload = build_payload(markdown_model, stats)
@@ -898,6 +1047,7 @@ def migrate(source):
     write_generated(JSON_PATH, json_blob(payload))
     write_generated(SUMS_PATH, json_blob(checksums))
     write_generated(REPORT_PATH, json_blob(migration_report(markdown_model, stats), newline=True))
+    write_generated(DEDUPE_REPORT_PATH, json_blob(dedupe_audit, newline=True))
     print('[ciju] migrate: created=%d verifiedExisting=%d' % (created, len(existing)))
     for warning in warnings:
         print('[ciju] WARN ' + warning)
@@ -906,7 +1056,8 @@ def migrate(source):
 
 def build(check_only):
     model, source_hashes = load_markdown()
-    errors, warnings, stats = validate_model(model)
+    dedupe_audit = apply_dedupe(model)
+    errors, warnings, stats = validate_model(model, deduped=True)
     if errors:
         raise CijuError('ciju 校验失败：\n  - ' + '\n  - '.join(errors[:50]))
     payload = build_payload(model, stats)
@@ -928,13 +1079,19 @@ def build(check_only):
                     problems.append('data/ciju-migration.json 与定稿源/基线不一致')
             except (OSError, json.JSONDecodeError) as exc:
                 problems.append('data/ciju-migration.json 无法读取：' + str(exc))
+        if not DEDUPE_REPORT_PATH.exists():
+            problems.append('data/ciju-dedupe.json 不存在')
+        elif DEDUPE_REPORT_PATH.read_bytes() != json_blob(dedupe_audit, newline=True).encode('utf-8'):
+            problems.append('data/ciju-dedupe.json 与当场去重结果不一致')
         if problems:
             raise CijuError('--check 失败：\n  - ' + '\n  - '.join(problems))
         print('[ciju] --check：派生产物与 Markdown 逐字节一致，未写入')
     else:
         write_generated(JSON_PATH, payload_blob)
         write_generated(SUMS_PATH, sums_blob)
-        print('[ciju] build: Markdown → data/ciju.json + data/ciju-checksums.json')
+        write_generated(REPORT_PATH, json_blob(migration_report(model, stats), newline=True))
+        write_generated(DEDUPE_REPORT_PATH, json_blob(dedupe_audit, newline=True))
+        print('[ciju] build: Markdown → data/ciju.json + data/ciju-checksums.json + data/ciju-dedupe.json')
     for warning in warnings:
         print('[ciju] WARN ' + warning)
     output_status(payload, checksums)
@@ -1009,7 +1166,48 @@ def selftest():
         finally:
             CIJU_DIR = original_dir
 
-    print('[ciju] --selftest 通过（%d 项：哈希、归一、frontmatter、权利分流、OOXML、迁移防覆盖）' % tried)
+    with tempfile.TemporaryDirectory() as temp:
+        rules_path = Path(temp) / 'dedupe-rules.json'
+        rules_path.write_text(json.dumps({
+            'version': 1,
+            'merge': [{'primary': 'short', 'aliases': ['near'], 'reason': '测试近似重复'}],
+            'tagMerge': [{'kind': 'moods', 'primary': 'calm', 'aliases': ['quiet'], 'reason': '测试同义心情'}],
+            'recommendationExclude': [{'id': 'short', 'reason': '测试推荐降权'}]
+        }, ensure_ascii=False), encoding='utf-8')
+        old_rules = DEDUPE_RULES_PATH
+        try:
+            globals()['DEDUPE_RULES_PATH'] = rules_path
+            fixture = {
+                'pieces': [
+                    {'id': 'short', 'text': '此心安处是吾乡。', 'author': '苏轼', 'work': '定风波', 'era': '宋',
+                     'translation': None, 'note': None, 'original': None, 'scenes': [], 'moods': ['quiet'], 'places': [],
+                     'source': {'workbook': SOURCE_NAME, 'sheet': '词句', 'row': 1}, 'license': None,
+                     'rights': {'text': 'unverified', 'translation': 'unverified', 'note': 'unverified', 'original': 'unverified'}},
+                    {'id': 'long', 'text': '试问岭南应不好，却道：此心安处是吾乡。', 'author': '苏轼', 'work': '定风波', 'era': '宋',
+                     'translation': None, 'note': None, 'original': None, 'scenes': [], 'moods': [], 'places': [],
+                     'source': {'workbook': SOURCE_NAME, 'sheet': '词句', 'row': 2}, 'license': None,
+                     'rights': {'text': 'unverified', 'translation': 'unverified', 'note': 'unverified', 'original': 'unverified'}},
+                    {'id': 'near', 'text': '此心安处是吾家。', 'author': '苏轼', 'work': '定风波', 'era': '宋',
+                     'translation': None, 'note': None, 'original': None, 'scenes': [], 'moods': [], 'places': [],
+                     'source': {'workbook': SOURCE_NAME, 'sheet': '词句', 'row': 3}, 'license': None,
+                     'rights': {'text': 'unverified', 'translation': 'unverified', 'note': 'unverified', 'original': 'unverified'}}
+                ],
+                'moods': [
+                    {'id': 'calm', 'name': '平静', 'source': {'workbook': SOURCE_NAME, 'sheet': '心情', 'row': 1}},
+                    {'id': 'quiet', 'name': '安静', 'source': {'workbook': SOURCE_NAME, 'sheet': '心情', 'row': 2}}
+                ],
+                'groups': [], 'scenes': [], 'places': [], 'works': [], 'authorProfiles': []
+            }
+            audit = apply_dedupe(fixture)
+            must(len(fixture['pieces']) == 1 and len(fixture['moods']) == 1, '去重后主条/标签数量错误')
+            must(fixture['pieces'][0]['moods'] == ['calm'], '同义心情引用未合并')
+            must(len(fixture['pieces'][0].get('variants', [])) == 2, '节选与近似重复变体未保留')
+            must(fixture['pieces'][0].get('recommendationEligible') is False, '推荐降权未生效')
+            must(audit['removedPieces'] == 2, '去重审计数量不一致')
+        finally:
+            globals()['DEDUPE_RULES_PATH'] = old_rules
+
+    print('[ciju] --selftest 通过（%d 项：哈希、归一、frontmatter、权利分流、OOXML、迁移防覆盖、去重审计）' % tried)
 
 
 def main():

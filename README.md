@@ -20,7 +20,7 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 | 内容 | 真源 | 派生数据 | 消费者 |
 |---|---|---|---|
 | 古诗文 313 篇 | `poems/**/*.md` | `data/poems.json` | 学古诗、连词、汉兜、主站导读 |
-| 好词好句 11,392 条 | `ciju/**/*.md` | `data/ciju.json` | 好词好句站 |
+| 好词好句 11,340 条（去重后） | `ciju/**/*.md` | `data/ciju.json` | 好词好句站 |
 | 字谜 98 篇 | `riddles/**/*.md` | `data/riddles/riddles.json` | 猜谜站 |
 | 汉兜词库 | `lexicon/*.md` | `data/lexicon.json` | 汉兜站 |
 

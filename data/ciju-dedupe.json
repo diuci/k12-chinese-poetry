@@ -1,0 +1,504 @@
+{
+  "after": {
+    "authorProfiles": 492,
+    "groups": 12,
+    "moods": 122,
+    "pieces": 11340,
+    "places": 178,
+    "scenes": 272,
+    "works": 3049
+  },
+  "before": {
+    "authorProfiles": 492,
+    "groups": 12,
+    "moods": 123,
+    "pieces": 11392,
+    "places": 178,
+    "scenes": 272,
+    "works": 3049
+  },
+  "containment": [
+    {
+      "alias": "pzl46x",
+      "author": "洪应明",
+      "primary": [
+        "yzz807"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "菜根谭"
+    },
+    {
+      "alias": "11ejtag",
+      "author": "车万育",
+      "primary": [
+        "lzflk3"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "声律启蒙"
+    },
+    {
+      "alias": "rohvqa",
+      "author": "车万育",
+      "primary": [
+        "ae0ss0"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "声律启蒙"
+    },
+    {
+      "alias": "qdz5m",
+      "author": "汪国真",
+      "primary": [
+        "aohjsp"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "只要明天还在"
+    },
+    {
+      "alias": "18jh809",
+      "author": "曹雪芹",
+      "primary": [
+        "19alemj"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "红楼梦"
+    },
+    {
+      "alias": "11vub77",
+      "author": "莎士比亚",
+      "primary": [
+        "125qyxs"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "仲夏夜之梦"
+    },
+    {
+      "alias": "1249s3z",
+      "author": "寒山",
+      "primary": [
+        "5onhvl"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "寒山诗"
+    },
+    {
+      "alias": "1ixjax3",
+      "author": "苏轼",
+      "primary": [
+        "16ua7o4"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "赤壁赋"
+    },
+    {
+      "alias": "12yi5x1",
+      "author": "周作人",
+      "primary": [
+        "1mi6ynx"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "喝茶"
+    },
+    {
+      "alias": "16t5v9e",
+      "author": "王永彬",
+      "primary": [
+        "8h1878"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "围炉夜话"
+    },
+    {
+      "alias": "13ushgm",
+      "author": "朱熹",
+      "primary": [
+        "13ei8ro"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "观书有感"
+    },
+    {
+      "alias": "ssmyhy",
+      "author": "袁枚",
+      "primary": [
+        "13kfvzy",
+        "1jycn59"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "苔"
+    },
+    {
+      "alias": "14v2tii",
+      "author": "惠特曼",
+      "primary": [
+        "c7q49j"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "草叶集"
+    },
+    {
+      "alias": "13tzwu6",
+      "author": "陈继儒",
+      "primary": [
+        "qkdfzl"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "小窗幽记"
+    },
+    {
+      "alias": "1l4fmcd",
+      "author": "程登吉",
+      "primary": [
+        "63e5ba"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "幼学琼林"
+    },
+    {
+      "alias": "1ev58hl",
+      "author": "汪洙",
+      "primary": [
+        "6pbf4b"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "神童诗"
+    },
+    {
+      "alias": "15oxizx",
+      "author": "王维",
+      "primary": [
+        "82xv7x"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "送元二使安西"
+    },
+    {
+      "alias": "v3u4ye",
+      "author": "梁启超",
+      "primary": [
+        "15t6ka1"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "少年中国说"
+    },
+    {
+      "alias": "6jld6t",
+      "author": "诸葛亮",
+      "primary": [
+        "15wyf0y"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "出师表"
+    },
+    {
+      "alias": "1jfldhl",
+      "author": "老子",
+      "primary": [
+        "1hf4pet"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "道德经"
+    },
+    {
+      "alias": "378u6x",
+      "author": "医典",
+      "primary": [
+        "3v8b3x"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "黄帝内经·素问"
+    },
+    {
+      "alias": "17cqdu0",
+      "author": "罗大经",
+      "primary": [
+        "1xdqw9i"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "鹤林玉露"
+    },
+    {
+      "alias": "8yoaj9",
+      "author": "王羲之",
+      "primary": [
+        "1v26ro9"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "兰亭集序"
+    },
+    {
+      "alias": "ficklh",
+      "author": "王羲之",
+      "primary": [
+        "kg1oyq"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "兰亭集序"
+    },
+    {
+      "alias": "18rq9p5",
+      "author": "佛经",
+      "primary": [
+        "x7if60"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "楞严经"
+    },
+    {
+      "alias": "qb97yp",
+      "author": "杜甫",
+      "primary": [
+        "a28fj8"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "春夜喜雨"
+    },
+    {
+      "alias": "1s6sk03",
+      "author": "郑燮",
+      "primary": [
+        "1c35ha4",
+        "1r4fx3g"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "竹石"
+    },
+    {
+      "alias": "1sueutq",
+      "author": "王国维",
+      "primary": [
+        "y2ksp1"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "人间词话"
+    },
+    {
+      "alias": "1od35yn",
+      "author": "曹操",
+      "primary": [
+        "gvwjw"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "短歌行"
+    },
+    {
+      "alias": "1njvfip",
+      "author": "袁枚",
+      "primary": [
+        "1de64d1",
+        "qt07nl"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "所见"
+    },
+    {
+      "alias": "1mu0dg3",
+      "author": "苏轼",
+      "primary": [
+        "1f9qu6f"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "定风波·南海归赠王定国侍人寓娘"
+    },
+    {
+      "alias": "38ft5k",
+      "author": "苏轼",
+      "primary": [
+        "1f9qu6f"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "定风波·南海归赠王定国侍人寓娘"
+    },
+    {
+      "alias": "1flapqb",
+      "author": "张潮",
+      "primary": [
+        "tp34bh"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "幽梦影"
+    },
+    {
+      "alias": "1v4jpfp",
+      "author": "林语堂",
+      "primary": [
+        "3pcvzt"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "生活的艺术"
+    },
+    {
+      "alias": "taac8x",
+      "author": "王维",
+      "primary": [
+        "1k21u0p"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "鹿柴"
+    },
+    {
+      "alias": "pr75dl",
+      "author": "韩愈",
+      "primary": [
+        "henz3m"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "师说"
+    },
+    {
+      "alias": "1kxuevt",
+      "author": "查慎行",
+      "primary": [
+        "k2quuk",
+        "mc96ya"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "舟夜书所见"
+    },
+    {
+      "alias": "1xj2zs7",
+      "author": "吴兢",
+      "primary": [
+        "1lf72eh"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "贞观政要"
+    },
+    {
+      "alias": "1np0m9",
+      "author": "苏轼",
+      "primary": [
+        "1m5ynmb"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "和子由渑池怀旧"
+    },
+    {
+      "alias": "kx78jd",
+      "author": "赵翼",
+      "primary": [
+        "1pzoa2w",
+        "wo4mnq"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "论诗五首·其二"
+    },
+    {
+      "alias": "1z0djxq",
+      "author": "纳兰性德",
+      "primary": [
+        "1tdxjm5"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "浣溪沙·谁念西风独自凉"
+    },
+    {
+      "alias": "1smmj1d",
+      "author": "德诚",
+      "primary": [
+        "8bcbp"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "拨棹歌"
+    },
+    {
+      "alias": "btak42",
+      "author": "王勃",
+      "primary": [
+        "1vo9cyj"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "送杜少府之任蜀州"
+    },
+    {
+      "alias": "lvy72s",
+      "author": "王维",
+      "primary": [
+        "1vx26o6"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "鸟鸣涧"
+    },
+    {
+      "alias": "g8sa0t",
+      "author": "张可久",
+      "primary": [
+        "1x6jfm0"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "卖花声·怀古"
+    },
+    {
+      "alias": "ge5ag8",
+      "author": "王之涣",
+      "primary": [
+        "1yjajbb"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "登鹳雀楼"
+    },
+    {
+      "alias": "x5tknl",
+      "author": "于谦",
+      "primary": [
+        "meh2s"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "石灰吟"
+    },
+    {
+      "alias": "mns1tq",
+      "author": "王安石",
+      "primary": [
+        "ucm2ly"
+      ],
+      "reason": "同作者同作品的节选与扩写，保留短句主条",
+      "work": "梅花·墙角数枝梅"
+    }
+  ],
+  "merges": [
+    {
+      "alias": "1ujvocj",
+      "primary": "1hq5d7i",
+      "reason": "同一鲁迅《娜拉走后怎样》句子的用词变体，保留“苦痛”主条并合并标签"
+    },
+    {
+      "alias": "1ws89v6",
+      "primary": "1cbeeh2",
+      "reason": "同一契诃夫俄文原句的两种中译，保留“才能”主条并合并读书与打坐场景"
+    },
+    {
+      "alias": "c9rztd",
+      "primary": "1logo5u",
+      "reason": "同一现代穿搭句的近似改写，保留语气更完整的主条"
+    },
+    {
+      "alias": "1f8ft8p",
+      "primary": "exjt9p",
+      "reason": "“万事开头难”的扩写与短句同义，保留信息更完整的扩写版"
+    }
+  ],
+  "recommendationExcluded": [
+    {
+      "id": "dailns",
+      "reason": "“每一天都是新的开始”过于泛化，保留检索但不再进入今日与随机推荐"
+    },
+    {
+      "id": "1u37jxv",
+      "reason": "“人生苦短，来日方长”语义方向含混，保留检索但不再进入今日与随机推荐"
+    }
+  ],
+  "removedPieces": 52,
+  "rulesVersion": 1,
+  "schemaVersion": 1,
+  "tagMerges": [
+    {
+      "aliases": [
+        "wennuan"
+      ],
+      "kind": "moods",
+      "primary": "wenrou",
+      "reason": "两个心情条目同名“温柔”，合并描述、引用与旧链接别名"
+    }
+  ]
+}

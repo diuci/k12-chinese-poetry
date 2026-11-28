@@ -15,6 +15,29 @@
       "scenes": 272,
       "works": 3049
     },
+    "dedupedComposition": {
+      "classic": 6028,
+      "modern": 4105,
+      "world": 1207
+    },
+    "dedupedCounts": {
+      "authorProfiles": 492,
+      "authors": 1114,
+      "groups": 12,
+      "moods": 122,
+      "pieces": 11340,
+      "places": 178,
+      "scenes": 272,
+      "works": 3049
+    },
+    "dedupedQuality": {
+      "noNote": 0,
+      "noScene": 0,
+      "noTranslation": 64,
+      "noWork": 3582,
+      "thinScenes20": 17,
+      "worldNoOriginal": 215
+    },
     "quality": {
       "noNote": 0,
       "noScene": 0,
@@ -90,7 +113,7 @@
     "workTexts": false
   },
   "rights": {
-    "piecesLicenseNull": 11392,
+    "piecesLicenseNull": 11340,
     "publicDomainDeclarations": 0,
     "rule": "不按 classical origin 或朝代推定公有领域；近现代/外国/古典一律保留未核验状态，声明公有领域须逐条证据"
   },
