@@ -7,7 +7,7 @@
      B 页里写作…  —— 页里有这一句，但多字、少字、或夹着异文（版本差异）。
      C 页里没找到 —— 找不到够像的一段；可能是页选错、版本不同，或我们这边有问题。
 """
-import importlib.util, json, re, sys, difflib
+import json, re, sys, difflib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,13 +15,6 @@ TSRC = ROOT / 'data' / 'text-sources.json'
 OUT = ROOT / 'docs' / 'source-check.md'
 JOUT = ROOT / 'data' / 'source-check.json'
 BT = chr(96)
-
-
-def loader():
-    spec = importlib.util.spec_from_file_location('cts_srccheck', ROOT / 'tools' / 'check-text-sources.py')
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m
 
 
 def best_window(ours, txt):
@@ -98,8 +91,6 @@ def build():
     d = json.loads(TSRC.read_text(encoding='utf-8'))
     rows = [r for r in d['results'] if r.get('page') and r['hit'] < r['lines']]
     rows.sort(key=lambda r: (-(r['lines'] - r['hit']), r['title']))
-    m = loader()
-    table = m.load_t2s()
     counts = {'A': 0, 'B': 0, 'C': 0}
     L = ['# 出处核对：没全对上的那几句，逐句写明差在哪', '',
          '> 这一页由 tools/build-source-check.py 生成，不要手改。',
@@ -116,47 +107,19 @@ def build():
          '']
     detail = []
     for r in rows:
-        txts = []
-        for pg in r['page'].split(' + '):
-            try:
-                _, t = m.page_text(pg)
-                txts.append(m.clean(t, table)[0])
-            except Exception:
-                pass
-        txt = ''.join(txts)
         L.append('## %s（%s）  %d/%d 句对上' % (r['title'], r.get('author') or '佚名', r['hit'], r['lines']))
         L.append('')
         L.append('- 来源页：%s' % r['page'])
         items = []
         for mm in (r.get('miss') or []):
             ours = mm['line']
-            # 核对那一步已经算过「页里最像的一段」（check-text-sources.nearest）。
-            # 这里再算一遍就是第二份口径——两份口径迟早给出两个答案，
-            # 而写进文档的是后一份。现成的先用，没有才自己找。
+            # 只使用核对时提交的 nearest；缺失时不联网重算，保证 CI 可复现。
             near = mm.get('nearest') or None
             if near:
                 w, ratio = near['source'], near['ratio']
-                searched = False
             else:
-                w, ratio = best_window(ours, txt)
-                searched = True
-            split_note = ''
-            # 夹注这一支只作用在「自己找窗口」的那条路上：核对那一步给的窗口是另一套算法算出来的，
-            # 拿它的相似度跟自己重算的相似度比大小，比出来的是算法差、不是页里的差——
-            # 离骚「汨余若将不及兮」与与朱元思书「泉水激石」先前就是这么被误判成「只在夹注里」的。
-            if searched and NOTE_SPAN.search(txt):
-                w2, ratio2 = best_window(ours, strip_inline_notes(txt))
-                if ratio < 0.55 <= ratio2:
-                    # 页里明写着这一句，只是被自己的夹注切开：摘掉夹注才算数
-                    w, ratio, split_note = w2, ratio2, 'split'
-                elif ratio >= 0.55 and ratio2 < 0.55:
-                    # 反过来：这一句只在夹注里被引用，正文里没有——不许算「页里有这句」
-                    w, ratio, split_note = None, ratio2, 'note_only'
+                w, ratio = None, 0.0
             grade, note = classify(ours, w if ratio >= 0.55 else None)
-            if split_note == 'split' and grade != 'C':
-                note += '；页里这一句被夹注〈…〉切开，摘掉夹注才看得见'
-            if split_note == 'note_only':
-                grade, note = 'C', '页里这一句只出现在夹注〈…〉里，正文没有'
             counts[grade] += 1
             L.append('- 没对上：' + BT + ours + BT)
             L.append('  - **%s** %s' % (grade, note))
