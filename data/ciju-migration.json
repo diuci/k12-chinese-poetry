@@ -1,0 +1,119 @@
+{
+  "baseline": {
+    "composition": {
+      "classic": 6069,
+      "modern": 4113,
+      "world": 1210
+    },
+    "counts": {
+      "authorProfiles": 492,
+      "authors": 1114,
+      "groups": 12,
+      "moods": 123,
+      "pieces": 11392,
+      "places": 178,
+      "scenes": 272,
+      "works": 3049
+    },
+    "quality": {
+      "noNote": 0,
+      "noScene": 0,
+      "noTranslation": 75,
+      "noWork": 3583,
+      "thinScenes20": 17,
+      "worldNoOriginal": 217
+    }
+  },
+  "excluded": [
+    {
+      "field": "原文",
+      "reason": "定稿要求好词好句不再发布作品原文；只保留作品名/作者/底本元数据",
+      "sheet": "作品原文"
+    },
+    {
+      "field": "档位",
+      "reason": "full/para/ctx 是已下线原文栏目的发布策略，不迁移",
+      "sheet": "作品原文"
+    },
+    {
+      "field": "*",
+      "reason": "源工作簿说明页不是内容实体，不复制为文档",
+      "sheet": "说明"
+    },
+    {
+      "field": "*",
+      "reason": "定稿要求不再发布游戏；目标仓不生成游戏数据或逻辑",
+      "scope": "ciju-site games"
+    }
+  ],
+  "mappings": {
+    "authorProfiles": {
+      "aliases": "别名",
+      "courtesy_name": "字号",
+      "description": "简介",
+      "dynasty": "朝代",
+      "home": "籍贯",
+      "name": "作者",
+      "years": "生卒年"
+    },
+    "pieces": {
+      "author": "作者（沿用源站别名/佚名归类）",
+      "era": "年代国别",
+      "id": "normalized-text djb2 UTF-16 hash",
+      "license": "源无许可字段，置 null",
+      "moods": "心情id",
+      "note": "怎么用",
+      "original": "外文原句",
+      "places": "地点id",
+      "rights": "扩展元数据：各部分均 unverified",
+      "scenes": "场景id",
+      "source": "工作簿/工作表/行号 + 精确匹配作品的底本来源",
+      "text": "正文",
+      "translation": "白话",
+      "work": "作品"
+    },
+    "taxonomy": {
+      "groups": "大类.id/名称/标签",
+      "moods": "心情.id/名称/描述",
+      "places": "地点.id/名称/描述",
+      "scenes": "场景.id/大类id/名称/描述/关键词；大类名由大类表回填"
+    },
+    "works": {
+      "author": "作者",
+      "name": "作品名",
+      "note": "备注",
+      "source_edition": "底本来源"
+    }
+  },
+  "policies": {
+    "games": false,
+    "workTexts": false
+  },
+  "rights": {
+    "piecesLicenseNull": 11392,
+    "publicDomainDeclarations": 0,
+    "rule": "不按 classical origin 或朝代推定公有领域；近现代/外国/古典一律保留未核验状态，声明公有领域须逐条证据"
+  },
+  "risks": [
+    "源 Excel 没有正文、译文、用法说明、作者简介和分类描述的许可/授权字段，发布前须逐项确权。",
+    "3049 条作品只保留出处元数据；源底本说明不等于词句正文的逐字版本证据。",
+    "外文原句与译文的来源、译者及保护期未记录，不能按中文古诗文公版规则处理。",
+    "Markdown 后续编辑后 --migrate 会发现与定稿 Excel 不一致并拒绝覆盖；--build/--check 只以 Markdown 为准。"
+  ],
+  "schemaVersion": 1,
+  "source": {
+    "fingerprint": "5811cbd6287af15c",
+    "sha256": "d948dc3a5ba79d2007b36892391251d1c056236c82e4238c412bc1a756994b33",
+    "sheetRows": {
+      "authorProfiles": 492,
+      "groups": 12,
+      "moods": 123,
+      "pieces": 11392,
+      "places": 178,
+      "scenes": 272,
+      "works": 3049
+    },
+    "workbook": "词句数据.xlsx"
+  },
+  "unmappedFields": []
+}

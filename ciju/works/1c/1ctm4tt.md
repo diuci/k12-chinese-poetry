@@ -1,0 +1,17 @@
+---
+id: "1ctm4tt"
+name: "子夜吴歌"
+author: "李白"
+source_edition: "中华书局《李太白全集》"
+note: null
+source: {"workbook":"词句数据.xlsx","sheet":"作品原文","row":223}
+license: null
+rights: {"metadata":"unverified","note":"unverified"}
+---
+
+# 子夜吴歌
+
+## 出处元数据
+
+- 作者：李白
+- 底本来源：中华书局《李太白全集》

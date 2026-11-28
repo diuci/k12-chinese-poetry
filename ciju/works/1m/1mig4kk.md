@@ -1,0 +1,21 @@
+---
+id: "1mig4kk"
+name: "世说新语·伤逝"
+author: "刘义庆"
+source_edition: "《世说新语·伤逝》（中华书局）"
+note: "08-12 收录"
+source: {"workbook":"词句数据.xlsx","sheet":"作品原文","row":1901}
+license: null
+rights: {"metadata":"unverified","note":"unverified"}
+---
+
+# 世说新语·伤逝
+
+## 出处元数据
+
+- 作者：刘义庆
+- 底本来源：《世说新语·伤逝》（中华书局）
+
+## 备注
+
+08-12 收录

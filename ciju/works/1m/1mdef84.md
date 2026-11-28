@@ -1,0 +1,17 @@
+---
+id: "1mdef84"
+name: "题西林壁"
+author: "苏轼"
+source_edition: "中华书局《苏轼诗集》"
+note: null
+source: {"workbook":"词句数据.xlsx","sheet":"作品原文","row":254}
+license: null
+rights: {"metadata":"unverified","note":"unverified"}
+---
+
+# 题西林壁
+
+## 出处元数据
+
+- 作者：苏轼
+- 底本来源：中华书局《苏轼诗集》

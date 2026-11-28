@@ -52,6 +52,12 @@ jobs:
           python3 tools/build-source-check.py --selftest
           python3 tools/check-text-sources.py --selftest
           node tools/check-legal.mjs --selftest
+          python3 tools/ciju.py --selftest
+          python3 tools/ciju-supplement.py --selftest
+          python3 tools/riddles/build.py --selftest
+          python3 tools/riddles/validate.py --selftest
+          python3 tools/riddles/gen-index.py --selftest
+          python3 tools/lexicon.py --selftest
 
       - name: 离线检查
         run: |
@@ -62,6 +68,14 @@ jobs:
           python3 tools/check-duplicates.py
           python3 tools/check-truncated.py
           python3 tools/build.py
+          python3 tools/ciju.py --check
+          python3 tools/ciju-supplement.py --build
+          python3 tools/ciju-supplement.py --check
+          python3 tools/riddles/build.py
+          python3 tools/riddles/validate.py
+          python3 tools/riddles/gen-index.py
+          python3 tools/lexicon.py --build
+          python3 tools/lexicon.py --check
           python3 tools/apply-textbook-status.py
           python3 tools/apply-volume-findings.py
           # 空跑：篇内还有过期话或过期数字就红（链条里同一步）

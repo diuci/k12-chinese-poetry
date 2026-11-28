@@ -1,0 +1,25 @@
+{
+  "name": "@diuci/content",
+  "version": "1.0.0",
+  "private": true,
+  "description": "丢词夺理文本内容源：古诗文、好词好句、字谜与可复用词库",
+  "type": "module",
+  "scripts": {
+    "validate": "python tools/validate.py",
+    "build": "python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/riddles/build.py && python tools/riddles/gen-index.py && python tools/lexicon.py --build",
+    "check": "python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/riddles/validate.py && python tools/lexicon.py --check",
+    "test": "python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/riddles/build.py --selftest && python tools/riddles/validate.py --selftest && python tools/riddles/gen-index.py --selftest && python tools/lexicon.py --selftest",
+    "ciju:migrate": "python tools/ciju.py --migrate",
+    "ciju:build": "python tools/ciju.py --build",
+    "ciju:check": "python tools/ciju.py --check",
+    "ciju:test": "python tools/ciju.py --selftest",
+    "ciju:supplement": "python tools/ciju-supplement.py --build",
+    "ciju:supplement:check": "python tools/ciju-supplement.py --check",
+    "riddles:build": "python tools/riddles/build.py && python tools/riddles/gen-index.py",
+    "riddles:check": "python tools/riddles/validate.py",
+    "riddles:test": "python tools/riddles/build.py --selftest && python tools/riddles/validate.py --selftest && python tools/riddles/gen-index.py --selftest",
+    "lexicon:build": "python tools/lexicon.py --build",
+    "lexicon:check": "python tools/lexicon.py --check",
+    "lexicon:test": "python tools/lexicon.py --selftest"
+  }
+}

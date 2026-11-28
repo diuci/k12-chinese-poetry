@@ -1,7 +1,7 @@
-# K12 中文古诗文 · k12-chinese-poetry
+# 丢词夺理文本内容源 · k12-chinese-poetry
 
-> 小学到高中必背古诗文，以**应试**为核心。
-> 诗文原文为**公有领域**；注释、译文、赏析与选篇编排 © 丢词大作战，采用 **CC BY 4.0**。
+> 本仓是丢词夺理普通站点的文本内容真源：古诗文、好词好句、字谜与汉兜可复用词库。
+> 古诗文原文为公有领域，注释、译文、赏析与选篇编排采用 CC BY 4.0；其他内容按各自来源与权利状态独立管理。
 
 **English**: Chinese K-12 classical poetry and Classical Chinese prose, curated from
 the National Curriculum Standards (Ministry of Education). Original texts are
@@ -15,14 +15,16 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 
 ## 这是什么
 
-一个**纯 Markdown** 的中国K12 古诗文内容库，是学习站点与游戏的**单一事实源**：
+一个以 **Markdown 为人类可读真源**的文本内容库，派生数据供普通站点消费：
 
-| 消费者 | 说明 |
-|---|---|
-| **学习站点** | [k12.diuci.com](https://k12.diuci.com)（[diuci/k12-site](https://github.com/diuci/k12-site)）——原文、注释、译文、赏析，可阅读、打印、搜索 |
-| **游戏内容** | 《丢词大作战》（[diuci.com](https://diuci.com)）的诗词玩法数据，经 `tools/build.py` 编译为 `data/poems.json` |
+| 内容 | 真源 | 派生数据 | 消费者 |
+|---|---|---|---|
+| 古诗文 313 篇 | `poems/**/*.md` | `data/poems.json` | 学古诗、连词、汉兜、主站导读 |
+| 好词好句 11,392 条 | `ciju/**/*.md` | `data/ciju.json` | 好词好句站 |
+| 字谜 98 篇 | `riddles/**/*.md` | `data/riddles/riddles.json` | 猜谜站 |
+| 汉兜词库 | `lexicon/*.md` | `data/lexicon.json` | 汉兜站 |
 
-本仓只存放内容与内容工具；站点代码、游戏代码各自独立成仓。
+本仓只存放内容与内容工具；站点代码、核心 UI 和游戏代码各自独立成仓。月冕与大作战不消费本仓的日常内容链。
 
 ## 收录范围（K12 应试核心）
 
@@ -67,7 +69,9 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 七类来源交叉校验，每篇篇目都在 frontmatter 里记录来源代号。
 完整说明见 **[docs/sources.md](docs/sources.md)**，汇总台账见 **[PROVENANCE.md](PROVENANCE.md)**，冻结快照见 **[docs/freeze.md](docs/freeze.md)**，冻结后的变更流程见 **[docs/change-process.md](docs/change-process.md)**，版本差异（异文）怎么处理与考证规则见 **[docs/variants.md](docs/variants.md)**。
 
-> **公有领域逐篇核验**：判定只有一条——作者卒年 ≤ 当前年 − 50（《著作权法》
+> **好词好句权利状态**：源 Excel 未提供逐条许可字段，因此 `ciju/` 全部保留 `license: null` 与 `rights: unverified`，不按古典、近现代或外国来源自动推定公有领域。发布前仍须确认正文、译文、用法说明、作者简介和外国引文的授权。
+
+> **公有领域逐篇核验（仅古诗文）**：判定只有一条——作者卒年 ≤ 当前年 − 50（《著作权法》
 > 自然人作品保护期）。每篇 frontmatter 记 `authorDied`，佚名类记年代上限
 > `authorEraEnd`，作者总表见 `data/authors.json`。`tools/validate.py` 第 8 项
 > 逐篇核验，不满足即构建失败。仍在保护期内的作品**不收录原文**，
@@ -77,24 +81,23 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 ## 目录结构
 
 ```
-poems/小学/一年级上册/春晓.md# 按学段/册次组织的篇目（唯一事实源）
-├── data/poems.json                # 构建产物（勿手改）
-├── data/checksums.json            # 内容哈希，游戏端校验用
-├── docs/
-│   ├── syllabus-2022.md           # ★ 课标 135 篇契约（校验基准）
-│   ├── sources.md                 # 数据来源与许可
-│   ├── freeze.md                  # 内容冻结快照（content-v1 的账目与指纹）
-│   ├── change-process.md          # 冻结之后改内容的流程
-│   ├── variants.md                # 异文考证：版本差异怎么处理、要写下什么
-│   ├── index.md                   # 总览与学习路径
-│   ├── guide-for-parents.md       # 家长指南
-│   └── contributing.md            # 贡献规范
-├── tools/
-│   ├── build.py                   # Markdown → poems.json
-│   ├── validate.py                # 七项校验
-│   ├── gen-pinyin.py              # 生成 data/pinyin.txt
-│   └── migrate.py                 # 从游戏内 poems.js 迁移用（一次性）
-└── pending/                       # ⏸️ 保护期内作品，暂不收录
+poems/                         古诗文 Markdown
+ciju/                          好词好句 Markdown（pieces / scenes / moods / places / authors / works / supplement）
+riddles/                        字谜 Markdown
+lexicon/                        汉兜词库 Markdown（idioms / polyphones / t2s）
+data/
+  poems.json                    古诗文派生数据
+  ciju.json                     好词好句派生数据
+  ciju-supplement.json          历史、节气、地名词典派生数据
+  riddles/riddles.json          字谜派生数据
+  lexicon.json                  汉兜词库派生数据
+docs/                           古诗文契约 + riddles/ 字谜契约
+tools/
+  build.py / validate.py        古诗文构建与校验
+  ciju.py                       好词好句迁移、构建与校验
+  riddles/                      字谜构建、校验与索引
+  lexicon.py                    词库构建与校验
+pending/                        保护期内古诗文，暂不收录
 ```
 
 > **本仓只管内容。** 站点代码在 [diuci/k12-site](https://github.com/diuci/k12-site)，
@@ -105,11 +108,14 @@ poems/小学/一年级上册/春晓.md# 按学段/册次组织的篇目（唯一
 内容工具零依赖，纯 Python 3 标准库（无需 pip install）。
 
 ```bash
-python tools/build.py             # 生成 data/poems.json + checksums.json
-python tools/validate.py          # 七项校验，须全绿
-python tools/validate.py --partial# 增量期校验，跳过"课标完整性"
-python tools/gen-index.py         # 生成 poems/索引.md
-python tools/gen-pinyin.py        # 生成拼音表（需先 --fetch 下载 Unihan）
+npm run build                    # 构建全部四类派生数据
+npm run check                    # 校验全部真源与派生产物
+npm test                         # 四类工具自检
+
+python tools/validate.py          # 古诗文校验
+python tools/ciju.py --check     # 好词好句校验
+python tools/riddles/validate.py  # 字谜十一项校验
+python tools/lexicon.py --check  # 汉兜词库校验
 ```
 
 ### `validate.py` 的七项校验

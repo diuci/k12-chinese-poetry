@@ -1,0 +1,7032 @@
+{
+  "contentVersion": "ciju-supplement-md-v1",
+  "counts": {
+    "blockPhrases": 17,
+    "historyDays": 361,
+    "historyEvents": 671,
+    "places": 172,
+    "solarTerms": 24
+  },
+  "gazetteer": {
+    "blockPhrases": [
+      "彩云间",
+      "白云间",
+      "青云间",
+      "戴天山",
+      "周郎顾",
+      "云中谁寄",
+      "云中君",
+      "武陵春",
+      "兰陵王",
+      "酒泉子",
+      "八声甘州",
+      "甘州遍",
+      "阳关曲",
+      "梁州令",
+      "伊州歌",
+      "六州歌头",
+      "石州慢"
+    ],
+    "places": [
+      {
+        "alias": [
+          "西湖",
+          "钱塘",
+          "临安",
+          "武林",
+          "苏堤",
+          "断桥",
+          "孤山",
+          "灵隐",
+          "杭州"
+        ],
+        "city": "杭州",
+        "id": "xihu",
+        "lat": 30.245,
+        "lng": 120.149,
+        "name": "西湖",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "姑苏",
+          "苏州",
+          "寒山寺",
+          "枫桥",
+          "吴中",
+          "吴门",
+          "阊门",
+          "虎丘",
+          "吴江"
+        ],
+        "city": "苏州",
+        "id": "gusu",
+        "lat": 31.299,
+        "lng": 120.585,
+        "name": "姑苏",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "金陵",
+          "建康",
+          "建业",
+          "石头城",
+          "秦淮",
+          "乌衣巷",
+          "朱雀桥",
+          "台城",
+          "钟山",
+          "南京",
+          "江宁"
+        ],
+        "city": "南京",
+        "id": "jinling",
+        "lat": 32.0603,
+        "lng": 118.7969,
+        "name": "金陵",
+        "region": [
+          "jiangnan",
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "扬州",
+          "广陵",
+          "维扬",
+          "二十四桥",
+          "瘦西湖",
+          "平山堂",
+          "竹西"
+        ],
+        "city": "扬州",
+        "id": "yangzhou",
+        "lat": 32.3936,
+        "lng": 119.413,
+        "name": "广陵",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "京口",
+          "北固",
+          "润州",
+          "丹徒",
+          "甘露寺",
+          "多景楼",
+          "铁瓮",
+          "镇江"
+        ],
+        "city": "镇江",
+        "id": "jingkou",
+        "lat": 32.2297,
+        "lng": 119.4536,
+        "name": "京口·北固山",
+        "region": [
+          "jiangnan",
+          "loutai"
+        ]
+      },
+      {
+        "alias": [
+          "金山寺",
+          "焦山",
+          "西津渡",
+          "妙高台"
+        ],
+        "city": "镇江",
+        "id": "jinshan",
+        "lat": 32.232,
+        "lng": 119.405,
+        "name": "金山·焦山",
+        "region": [
+          "jiangnan",
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "瓜洲",
+          "瓜州"
+        ],
+        "city": "扬州",
+        "id": "guazhou",
+        "lat": 32.238,
+        "lng": 119.423,
+        "name": "瓜洲渡",
+        "region": [
+          "jiangnan",
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "太湖",
+          "震泽",
+          "无锡",
+          "惠山"
+        ],
+        "city": "无锡",
+        "id": "taihu",
+        "lat": 31.2,
+        "lng": 120.2,
+        "name": "太湖",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "兰亭",
+          "会稽",
+          "山阴",
+          "越州",
+          "鉴湖",
+          "绍兴",
+          "沈园"
+        ],
+        "city": "绍兴",
+        "id": "lanting",
+        "lat": 30,
+        "lng": 120.53,
+        "name": "兰亭·会稽",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "富春",
+          "桐庐",
+          "严陵",
+          "七里滩",
+          "钓台"
+        ],
+        "city": "桐庐",
+        "id": "fuchun",
+        "lat": 29.797,
+        "lng": 119.686,
+        "name": "富春江",
+        "region": [
+          "jiangpan",
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "天姥",
+          "剡溪",
+          "天台"
+        ],
+        "city": "绍兴新昌",
+        "id": "tianmu",
+        "lat": 29.4,
+        "lng": 120.9,
+        "name": "天姥·剡溪",
+        "region": [
+          "jiangnan",
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "雁荡",
+          "永嘉",
+          "温州"
+        ],
+        "city": "温州",
+        "id": "yandang",
+        "lat": 28.38,
+        "lng": 121.05,
+        "name": "雁荡山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "华亭",
+          "云间",
+          "松江",
+          "沪渎"
+        ],
+        "city": "上海",
+        "id": "huating",
+        "lat": 31.03,
+        "lng": 121.22,
+        "name": "华亭·云间",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "毗陵",
+          "常州",
+          "兰陵"
+        ],
+        "city": "常州",
+        "id": "piling",
+        "lat": 31.81,
+        "lng": 119.97,
+        "name": "毗陵",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "淮阴",
+          "楚州",
+          "淮上",
+          "淮安"
+        ],
+        "city": "淮安",
+        "id": "huaiyin",
+        "lat": 33.51,
+        "lng": 119.15,
+        "name": "淮阴·楚州",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "彭城",
+          "徐州",
+          "燕子楼",
+          "云龙"
+        ],
+        "city": "徐州",
+        "id": "pengcheng",
+        "lat": 34.26,
+        "lng": 117.18,
+        "name": "彭城",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "明州",
+          "四明",
+          "甬上"
+        ],
+        "city": "宁波",
+        "id": "mingzhou",
+        "lat": 29.87,
+        "lng": 121.55,
+        "name": "明州·四明",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "敬亭",
+          "宣城",
+          "宣州",
+          "谢朓楼",
+          "宛陵"
+        ],
+        "city": "宣城",
+        "id": "jingting",
+        "lat": 30.98,
+        "lng": 118.73,
+        "name": "敬亭山",
+        "region": [
+          "loutai",
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "采石",
+          "牛渚",
+          "当涂",
+          "天门山"
+        ],
+        "city": "马鞍山",
+        "id": "caishi",
+        "lat": 31.63,
+        "lng": 118.47,
+        "name": "采石矶",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "黄山",
+          "黟山",
+          "新安江"
+        ],
+        "city": "黄山",
+        "id": "huangshan",
+        "lat": 30.13,
+        "lng": 118.17,
+        "name": "黄山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "桃花潭",
+          "汪伦"
+        ],
+        "city": "宣城泾县",
+        "id": "taohuatan",
+        "lat": 30.63,
+        "lng": 118.4,
+        "name": "桃花潭",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "滁州",
+          "醉翁亭",
+          "琅琊",
+          "丰乐亭"
+        ],
+        "city": "滁州",
+        "id": "chuzhou",
+        "lat": 32.3,
+        "lng": 118.3,
+        "name": "滁州·醉翁亭",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "九华",
+          "池州",
+          "秋浦"
+        ],
+        "city": "池州",
+        "id": "jiuhua",
+        "lat": 30.48,
+        "lng": 117.8,
+        "name": "九华山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "庐州",
+          "合肥",
+          "巢湖"
+        ],
+        "city": "合肥",
+        "id": "luzhou",
+        "lat": 31.82,
+        "lng": 117.23,
+        "name": "庐州",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "滕王阁",
+          "豫章",
+          "洪都",
+          "南昌"
+        ],
+        "city": "南昌",
+        "id": "tengwang",
+        "lat": 28.683,
+        "lng": 115.871,
+        "name": "滕王阁",
+        "region": [
+          "loutai"
+        ]
+      },
+      {
+        "alias": [
+          "庐山",
+          "匡庐",
+          "香炉峰",
+          "五老峰",
+          "柴桑"
+        ],
+        "city": "九江",
+        "id": "lushan",
+        "lat": 29.55,
+        "lng": 115.98,
+        "name": "庐山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "浔阳",
+          "江州",
+          "湓浦",
+          "琵琶亭",
+          "九江"
+        ],
+        "city": "九江",
+        "id": "xunyang",
+        "lat": 29.71,
+        "lng": 116,
+        "name": "浔阳江",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "鄱阳",
+          "彭蠡"
+        ],
+        "city": "上饶鄱阳",
+        "id": "poyang",
+        "lat": 29.2,
+        "lng": 116.3,
+        "name": "鄱阳湖",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "郁孤台",
+          "赣江",
+          "虔州",
+          "造口"
+        ],
+        "city": "赣州",
+        "id": "yugutai",
+        "lat": 25.83,
+        "lng": 114.93,
+        "name": "郁孤台",
+        "region": [
+          "loutai"
+        ]
+      },
+      {
+        "alias": [
+          "上饶",
+          "信州",
+          "鹅湖",
+          "带湖",
+          "博山"
+        ],
+        "city": "上饶",
+        "id": "shangrao",
+        "lat": 28.45,
+        "lng": 117.97,
+        "name": "带湖·鹅湖",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "黄鹤楼",
+          "黄鹤",
+          "鹦鹉洲",
+          "汉阳",
+          "江夏",
+          "武昌",
+          "鄂州",
+          "晴川"
+        ],
+        "city": "武汉",
+        "id": "huanghelou",
+        "lat": 30.545,
+        "lng": 114.302,
+        "name": "黄鹤楼",
+        "region": [
+          "loutai"
+        ]
+      },
+      {
+        "alias": [
+          "赤壁",
+          "乌林"
+        ],
+        "city": "咸宁赤壁",
+        "id": "chibi",
+        "lat": 29.72,
+        "lng": 113.9,
+        "name": "赤壁",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "黄州",
+          "东坡",
+          "雪堂",
+          "定慧院",
+          "承天寺"
+        ],
+        "city": "黄冈",
+        "id": "huangzhou",
+        "lat": 30.45,
+        "lng": 114.87,
+        "name": "黄州·东坡",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "襄阳",
+          "岘山",
+          "鹿门",
+          "汉江",
+          "汉水",
+          "隆中"
+        ],
+        "city": "襄阳",
+        "id": "xiangyang",
+        "lat": 32.01,
+        "lng": 112.12,
+        "name": "襄阳·鹿门",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "江陵",
+          "荆州",
+          "云梦",
+          "南郡"
+        ],
+        "city": "荆州",
+        "id": "jiangling",
+        "lat": 30.33,
+        "lng": 112.24,
+        "name": "江陵·荆州",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "三峡",
+          "西陵峡",
+          "夷陵"
+        ],
+        "city": "宜昌",
+        "id": "sanxia",
+        "lat": 30.7,
+        "lng": 111.3,
+        "name": "三峡",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "岳阳",
+          "洞庭",
+          "君山",
+          "巴陵"
+        ],
+        "city": "岳阳",
+        "id": "yueyang",
+        "lat": 29.38,
+        "lng": 113.13,
+        "name": "岳阳楼·洞庭",
+        "region": [
+          "loutai",
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "长沙",
+          "潇湘",
+          "三湘",
+          "湘江",
+          "汨罗",
+          "橘子洲",
+          "岳麓",
+          "湘水"
+        ],
+        "city": "长沙",
+        "id": "changsha",
+        "lat": 28.23,
+        "lng": 112.94,
+        "name": "长沙·湘江",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "衡阳",
+          "衡山",
+          "回雁峰",
+          "祝融",
+          "南岳"
+        ],
+        "city": "衡阳",
+        "id": "hengyang",
+        "lat": 27.25,
+        "lng": 112.7,
+        "name": "衡阳·回雁峰",
+        "region": [
+          "jianghu",
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "桃花源",
+          "武陵"
+        ],
+        "city": "常德",
+        "id": "taohuayuan",
+        "lat": 28.9,
+        "lng": 111.5,
+        "name": "桃花源·武陵",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "永州",
+          "零陵",
+          "愚溪"
+        ],
+        "city": "永州",
+        "id": "yongzhou",
+        "lat": 26.42,
+        "lng": 111.61,
+        "name": "永州·愚溪",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "洛阳",
+          "洛城",
+          "东都",
+          "伊阙",
+          "龙门",
+          "天津桥",
+          "洛水"
+        ],
+        "city": "洛阳",
+        "id": "luoyang",
+        "lat": 34.62,
+        "lng": 112.45,
+        "name": "洛阳",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "汴京",
+          "汴梁",
+          "大梁",
+          "东京",
+          "汴水",
+          "汴河"
+        ],
+        "city": "开封",
+        "id": "bianjing",
+        "lat": 34.797,
+        "lng": 114.307,
+        "name": "汴京",
+        "region": [
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "嵩山",
+          "嵩阳",
+          "少室",
+          "颍川"
+        ],
+        "city": "郑州登封",
+        "id": "songshan",
+        "lat": 34.5,
+        "lng": 113.03,
+        "name": "嵩山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "南阳",
+          "宛城"
+        ],
+        "city": "南阳",
+        "id": "nanyang",
+        "lat": 32.99,
+        "lng": 112.53,
+        "name": "南阳",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "睢阳",
+          "梁园",
+          "宋州"
+        ],
+        "city": "商丘",
+        "id": "suiyang",
+        "lat": 34.41,
+        "lng": 115.65,
+        "name": "睢阳·梁园",
+        "region": [
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "长安",
+          "西京",
+          "灞桥",
+          "灞陵",
+          "曲江",
+          "乐游原",
+          "杜陵",
+          "香积寺",
+          "西安"
+        ],
+        "city": "西安",
+        "id": "changan",
+        "lat": 34.265,
+        "lng": 108.954,
+        "name": "长安",
+        "region": [
+          "changan"
+        ]
+      },
+      {
+        "alias": [
+          "终南",
+          "辋川",
+          "蓝田",
+          "鹿柴"
+        ],
+        "city": "西安",
+        "id": "zhongnan",
+        "lat": 33.99,
+        "lng": 108.95,
+        "name": "终南·辋川",
+        "region": [
+          "changan",
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "华山",
+          "太华",
+          "华阴"
+        ],
+        "city": "渭南",
+        "id": "huashan",
+        "lat": 34.48,
+        "lng": 110.08,
+        "name": "华山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "潼关"
+        ],
+        "city": "渭南潼关",
+        "id": "tongguan",
+        "lat": 34.54,
+        "lng": 110.25,
+        "name": "潼关",
+        "region": [
+          "bianguan",
+          "gudao"
+        ]
+      },
+      {
+        "alias": [
+          "骊山",
+          "华清",
+          "马嵬"
+        ],
+        "city": "西安临潼",
+        "id": "lishan",
+        "lat": 34.36,
+        "lng": 109.21,
+        "name": "骊山·华清池",
+        "region": [
+          "changan"
+        ]
+      },
+      {
+        "alias": [
+          "汉中",
+          "南郑",
+          "大散关"
+        ],
+        "city": "汉中",
+        "id": "hanzhong",
+        "lat": 33.07,
+        "lng": 107.03,
+        "name": "汉中·大散关",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "延州",
+          "肤施"
+        ],
+        "city": "延安",
+        "id": "yanzhou",
+        "lat": 36.6,
+        "lng": 109.5,
+        "name": "延州",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "雁门",
+          "代州",
+          "龙城"
+        ],
+        "city": "忻州代县",
+        "id": "yanmen",
+        "lat": 39.3,
+        "lng": 112.85,
+        "name": "雁门关",
+        "region": [
+          "saiwai",
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "鹳雀楼",
+          "蒲州"
+        ],
+        "city": "运城永济",
+        "id": "guanque",
+        "lat": 34.86,
+        "lng": 110.33,
+        "name": "鹳雀楼",
+        "region": [
+          "loutai"
+        ]
+      },
+      {
+        "alias": [
+          "晋阳",
+          "太原",
+          "并州",
+          "汾水"
+        ],
+        "city": "太原",
+        "id": "jinyang",
+        "lat": 37.87,
+        "lng": 112.55,
+        "name": "晋阳",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "五台",
+          "清凉山"
+        ],
+        "city": "忻州",
+        "id": "wutai",
+        "lat": 38.97,
+        "lng": 113.6,
+        "name": "五台山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "幽州",
+          "燕京",
+          "蓟北",
+          "蓟门",
+          "大都",
+          "北平",
+          "居庸",
+          "燕山"
+        ],
+        "city": "北京",
+        "id": "youzhou",
+        "lat": 39.9,
+        "lng": 116.4,
+        "name": "幽州台",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "易水",
+          "易河"
+        ],
+        "city": "保定易县",
+        "id": "yishui",
+        "lat": 39.35,
+        "lng": 115.5,
+        "name": "易水",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "邯郸",
+          "邺城",
+          "漳水"
+        ],
+        "city": "邯郸",
+        "id": "handan",
+        "lat": 36.62,
+        "lng": 114.54,
+        "name": "邯郸·邺城",
+        "region": [
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "山海关",
+          "榆关",
+          "碣石"
+        ],
+        "city": "秦皇岛",
+        "id": "shanhaiguan",
+        "lat": 40.01,
+        "lng": 119.75,
+        "name": "山海关·碣石",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "泰山",
+          "岱宗",
+          "岱岳",
+          "齐鲁"
+        ],
+        "city": "泰安",
+        "id": "taishan",
+        "lat": 36.25,
+        "lng": 117.1,
+        "name": "泰山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "济南",
+          "历下",
+          "大明湖",
+          "趵突"
+        ],
+        "city": "济南",
+        "id": "jinan",
+        "lat": 36.67,
+        "lng": 117,
+        "name": "济南·大明湖",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "曲阜",
+          "阙里",
+          "洙泗",
+          "泗水"
+        ],
+        "city": "济宁曲阜",
+        "id": "qufu",
+        "lat": 35.6,
+        "lng": 116.99,
+        "name": "曲阜·阙里",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "蓬莱",
+          "登州"
+        ],
+        "city": "烟台",
+        "id": "penglai",
+        "lat": 37.81,
+        "lng": 120.76,
+        "name": "蓬莱",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "密州",
+          "超然台"
+        ],
+        "city": "潍坊诸城",
+        "id": "mizhou",
+        "lat": 35.99,
+        "lng": 119.41,
+        "name": "密州·超然台",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "锦官",
+          "锦城",
+          "成都",
+          "浣花溪",
+          "草堂",
+          "武侯祠",
+          "益州",
+          "蜀州"
+        ],
+        "city": "成都",
+        "id": "chengdu",
+        "lat": 30.66,
+        "lng": 104.063,
+        "name": "锦官城",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "峨眉",
+          "峨嵋",
+          "嘉州",
+          "平羌"
+        ],
+        "city": "乐山",
+        "id": "emei",
+        "lat": 29.52,
+        "lng": 103.33,
+        "name": "峨眉山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "剑门",
+          "剑阁",
+          "蜀道"
+        ],
+        "city": "广元",
+        "id": "jianmen",
+        "lat": 32.22,
+        "lng": 105.58,
+        "name": "剑门·蜀道",
+        "region": [
+          "gudao"
+        ]
+      },
+      {
+        "alias": [
+          "白帝",
+          "夔州",
+          "瞿塘"
+        ],
+        "city": "重庆奉节",
+        "id": "baidi",
+        "lat": 31.05,
+        "lng": 109.57,
+        "name": "白帝城·夔州",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "巫山",
+          "巫峡",
+          "神女"
+        ],
+        "city": "重庆巫山",
+        "id": "wushan",
+        "lat": 31.07,
+        "lng": 109.88,
+        "name": "巫山·巫峡",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "渝州",
+          "巴渝",
+          "嘉陵",
+          "巴山"
+        ],
+        "city": "重庆",
+        "id": "yuzhou",
+        "lat": 29.56,
+        "lng": 106.55,
+        "name": "渝州",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "阆中",
+          "阆州"
+        ],
+        "city": "南充阆中",
+        "id": "langzhong",
+        "lat": 31.56,
+        "lng": 106,
+        "name": "阆中",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "玉门",
+          "阳关",
+          "敦煌",
+          "沙州"
+        ],
+        "city": "敦煌",
+        "id": "yumen",
+        "lat": 40.36,
+        "lng": 93.87,
+        "name": "玉门关·阳关",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "凉州",
+          "武威",
+          "河西"
+        ],
+        "city": "武威",
+        "id": "liangzhou",
+        "lat": 37.93,
+        "lng": 102.64,
+        "name": "凉州",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "金城",
+          "兰州"
+        ],
+        "city": "兰州",
+        "id": "jincheng",
+        "lat": 36.06,
+        "lng": 103.83,
+        "name": "金城",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "秦州",
+          "天水",
+          "陇上",
+          "陇头",
+          "陇西"
+        ],
+        "city": "天水",
+        "id": "qinzhou",
+        "lat": 34.58,
+        "lng": 105.72,
+        "name": "秦州",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "朔方",
+          "灵州",
+          "贺兰",
+          "受降城",
+          "回乐峰"
+        ],
+        "city": "银川",
+        "id": "shuofang",
+        "lat": 38.49,
+        "lng": 106.23,
+        "name": "朔方·贺兰",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "萧关"
+        ],
+        "city": "固原",
+        "id": "xiaoguan",
+        "lat": 36,
+        "lng": 106.28,
+        "name": "萧关",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "青海",
+          "湟中",
+          "西宁"
+        ],
+        "city": "西宁",
+        "id": "qinghai",
+        "lat": 36.62,
+        "lng": 101.78,
+        "name": "青海·湟中",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "阴山",
+          "大漠",
+          "朔漠",
+          "单于",
+          "敕勒"
+        ],
+        "city": "呼和浩特",
+        "id": "yinshan",
+        "lat": 40.84,
+        "lng": 111.75,
+        "name": "阴山·大漠",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "居延",
+          "燕然"
+        ],
+        "city": "阿拉善额济纳",
+        "id": "juyan",
+        "lat": 41.95,
+        "lng": 101.07,
+        "name": "居延",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "轮台",
+          "西域",
+          "天山"
+        ],
+        "city": "巴音郭楞轮台",
+        "id": "luntai",
+        "lat": 41.78,
+        "lng": 84.25,
+        "name": "轮台·天山",
+        "region": [
+          "yiyu",
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "楼兰",
+          "鄯善"
+        ],
+        "city": "巴音郭楞若羌",
+        "id": "loulan",
+        "lat": 40.51,
+        "lng": 89.87,
+        "name": "楼兰",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "乌孙",
+          "伊犁"
+        ],
+        "city": "伊犁",
+        "id": "wusun",
+        "lat": 43.92,
+        "lng": 81.32,
+        "name": "伊犁·乌孙",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "福州",
+          "闽中",
+          "榕城"
+        ],
+        "city": "福州",
+        "id": "fuzhou",
+        "lat": 26.07,
+        "lng": 119.3,
+        "name": "福州·闽中",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "武夷",
+          "建溪"
+        ],
+        "city": "南平",
+        "id": "wuyi",
+        "lat": 27.75,
+        "lng": 118.03,
+        "name": "武夷山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "泉州",
+          "刺桐"
+        ],
+        "city": "泉州",
+        "id": "quanzhou",
+        "lat": 24.87,
+        "lng": 118.68,
+        "name": "泉州·刺桐",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "广州",
+          "岭南",
+          "番禺",
+          "五羊",
+          "南海"
+        ],
+        "city": "广州",
+        "id": "guangzhou",
+        "lat": 23.13,
+        "lng": 113.26,
+        "name": "广州·五羊",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "惠州",
+          "罗浮"
+        ],
+        "city": "惠州",
+        "id": "huizhou",
+        "lat": 23.11,
+        "lng": 114.42,
+        "name": "惠州·罗浮",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "潮州",
+          "潮阳",
+          "韩江"
+        ],
+        "city": "潮州",
+        "id": "chaozhou",
+        "lat": 23.66,
+        "lng": 116.62,
+        "name": "潮州·韩江",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "桂林",
+          "漓江",
+          "桂州"
+        ],
+        "city": "桂林",
+        "id": "guilin",
+        "lat": 25.28,
+        "lng": 110.29,
+        "name": "桂林·漓江",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "柳州"
+        ],
+        "city": "柳州",
+        "id": "liuzhou",
+        "lat": 24.33,
+        "lng": 109.42,
+        "name": "柳州",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "儋州",
+          "琼州",
+          "海南"
+        ],
+        "city": "儋州",
+        "id": "danzhou",
+        "lat": 19.52,
+        "lng": 109.58,
+        "name": "儋州·琼州",
+        "region": [
+          "taxiang",
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "夜郎",
+          "贵阳",
+          "黔中"
+        ],
+        "city": "贵阳",
+        "id": "yelang",
+        "lat": 26.65,
+        "lng": 106.63,
+        "name": "夜郎",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "滇池",
+          "昆明",
+          "南诏"
+        ],
+        "city": "昆明",
+        "id": "kunming",
+        "lat": 25.04,
+        "lng": 102.71,
+        "name": "滇池",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "辽东",
+          "盛京",
+          "辽海"
+        ],
+        "city": "沈阳",
+        "id": "liaodong",
+        "lat": 41.8,
+        "lng": 123.43,
+        "name": "辽东",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "松花江",
+          "白山黑水"
+        ],
+        "city": "哈尔滨",
+        "id": "songhua",
+        "lat": 45.8,
+        "lng": 126.53,
+        "name": "松花江",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "长白"
+        ],
+        "city": "延边",
+        "id": "changbai",
+        "lat": 42,
+        "lng": 128.05,
+        "name": "长白山",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "破山寺",
+          "虞山",
+          "常熟",
+          "琴川"
+        ],
+        "city": "常熟",
+        "id": "poshansi",
+        "lat": 31.65,
+        "lng": 120.73,
+        "name": "破山寺·虞山",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "建德江",
+          "建德"
+        ],
+        "city": "杭州建德",
+        "id": "jiandejiang",
+        "lat": 29.475,
+        "lng": 119.28,
+        "name": "建德江·严陵",
+        "region": [
+          "jiangnan",
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "芙蓉山",
+          "郴州",
+          "郴江"
+        ],
+        "city": "郴州",
+        "id": "furongshan",
+        "lat": 25.77,
+        "lng": 113.02,
+        "name": "芙蓉山",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "商山",
+          "商洛",
+          "商州",
+          "武关"
+        ],
+        "city": "商洛",
+        "id": "shangshan",
+        "lat": 33.87,
+        "lng": 109.94,
+        "name": "商山",
+        "region": [
+          "gudao"
+        ]
+      },
+      {
+        "alias": [
+          "渭城",
+          "咸阳",
+          "渭水",
+          "渭川"
+        ],
+        "city": "咸阳",
+        "id": "weicheng",
+        "lat": 34.33,
+        "lng": 108.71,
+        "name": "渭城·咸阳",
+        "region": [
+          "changan",
+          "gudao"
+        ]
+      },
+      {
+        "alias": [
+          "浮梁",
+          "昌江"
+        ],
+        "city": "景德镇",
+        "id": "fuliang",
+        "lat": 29.27,
+        "lng": 117.18,
+        "name": "浮梁",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "颍州",
+          "颍水",
+          "汝阴"
+        ],
+        "city": "阜阳",
+        "id": "yingzhou",
+        "lat": 32.89,
+        "lng": 115.81,
+        "name": "颍州西湖",
+        "region": [
+          "loutai"
+        ]
+      },
+      {
+        "alias": [
+          "狼山",
+          "崇川",
+          "通州"
+        ],
+        "city": "南通",
+        "id": "langshan",
+        "lat": 31.98,
+        "lng": 120.89,
+        "name": "狼山·崇川",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "海州",
+          "郁洲",
+          "朐山"
+        ],
+        "city": "连云港",
+        "id": "haizhou",
+        "lat": 34.6,
+        "lng": 119.22,
+        "name": "海州·郁洲",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "海陵",
+          "泰州"
+        ],
+        "city": "泰州",
+        "id": "hailing",
+        "lat": 32.46,
+        "lng": 119.92,
+        "name": "海陵",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "下邳",
+          "宿迁"
+        ],
+        "city": "宿迁",
+        "id": "xiapi",
+        "lat": 33.96,
+        "lng": 118.28,
+        "name": "下邳",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "吴兴",
+          "苕溪",
+          "湖州",
+          "霅溪"
+        ],
+        "city": "湖州",
+        "id": "wuxing",
+        "lat": 30.89,
+        "lng": 120.09,
+        "name": "吴兴·苕溪",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "嘉禾",
+          "嘉兴",
+          "鸳湖",
+          "槜李"
+        ],
+        "city": "嘉兴",
+        "id": "jiahe",
+        "lat": 30.75,
+        "lng": 120.76,
+        "name": "嘉禾·鸳湖",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "衢州",
+          "烂柯",
+          "信安"
+        ],
+        "city": "衢州",
+        "id": "quzhou",
+        "lat": 28.97,
+        "lng": 118.87,
+        "name": "衢州·烂柯",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "婺州",
+          "金华",
+          "双溪"
+        ],
+        "city": "金华",
+        "id": "wuzhou",
+        "lat": 29.08,
+        "lng": 119.65,
+        "name": "婺州",
+        "region": [
+          "jiangnan"
+        ]
+      },
+      {
+        "alias": [
+          "天台山",
+          "赤城",
+          "石梁"
+        ],
+        "city": "台州",
+        "id": "tiantai",
+        "lat": 29.14,
+        "lng": 121.03,
+        "name": "天台山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "普陀",
+          "舟山",
+          "昌国"
+        ],
+        "city": "舟山",
+        "id": "putuo",
+        "lat": 30,
+        "lng": 122.1,
+        "name": "普陀·海天",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "处州",
+          "括苍",
+          "丽水"
+        ],
+        "city": "丽水",
+        "id": "chuzhou_zj",
+        "lat": 28.47,
+        "lng": 119.92,
+        "name": "处州·括苍",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "寿春",
+          "八公山",
+          "淝水",
+          "寿州"
+        ],
+        "city": "淮南",
+        "id": "shouchun",
+        "lat": 32.63,
+        "lng": 116.99,
+        "name": "寿春·八公山",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "皖城",
+          "安庆",
+          "皖江"
+        ],
+        "city": "安庆",
+        "id": "wancheng",
+        "lat": 30.51,
+        "lng": 117.06,
+        "name": "皖城",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "鸠兹",
+          "芜湖"
+        ],
+        "city": "芜湖",
+        "id": "jiuzi",
+        "lat": 31.35,
+        "lng": 118.38,
+        "name": "鸠兹",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "谯郡",
+          "亳州"
+        ],
+        "city": "亳州",
+        "id": "qiaojun",
+        "lat": 33.85,
+        "lng": 115.78,
+        "name": "谯郡",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "许都",
+          "许昌",
+          "许州"
+        ],
+        "city": "许昌",
+        "id": "xuchang",
+        "lat": 34.04,
+        "lng": 113.85,
+        "name": "许都",
+        "region": [
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "殷墟",
+          "安阳",
+          "彰德",
+          "洹水"
+        ],
+        "city": "安阳",
+        "id": "yinxu",
+        "lat": 36.1,
+        "lng": 114.39,
+        "name": "殷墟·彰德",
+        "region": [
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "义阳",
+          "信阳",
+          "申州"
+        ],
+        "city": "信阳",
+        "id": "yiyang",
+        "lat": 32.13,
+        "lng": 114.09,
+        "name": "义阳·淮源",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "蔡州",
+          "汝南"
+        ],
+        "city": "驻马店",
+        "id": "caizhou",
+        "lat": 33.01,
+        "lng": 114.02,
+        "name": "蔡州",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "临淄",
+          "齐城"
+        ],
+        "city": "淄博",
+        "id": "linzi",
+        "lat": 36.83,
+        "lng": 118.31,
+        "name": "临淄",
+        "region": [
+          "guoguo"
+        ]
+      },
+      {
+        "alias": [
+          "沂水",
+          "沂蒙",
+          "临沂"
+        ],
+        "city": "临沂",
+        "id": "yishui_sd",
+        "lat": 35.1,
+        "lng": 118.35,
+        "name": "沂水·琅琊",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "东昌",
+          "聊城",
+          "博平"
+        ],
+        "city": "聊城",
+        "id": "donge",
+        "lat": 36.45,
+        "lng": 115.98,
+        "name": "东昌·聊城",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "即墨",
+          "崂山",
+          "劳山"
+        ],
+        "city": "青岛",
+        "id": "jimo",
+        "lat": 36.07,
+        "lng": 120.38,
+        "name": "即墨·崂山",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "真定",
+          "镇州",
+          "井陉"
+        ],
+        "city": "石家庄",
+        "id": "zhending",
+        "lat": 38.14,
+        "lng": 114.57,
+        "name": "真定·常山",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "滦州",
+          "滦河",
+          "卢龙"
+        ],
+        "city": "唐山",
+        "id": "luanzhou",
+        "lat": 39.74,
+        "lng": 118.7,
+        "name": "滦州",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "木兰围场",
+          "避暑山庄",
+          "承德"
+        ],
+        "city": "承德",
+        "id": "mulan",
+        "lat": 40.99,
+        "lng": 117.94,
+        "name": "木兰围场·热河",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "平城",
+          "大同",
+          "云州",
+          "云中"
+        ],
+        "city": "大同",
+        "id": "yunzhong",
+        "lat": 40.09,
+        "lng": 113.3,
+        "name": "云中·平城",
+        "region": [
+          "saiwai",
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "上党",
+          "潞州"
+        ],
+        "city": "长治",
+        "id": "shangdang",
+        "lat": 36.2,
+        "lng": 113.12,
+        "name": "上党",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "尧都",
+          "临汾"
+        ],
+        "city": "临汾",
+        "id": "pingyang",
+        "lat": 36.09,
+        "lng": 111.52,
+        "name": "平阳·尧都",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "武当",
+          "太和山",
+          "均州"
+        ],
+        "city": "十堰",
+        "id": "wudang",
+        "lat": 32.4,
+        "lng": 111,
+        "name": "武当山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "荆门",
+          "当阳"
+        ],
+        "city": "荆门",
+        "id": "jingmen",
+        "lat": 31.03,
+        "lng": 112.2,
+        "name": "荆门",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "随州",
+          "厉山"
+        ],
+        "city": "随州",
+        "id": "suizhou",
+        "lat": 31.71,
+        "lng": 113.38,
+        "name": "随州",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "武陵源",
+          "澧水",
+          "慈利"
+        ],
+        "city": "张家界",
+        "id": "wulingyuan",
+        "lat": 29.12,
+        "lng": 110.48,
+        "name": "武陵源·澧水",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "沅陵",
+          "五溪",
+          "辰州"
+        ],
+        "city": "怀化",
+        "id": "yuanling",
+        "lat": 28.46,
+        "lng": 110.4,
+        "name": "沅陵·五溪",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "吉州",
+          "庐陵"
+        ],
+        "city": "吉安",
+        "id": "jizhou_jx",
+        "lat": 27.11,
+        "lng": 114.99,
+        "name": "吉州·白鹭洲",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "临川",
+          "抚州",
+          "汝水"
+        ],
+        "city": "抚州",
+        "id": "linchuan",
+        "lat": 27.98,
+        "lng": 116.36,
+        "name": "临川",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "袁州",
+          "宜春",
+          "仰山"
+        ],
+        "city": "宜春",
+        "id": "yuanzhou",
+        "lat": 27.8,
+        "lng": 114.42,
+        "name": "袁州·仰山",
+        "region": [
+          "tianyuan"
+        ]
+      },
+      {
+        "alias": [
+          "梅岭",
+          "大庾",
+          "庾岭",
+          "韶州"
+        ],
+        "city": "韶关",
+        "id": "meiling",
+        "lat": 25.42,
+        "lng": 114.3,
+        "name": "梅岭·大庾",
+        "region": [
+          "gudao",
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "珠江",
+          "东莞",
+          "宝安"
+        ],
+        "city": "深圳东莞",
+        "id": "zhujiang",
+        "lat": 22.75,
+        "lng": 113.8,
+        "name": "珠江·南海",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "雷州",
+          "徐闻"
+        ],
+        "city": "湛江",
+        "id": "leizhou",
+        "lat": 20.91,
+        "lng": 110.09,
+        "name": "雷州",
+        "region": [
+          "taxiang",
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "合浦",
+          "廉州"
+        ],
+        "city": "北海",
+        "id": "hepu",
+        "lat": 21.48,
+        "lng": 109.12,
+        "name": "合浦·北海",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "邕州",
+          "邕江"
+        ],
+        "city": "南宁",
+        "id": "yongzhou_gx",
+        "lat": 22.82,
+        "lng": 108.32,
+        "name": "邕州",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "鹭岛",
+          "厦门",
+          "同安",
+          "鹭江"
+        ],
+        "city": "厦门",
+        "id": "xiamen",
+        "lat": 24.48,
+        "lng": 118.09,
+        "name": "鹭岛·同安",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "湄洲",
+          "莆阳",
+          "兴化"
+        ],
+        "city": "莆田",
+        "id": "meizhou",
+        "lat": 25.43,
+        "lng": 119.01,
+        "name": "湄洲·莆阳",
+        "region": [
+          "jianghu"
+        ]
+      },
+      {
+        "alias": [
+          "海口",
+          "琼山"
+        ],
+        "city": "海口",
+        "id": "haikou",
+        "lat": 20.04,
+        "lng": 110.32,
+        "name": "琼台·海口",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "香江",
+          "屯门"
+        ],
+        "city": "中国香港",
+        "id": "xianggang",
+        "lat": 22.32,
+        "lng": 114.17,
+        "name": "香江·屯门",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "濠镜",
+          "妈阁"
+        ],
+        "city": "中国澳门",
+        "id": "aomen",
+        "lat": 22.19,
+        "lng": 113.54,
+        "name": "濠镜·妈阁",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "鸡笼",
+          "淡水河",
+          "东宁"
+        ],
+        "city": "中国台湾台北",
+        "id": "taibei",
+        "lat": 25.033,
+        "lng": 121.565,
+        "name": "鸡笼·淡水",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "绵州",
+          "涪江",
+          "涪城"
+        ],
+        "city": "绵阳",
+        "id": "mianzhou",
+        "lat": 31.47,
+        "lng": 104.68,
+        "name": "绵州·涪江",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "眉山",
+          "眉州"
+        ],
+        "city": "眉山",
+        "id": "meishan",
+        "lat": 30.05,
+        "lng": 103.83,
+        "name": "眉山·三苏",
+        "region": [
+          "guxiang"
+        ]
+      },
+      {
+        "alias": [
+          "泸州",
+          "泸水",
+          "江阳"
+        ],
+        "city": "泸州",
+        "id": "luzhou_sc",
+        "lat": 28.87,
+        "lng": 105.44,
+        "name": "泸州",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "戎州",
+          "宜宾",
+          "叙州"
+        ],
+        "city": "宜宾",
+        "id": "rongzhou",
+        "lat": 28.77,
+        "lng": 104.62,
+        "name": "戎州",
+        "region": [
+          "jiangpan"
+        ]
+      },
+      {
+        "alias": [
+          "播州",
+          "遵义"
+        ],
+        "city": "遵义",
+        "id": "bozhou_gz",
+        "lat": 27.73,
+        "lng": 106.93,
+        "name": "播州",
+        "region": [
+          "taxiang"
+        ]
+      },
+      {
+        "alias": [
+          "洱海",
+          "点苍山",
+          "大理",
+          "叶榆"
+        ],
+        "city": "大理",
+        "id": "nanzhao",
+        "lat": 25.6,
+        "lng": 100.27,
+        "name": "苍山洱海·南诏",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "丽江",
+          "玉龙雪山"
+        ],
+        "city": "丽江",
+        "id": "lijiang",
+        "lat": 26.87,
+        "lng": 100.23,
+        "name": "丽江·玉龙",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "吐蕃",
+          "逻些",
+          "雪域"
+        ],
+        "city": "拉萨",
+        "id": "luoxie",
+        "lat": 29.65,
+        "lng": 91.14,
+        "name": "逻些·吐蕃",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "陈仓",
+          "岐山",
+          "扶风",
+          "宝鸡"
+        ],
+        "city": "宝鸡",
+        "id": "chencang",
+        "lat": 34.36,
+        "lng": 107.14,
+        "name": "陈仓·岐山",
+        "region": [
+          "bianguan",
+          "gudao"
+        ]
+      },
+      {
+        "alias": [
+          "上郡",
+          "统万",
+          "横山"
+        ],
+        "city": "榆林",
+        "id": "shangjun",
+        "lat": 38.28,
+        "lng": 109.73,
+        "name": "上郡·统万",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "泾州",
+          "泾水",
+          "崆峒"
+        ],
+        "city": "平凉",
+        "id": "jingzhou_gs",
+        "lat": 35.54,
+        "lng": 106.68,
+        "name": "泾州",
+        "region": [
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "甘州",
+          "张掖",
+          "删丹"
+        ],
+        "city": "张掖",
+        "id": "ganzhou",
+        "lat": 38.93,
+        "lng": 100.45,
+        "name": "甘州·张掖",
+        "region": [
+          "saiwai",
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "肃州",
+          "酒泉"
+        ],
+        "city": "酒泉",
+        "id": "suzhou_gs",
+        "lat": 39.73,
+        "lng": 98.51,
+        "name": "肃州·酒泉",
+        "region": [
+          "saiwai",
+          "bianguan"
+        ]
+      },
+      {
+        "alias": [
+          "北庭",
+          "庭州",
+          "金满"
+        ],
+        "city": "昌吉吉木萨尔",
+        "id": "beiting",
+        "lat": 44,
+        "lng": 89.2,
+        "name": "北庭·庭州",
+        "region": [
+          "yiyu",
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "高昌",
+          "交河",
+          "火焰山",
+          "西州"
+        ],
+        "city": "吐鲁番",
+        "id": "gaochang",
+        "lat": 42.95,
+        "lng": 89.18,
+        "name": "高昌·交河",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "疏勒",
+          "喀什"
+        ],
+        "city": "喀什",
+        "id": "shule",
+        "lat": 39.47,
+        "lng": 75.99,
+        "name": "疏勒",
+        "region": [
+          "yiyu"
+        ]
+      },
+      {
+        "alias": [
+          "旅顺",
+          "金州"
+        ],
+        "city": "大连",
+        "id": "lvshun",
+        "lat": 38.91,
+        "lng": 121.61,
+        "name": "旅顺口·辽南",
+        "region": [
+          "saiwai"
+        ]
+      },
+      {
+        "alias": [
+          "乌拉",
+          "船厂"
+        ],
+        "city": "长春吉林",
+        "id": "jilin",
+        "lat": 43.84,
+        "lng": 126.55,
+        "name": "吉林·船厂",
+        "region": [
+          "saiwai"
+        ]
+      }
+    ]
+  },
+  "schemaVersion": 1,
+  "solarTerms": [
+    {
+      "date": "2月4日前后",
+      "desc": "二十四节气之首。东风送暖，大地开始解冻，万物复苏。",
+      "folk": "咬春、打春牛、贴春联",
+      "food": "春饼、春卷、萝卜",
+      "id": "lichun",
+      "name": "立春",
+      "proverb": "一年之计在于春，一日之计在于晨",
+      "time": "东风解冻 · 蛰虫始振 · 鱼陟负冰"
+    },
+    {
+      "date": "2月19日前后",
+      "desc": "降水开始，雨量渐增。雪渐少，雨渐多，草木随阳气萌动。",
+      "folk": "接寿、回娘屋、拉保保",
+      "food": "龙须饼、罐罐肉",
+      "id": "yushui",
+      "name": "雨水",
+      "proverb": "春雨贵如油",
+      "time": "獭祭鱼 · 鸿雁来 · 草木萌动"
+    },
+    {
+      "date": "3月5日前后",
+      "desc": "春雷乍动，惊醒蛰伏的昆虫。气温回升，万物生机勃发。",
+      "folk": "祭白虎、打小人、吃梨",
+      "food": "梨、炒虫",
+      "id": "jingzhe",
+      "name": "惊蛰",
+      "proverb": "惊蛰一犁土，春分地气通",
+      "time": "桃始华 · 仓庚鸣 · 鹰化为鸠"
+    },
+    {
+      "date": "3月20日前后",
+      "desc": "昼夜平分，寒暑平均。春色正中分，正是踏青好时节。",
+      "folk": "竖蛋、放风筝、祭日",
+      "food": "春菜、太阳糕",
+      "id": "chunfen",
+      "name": "春分",
+      "proverb": "春分秋分，昼夜平分",
+      "time": "玄鸟至 · 雷乃发声 · 始电"
+    },
+    {
+      "date": "4月5日前后",
+      "desc": "气清景明，万物皆显。既是节气，也是慎终追远的节日。",
+      "folk": "扫墓祭祖、踏青、放风筝、插柳",
+      "food": "青团、馓子",
+      "id": "qingming",
+      "name": "清明",
+      "proverb": "清明前后，种瓜点豆",
+      "time": "桐始华 · 田鼠化为鴽 · 虹始见"
+    },
+    {
+      "date": "4月20日前后",
+      "desc": "雨生百谷。雨水充沛，谷类作物茁壮生长。",
+      "folk": "走谷雨、祭仓颉、赏牡丹",
+      "food": "谷雨茶、香椿",
+      "id": "guyu",
+      "name": "谷雨",
+      "proverb": "谷雨前后，种瓜种豆",
+      "time": "萍始生 · 鸣鸠拂其羽 · 戴胜降于桑"
+    },
+    {
+      "date": "5月5日前后",
+      "desc": "夏之始。蝼蝈鸣叫，万物繁茂，正式进入夏季。",
+      "folk": "称人、斗蛋、尝新",
+      "food": "立夏蛋、乌米饭、青梅",
+      "id": "lixia",
+      "name": "立夏",
+      "proverb": "立夏看夏",
+      "time": "蝼蝈鸣 · 蚯蚓出 · 王瓜生"
+    },
+    {
+      "date": "5月21日前后",
+      "desc": "麦类等夏熟作物籽粒渐满，但还未成熟，故称小满。",
+      "folk": "祭车神、抢水、动三车",
+      "food": "苦菜、枇杷",
+      "id": "xiaoman",
+      "name": "小满",
+      "proverb": "小满不满，麦有一险",
+      "time": "苦菜秀 · 靡草死 · 麦秋至"
+    },
+    {
+      "date": "6月5日前后",
+      "desc": "有芒的麦子快收，有芒的稻子可种，是农事最忙的时节。",
+      "folk": "送花神、安苗、打泥巴仗",
+      "food": "青梅煮酒、君踏菜",
+      "id": "mangzhong",
+      "name": "芒种",
+      "proverb": "芒种忙种，连收带种",
+      "time": "螳螂生 · 鵙始鸣 · 反舌无声"
+    },
+    {
+      "date": "6月21日前后",
+      "desc": "日长之至，日影短至。白昼最长，阳气盛极而阴气始生。",
+      "folk": "吃面、祭地、互赠扇子",
+      "food": "凉面、夏至饼、豌豆糕",
+      "id": "xiazhi",
+      "name": "夏至",
+      "proverb": "夏至一阴生，冬至一阳生",
+      "time": "鹿角解 · 蜩始鸣 · 半夏生"
+    },
+    {
+      "date": "7月7日前后",
+      "desc": "暑为热，小暑即小热。天气开始炎热，但未到极热。",
+      "folk": "晒衣晒书、食新、吃伏面",
+      "food": "藕、绿豆汤、黄鳝",
+      "id": "xiaoshu",
+      "name": "小暑",
+      "proverb": "小暑大暑，上蒸下煮",
+      "time": "温风至 · 蟋蟀居壁 · 鹰始鸷"
+    },
+    {
+      "date": "7月22日前后",
+      "desc": "一年中最热的时节，湿热交蒸，却也催生萤火与丰稔。",
+      "folk": "送大暑船、晒伏姜、烧伏香",
+      "food": "仙草、伏茶、荔枝",
+      "id": "dashu",
+      "name": "大暑",
+      "proverb": "大暑不暑，五谷不鼓",
+      "time": "腐草为萤 · 土润溽暑 · 大雨时行"
+    },
+    {
+      "date": "8月7日前后",
+      "desc": "暑去凉来，秋天开始。梧桐一叶落，天下尽知秋。",
+      "folk": "贴秋膘、啃秋、晒秋",
+      "food": "西瓜、秋桃、炖肉",
+      "id": "liqiu",
+      "name": "立秋",
+      "proverb": "立秋之日凉风至",
+      "time": "凉风至 · 白露降 · 寒蝉鸣"
+    },
+    {
+      "date": "8月23日前后",
+      "desc": "暑气至此而止。秋高气爽，五谷丰登在望。",
+      "folk": "放河灯、开渔节、煎药茶",
+      "food": "鸭子、龙眼配稀饭",
+      "id": "chushu",
+      "name": "处暑",
+      "proverb": "处暑十八盆，白露勿露身",
+      "time": "鹰乃祭鸟 · 天地始肃 · 禾乃登"
+    },
+    {
+      "date": "9月7日前后",
+      "desc": "天气转凉，昼夜温差大，夜间草木凝露而白。",
+      "folk": "收清露、祭禹王、酿白露米酒",
+      "food": "白露茶、龙眼、红薯",
+      "id": "bailu",
+      "name": "白露",
+      "proverb": "白露身不露，寒露脚不露",
+      "scene": "baijiang",
+      "time": "鸿雁来 · 玄鸟归 · 群鸟养羞"
+    },
+    {
+      "date": "9月23日前后",
+      "desc": "昼夜平分，秋色平分。此后夜渐长，凉意渐深。",
+      "folk": "祭月、竖蛋、送秋牛",
+      "food": "秋菜、大闸蟹、桂花酒",
+      "id": "qiufen",
+      "name": "秋分",
+      "proverb": "白露秋分夜，一夜凉一夜",
+      "time": "雷始收声 · 蛰虫坯户 · 水始涸"
+    },
+    {
+      "date": "10月8日前后",
+      "desc": "露气寒冷，将凝结也。深秋时节，菊花盛放。",
+      "folk": "登高、赏菊、饮菊花酒",
+      "food": "芝麻、菊花茶、柿子",
+      "id": "hanlu",
+      "name": "寒露",
+      "proverb": "寒露不算冷，霜降变了天",
+      "time": "鸿雁来宾 · 雀入大水为蛤 · 菊有黄华"
+    },
+    {
+      "date": "10月23日前后",
+      "desc": "气肃而凝，露结为霜。秋之最后一个节气，冬之序曲。",
+      "folk": "赏菊、吃柿子、送芋鬼",
+      "food": "柿子、萝卜、羊肉",
+      "id": "shuangjiang",
+      "name": "霜降",
+      "proverb": "霜降摘柿子，立冬打软枣",
+      "time": "豺乃祭兽 · 草木黄落 · 蛰虫咸俯"
+    },
+    {
+      "date": "11月7日前后",
+      "desc": "冬之始。水始冰，地始冻，万物收藏，归避寒冷。",
+      "folk": "贺冬、补冬、吃饺子",
+      "food": "饺子、羊肉汤、姜母鸭",
+      "id": "lidong",
+      "name": "立冬",
+      "proverb": "立冬补冬，补嘴空",
+      "time": "水始冰 · 地始冻 · 雉入大水为蜃"
+    },
+    {
+      "date": "11月22日前后",
+      "desc": "气温下降，开始降雪，但雪量尚小，故称小雪。",
+      "folk": "腌腊肉、晒鱼干、吃刨汤",
+      "food": "糍粑、腊肉、鱼干",
+      "id": "xiaoxue",
+      "name": "小雪",
+      "proverb": "小雪腌菜，大雪腌肉",
+      "time": "虹藏不见 · 天气上升地气下降 · 闭塞而成冬"
+    },
+    {
+      "date": "12月7日前后",
+      "desc": "雪盛之时。寒风萧瑟，雪落无声，天地银装。",
+      "folk": "腌肉、进补、观赏封河",
+      "food": "红薯粥、羊肉、红枣",
+      "id": "daxue",
+      "name": "大雪",
+      "proverb": "大雪纷纷落，明年吃馍馍",
+      "time": "鹖鴠不鸣 · 虎始交 · 荔挺出"
+    },
+    {
+      "date": "12月22日前后",
+      "desc": "阴极之至，阳气始生。最长的一夜过去，白昼开始往回长。",
+      "folk": "吃饺子、吃汤圆、数九",
+      "food": "饺子、汤圆、羊肉汤",
+      "id": "dongzhi",
+      "name": "冬至",
+      "proverb": "冬至大如年",
+      "time": "蚯蚓结 · 麋角解 · 水泉动"
+    },
+    {
+      "date": "1月5日前后",
+      "desc": "冷气积久而为寒。小寒时节，正值三九前后，是一年中最冷的时段之一。",
+      "folk": "吃腊八粥、画梅花、探梅",
+      "food": "腊八粥、糯米饭、菜饭",
+      "id": "xiaohan",
+      "name": "小寒",
+      "proverb": "小寒大寒，冻成一团",
+      "time": "雁北乡 · 鹊始巢 · 雉雊"
+    },
+    {
+      "date": "1月20日前后",
+      "desc": "寒气之逆极。最后一个节气，岁末年终，年味渐浓。",
+      "folk": "扫尘、备年货、尾牙祭",
+      "food": "年糕、八宝饭、消寒糕",
+      "id": "dahan",
+      "name": "大寒",
+      "proverb": "大寒迎年",
+      "time": "鸡乳 · 征鸟厉疾 · 水泽腹坚"
+    }
+  ],
+  "worldHistory": {
+    "days": {
+      "0101": [
+        {
+          "d": "北美蓄奴制在法律上瓦解，美国历史转折。",
+          "t": "林肯颁布《解放宣言》，美国黑奴走向解放",
+          "y": 1863
+        },
+        {
+          "d": "亚洲第一个共和国诞生。",
+          "t": "中华民国成立，亚洲第一个共和国诞生",
+          "y": 1912
+        },
+        {
+          "d": "北美经济一体化提速。",
+          "t": "北美自由贸易协定生效，北美经济一体化提速",
+          "y": 1994
+        },
+        {
+          "d": "全球贸易有了统一规则框架。",
+          "t": "世界贸易组织 WTO 成立，全球贸易有了统一规则",
+          "y": 1995
+        },
+        {
+          "d": "欧洲货币一体化迈出关键一步。",
+          "t": "欧元在欧盟十一国正式启用，货币一体化迈出关键一步",
+          "y": 1999
+        }
+      ],
+      "0102": [
+        {
+          "d": "二战盟国统一宣示。",
+          "t": "同盟国发表《联合国家宣言》，反法西斯阵线成形",
+          "y": 1942
+        },
+        {
+          "d": "人类探测器首次近距离掠过月球。",
+          "t": "苏联月球1号成为首个飞越月球的航天器",
+          "y": 1959
+        }
+      ],
+      "0103": [
+        {
+          "d": "独立战争北部战线转机。",
+          "t": "普林斯顿战役美军再胜英军，独立战争北部转机",
+          "y": 1777
+        },
+        {
+          "d": "美国版图向北极扩张。",
+          "t": "阿拉斯加成为美国第 49 个州",
+          "y": 1959
+        }
+      ],
+      "0104": [
+        {
+          "d": "经典力学与微积分的奠基人诞生。",
+          "t": "牛顿诞生，经典力学由此奠基",
+          "y": 1643
+        },
+        {
+          "d": "火星车开始实地勘察红色星球。",
+          "t": "美国勇气号火星车成功着陆，开始探索火星",
+          "y": 2004
+        }
+      ],
+      "0105": [
+        {
+          "d": "无线电通信走向实用。",
+          "t": "无线电先驱马可尼取得无线电通信专利",
+          "y": 1896
+        }
+      ],
+      "0106": [
+        {
+          "d": "远距离即时通信初现。",
+          "t": "莫尔斯公开演示电报，电信时代将至",
+          "y": 1838
+        },
+        {
+          "d": "美国西南版图确定。",
+          "t": "新墨西哥州成为美国第 47 个州",
+          "y": 1912
+        },
+        {
+          "d": "战后人权话语的重要基石。",
+          "t": "罗斯福提出「四大自由」，成为战后人权话语基石",
+          "y": 1941
+        }
+      ],
+      "0107": [
+        {
+          "d": "直接证据撼动「地球中心说」。",
+          "t": "伽利略发现木星四大卫星，日心说再添铁证",
+          "y": 1610
+        },
+        {
+          "d": "洲际即时语音通信成真。",
+          "t": "人类首次跨大西洋电话通话成功",
+          "y": 1927
+        }
+      ],
+      "0108": [
+        {
+          "d": "摇滚乐之王诞生。",
+          "t": "猫王普雷斯利诞生，摇滚乐时代来临",
+          "y": 1935
+        }
+      ],
+      "0109": [
+        {
+          "d": "原子结构模型由此面世。",
+          "t": "物理学家玻尔诞生，原子结构模型由此面世",
+          "y": 1905
+        },
+        {
+          "d": "智能手机时代开启，移动互联网普及。",
+          "t": "苹果发布第一代 iPhone，智能手机时代开启",
+          "y": 2007
+        }
+      ],
+      "0110": [
+        {
+          "d": "首个普遍性国际安全组织登场。",
+          "t": "国际联盟在日内瓦召开首次大会",
+          "y": 1920
+        },
+        {
+          "d": "联合国主要议事机构登场。",
+          "t": "首届联合国大会在伦敦召开，国际社会的新论坛",
+          "y": 1946
+        }
+      ],
+      "0111": [
+        {
+          "d": "糖尿病从绝症变为可治，拯救无数生命。",
+          "t": "胰岛素首次被用于糖尿病人的治疗",
+          "y": 1922
+        }
+      ],
+      "0112": [
+        {
+          "d": "喷气时代全球抵达成为现实。",
+          "t": "美国飞机首次完成不落地环球飞行",
+          "y": 1967
+        }
+      ],
+      "0113": [
+        {
+          "d": "欧洲安全格局生变。",
+          "t": "西班牙加入北约，欧洲安全格局生变",
+          "y": 1986
+        }
+      ],
+      "0114": [
+        {
+          "d": "中美直接贸易的早期开端。",
+          "t": "美国独立后首批商船驶抵广州，中美贸易开端",
+          "y": 1784
+        },
+        {
+          "d": "盟国确立「无条件投降」战略。",
+          "t": "卡萨布兰卡会议，盟国确立无条件投降战略",
+          "y": 1943
+        }
+      ],
+      "0115": [
+        {
+          "d": "英格兰黄金时代开启。",
+          "t": "伊丽莎白一世加冕英格兰女王，开启黄金时代",
+          "y": 1559
+        },
+        {
+          "d": "全民协作的自由百科全书诞生。",
+          "t": "维基百科正式上线，人人可编辑的百科全书诞生",
+          "y": 2001
+        }
+      ],
+      "0116": [
+        {
+          "d": "俄国首位沙皇加冕。",
+          "t": "伊凡四世加冕为沙皇，俄罗斯中央集权国家成形",
+          "y": 1547
+        },
+        {
+          "d": "深刻影响美国社会与黑市。",
+          "t": "美国禁酒令正式生效，社会风气剧变",
+          "y": 1920
+        }
+      ],
+      "0117": [
+        {
+          "d": "欧洲人首次记录夏威夷群岛。",
+          "t": "库克船长发现夏威夷群岛",
+          "y": 1778
+        },
+        {
+          "d": "南极竞赛的悲壮一幕。",
+          "t": "斯科特探险队抵达南极，憾失最先抵达的荣誉",
+          "y": 1912
+        },
+        {
+          "d": "冷战后首场大规模高科技局部战争。",
+          "t": "海湾战争「沙漠风暴」行动开始，多国部队空袭伊拉克",
+          "y": 1991
+        }
+      ],
+      "0118": [
+        {
+          "d": "太平洋地图被大幅拓展。",
+          "t": "库克船长的航行拓展了太平洋地图",
+          "y": 1778
+        },
+        {
+          "d": "一战后国际秩序构想，催生国联。",
+          "t": "威尔逊提出十四点原则，描绘战后世界秩序",
+          "y": 1919
+        }
+      ],
+      "0119": [
+        {
+          "d": "美国文学先驱诞生。",
+          "t": "美国文学之父爱伦·坡诞生",
+          "y": 1809
+        },
+        {
+          "d": "人类首次固定影像。",
+          "t": "达盖尔公布银版摄影法，摄影术诞生",
+          "y": 1839
+        },
+        {
+          "d": "苏联探测器首次月面软着陆。",
+          "t": "苏联无人探测器首次在月球表面软着陆",
+          "y": 1966
+        }
+      ],
+      "0120": [
+        {
+          "d": "代议制政府的雏形初现。",
+          "t": "英格兰召开首次议会，代议制政府雏形初现",
+          "y": 1265
+        },
+        {
+          "d": "美国走出大萧条的关键期。",
+          "t": "富兰克林·罗斯福第二次就任总统，新政深化",
+          "y": 1937
+        },
+        {
+          "d": "444 天危机落幕，外交僵局解除。",
+          "t": "伊朗人质危机在 444 天后和平落幕",
+          "y": 1981
+        }
+      ],
+      "0121": [
+        {
+          "d": "法国君主制被推翻，革命走向激进。",
+          "t": "法王路易十六被送上断头台，法国大革命走向激进",
+          "y": 1793
+        },
+        {
+          "d": "世界首艘核动力潜艇下水。",
+          "t": "第一艘核动力潜艇鹦鹉螺号下水",
+          "y": 1954
+        }
+      ],
+      "0122": [
+        {
+          "d": "俄国革命序幕拉开。",
+          "t": "圣彼得堡爆发流血星期日，俄国革命序幕拉开",
+          "y": 1905
+        }
+      ],
+      "0123": [
+        {
+          "d": "女性从医史上的破冰者。",
+          "t": "伊丽莎白·布莱克威尔成为首位获得医学学位的女性",
+          "y": 1849
+        },
+        {
+          "d": "人类首次从太空俯瞰地球。",
+          "t": "人造卫星首次从太空发回照片",
+          "y": 1957
+        }
+      ],
+      "0124": [
+        {
+          "d": "淘金热震动世界，加州迅速繁荣。",
+          "t": "加州发现金矿，引发震动世界的淘金热",
+          "y": 1848
+        },
+        {
+          "d": "二战领袖的最后谢幕。",
+          "t": "丘吉尔葬礼举行，二战领袖最后谢幕",
+          "y": 1965
+        }
+      ],
+      "0125": [
+        {
+          "d": "冬季运动有了专属的奥运舞台。",
+          "t": "第一届冬季奥运会在法国夏蒙尼开幕",
+          "y": 1924
+        }
+      ],
+      "0126": [
+        {
+          "d": "英国在澳洲殖民的开端。",
+          "t": "首批英国殖民者在悉尼湾登陆，澳大利亚殖民开端",
+          "y": 1788
+        },
+        {
+          "d": "结束英殖民，民主共和确立。",
+          "t": "印度宣布成立共和国，结束英殖民统治",
+          "y": 1950
+        }
+      ],
+      "0127": [
+        {
+          "d": "纳粹灭绝营被解放，揭露滔天罪行。",
+          "t": "苏联红军解放奥斯维辛集中营",
+          "y": 1945
+        },
+        {
+          "d": "航天安全警醒，催生严苛规范。",
+          "t": "阿波罗1号地面演练突发火灾，三名宇航员罹难",
+          "y": 1967
+        }
+      ],
+      "0128": [
+        {
+          "d": "私人慈善推动科研。",
+          "t": "卡耐基研究所成立，基础科学获长期资助",
+          "y": 1902
+        },
+        {
+          "d": "航天事故之痛，七名宇航员罹难。",
+          "t": "挑战者号航天飞机升空后爆炸，七名宇航员遇难",
+          "y": 1986
+        }
+      ],
+      "0129": [
+        {
+          "d": "汽车时代的序章。",
+          "t": "本茨为三轮汽车申请专利，汽车时代序章",
+          "y": 1886
+        }
+      ],
+      "0130": [
+        {
+          "d": "纳粹上台，二战与种族迫害根源。",
+          "t": "希特勒被任命为德国总理，纳粹掌权之路开启",
+          "y": 1933
+        }
+      ],
+      "0131": [
+        {
+          "d": "美国首颗卫星入轨，太空竞赛升温。",
+          "t": "美国首颗人造卫星探险者1号升空，发现范艾伦辐射带",
+          "y": 1958
+        }
+      ],
+      "0201": [
+        {
+          "d": "人类首次抵达地球最深处。",
+          "t": "四人首次乘深海艇下潜到马里亚纳海沟底部",
+          "y": 1960
+        },
+        {
+          "d": "航天返航悲剧，七名宇航员遇难。",
+          "t": "哥伦比亚号航天飞机返航时解体，七名宇航员遇难",
+          "y": 2003
+        }
+      ],
+      "0202": [
+        {
+          "d": "全球环保合作有了常设机构。",
+          "t": "联合国环境规划署成立，全球环保合作起步",
+          "y": 1971
+        }
+      ],
+      "0203": [
+        {
+          "d": "废奴后的政治权利延伸。",
+          "t": "美国宪法第十五条修正案批准，黑人男性获投票权",
+          "y": 1870
+        },
+        {
+          "d": "极地系统观测起步。",
+          "t": "格陵兰极地科考进入系统记录时代",
+          "y": 1959
+        }
+      ],
+      "0204": [
+        {
+          "d": "美国内战阴云密布。",
+          "t": "美国南方诸州成立美利坚联盟国，内战阴云密布",
+          "y": 1861
+        },
+        {
+          "d": "太平洋战场转折之一。",
+          "t": "美军解放马尼拉，太平洋战场转折点之一",
+          "y": 1945
+        },
+        {
+          "d": "南亚去殖民化又一页。",
+          "t": "锡兰（今斯里兰卡）宣布独立",
+          "y": 1948
+        }
+      ],
+      "0205": [
+        {
+          "d": "拉美社会改革先声。",
+          "t": "墨西哥颁布新宪法，拉美社会改革之先声",
+          "y": 1917
+        }
+      ],
+      "0206": [
+        {
+          "d": "英国进入长统治时代。",
+          "t": "伊丽莎白二世继位，英国进入长统治时代",
+          "y": 1952
+        }
+      ],
+      "0207": [
+        {
+          "d": "英伦摇滚席卷全球乐坛。",
+          "t": "披头士首次登陆美国演出，英伦音乐席卷乐坛",
+          "y": 1964
+        }
+      ],
+      "0208": [
+        {
+          "d": "首个社会主义大国成形。",
+          "t": "苏联宣布成立，首个社会主义大国成形",
+          "y": 1922
+        }
+      ],
+      "0209": [
+        {
+          "d": "宽体客机时代来临。",
+          "t": "波音747首飞成功，宽体客机时代来临",
+          "y": 1969
+        }
+      ],
+      "0210": [
+        {
+          "d": "美国载人航天士气大振。",
+          "t": "约翰·格伦成为首位绕地球飞行的美国宇航员",
+          "y": 1962
+        }
+      ],
+      "0211": [
+        {
+          "d": "宗教朝圣地的由来。",
+          "t": "卢尔德因传说成为著名朝圣地",
+          "y": 1858
+        },
+        {
+          "d": "英国首位女首相的前奏。",
+          "t": "玛格丽特·撒切尔当选英国保守党领袖",
+          "y": 1975
+        },
+        {
+          "d": "种族隔离走向终结的曙光。",
+          "t": "南非总统德克勒克宣布将释放曼德拉，种族隔离走向终结",
+          "y": 1990
+        }
+      ],
+      "0212": [
+        {
+          "d": "进化论将改写人类对自身的认识。",
+          "t": "达尔文诞生，进化论将改写人类对自身的认识",
+          "y": 1809
+        }
+      ],
+      "0213": [
+        {
+          "d": "君主立宪制由此定型。",
+          "t": "英国议会通过权利法案，君主立宪制定型",
+          "y": 1689
+        },
+        {
+          "d": "二战最具争议的空袭之一。",
+          "t": "德累斯顿大轰炸，二战中最具争议的空袭之一",
+          "y": 1945
+        }
+      ],
+      "0214": [
+        {
+          "d": "黑帮火并震惊全美。",
+          "t": "芝加哥情人节枪击案，黑帮火并震惊全美",
+          "y": 1929
+        }
+      ],
+      "0215": [
+        {
+          "d": "英国货币体系现代化。",
+          "t": "英国将货币改为十进制，旧币制退出历史",
+          "y": 1971
+        }
+      ],
+      "0216": [
+        {
+          "d": "图坦卡蒙宝藏惊艳世界。",
+          "t": "卡特打开图坦卡蒙墓室，惊艳世界",
+          "y": 1923
+        }
+      ],
+      "0217": [
+        {
+          "d": "战俘待遇有了人道底线。",
+          "t": "首次日内瓦公约通过，战俘待遇有了人道底线",
+          "y": 1864
+        }
+      ],
+      "0218": [
+        {
+          "d": "近代科学革命巨匠降生。",
+          "t": "伽利略诞生于意大利比萨",
+          "y": 1564
+        },
+        {
+          "d": "太阳系边界被重新定义。",
+          "t": "冥王星被汤博发现，太阳系边界被重新定义",
+          "y": 1930
+        }
+      ],
+      "0219": [
+        {
+          "d": "日心说将颠覆千年宇宙观。",
+          "t": "哥白尼诞生，日心说将颠覆千年宇宙观",
+          "y": 1473
+        },
+        {
+          "d": "战时族群歧视的污点。",
+          "t": "罗斯福签署行政令，日裔美国人被强制关押",
+          "y": 1942
+        }
+      ],
+      "0220": [
+        {
+          "d": "美国航天再振士气。",
+          "t": "格伦绕地球三圈凯旋，美国航天士气大振",
+          "y": 1962
+        }
+      ],
+      "0221": [
+        {
+          "d": "改写现代政治的经典问世。",
+          "t": "《共产党宣言》在伦敦出版，改写现代政治",
+          "y": 1848
+        }
+      ],
+      "0222": [
+        {
+          "d": "南北矛盾暂得平衡。",
+          "t": "美国通过密苏里妥协案，南北矛盾暂得平衡",
+          "y": 1819
+        }
+      ],
+      "0223": [
+        {
+          "d": "印刷术革命席卷欧洲。",
+          "t": "古腾堡圣经印刷完成，印刷术革命席卷欧洲",
+          "y": 1455
+        }
+      ],
+      "0224": [
+        {
+          "d": "公历由此颁布，沿用至今。",
+          "t": "教皇格列高利十三世颁布新历法（公历）",
+          "y": 1582
+        },
+        {
+          "d": "远东格局剧变。",
+          "t": "日军占领新加坡，远东格局剧变",
+          "y": 1942
+        }
+      ],
+      "0225": [
+        {
+          "d": "英格兰与罗马教廷决裂加深。",
+          "t": "教皇将英格兰女王伊丽莎白一世逐出教会",
+          "y": 1570
+        }
+      ],
+      "0226": [
+        {
+          "d": "百日王朝开启。",
+          "t": "拿破仑从厄尔巴岛逃回法国，百日王朝开启",
+          "y": 1815
+        },
+        {
+          "d": "二战防空技术革命。",
+          "t": "雷达首次被用于探测飞机，二战防空技术革命",
+          "y": 1935
+        }
+      ],
+      "0227": [
+        {
+          "d": "改写美国西部水利。",
+          "t": "胡佛水坝建成，改写美国西部水利",
+          "y": 1933
+        }
+      ],
+      "0228": [
+        {
+          "d": "生命科学进入分子时代。",
+          "t": "沃森与克里克揭示 DNA 双螺旋结构，生命科学新纪元",
+          "y": 1953
+        }
+      ],
+      "0229": [
+        {
+          "d": "航行传奇中的一幕。",
+          "t": "哥伦布在牙买加利用月食震慑原住民，航行传奇一幕",
+          "y": 1504
+        },
+        {
+          "d": "弱小国家抗敌的坚守。",
+          "t": "闰日时节，芬兰在冬季战争中坚守",
+          "y": 1940
+        }
+      ],
+      "0301": [
+        {
+          "d": "世界首个国家公园诞生。",
+          "t": "黄石国家公园设立，世界首个国家公园诞生",
+          "y": 1872
+        }
+      ],
+      "0302": [
+        {
+          "d": "儿童文学多了奇思妙想。",
+          "t": "苏斯博士诞生，儿童文学多了奇思妙想",
+          "y": 1904
+        },
+        {
+          "d": "NBA 单场得分纪录。",
+          "t": "张伯伦单场砍下 100 分，篮球史上的得分传奇",
+          "y": 1962
+        }
+      ],
+      "0303": [
+        {
+          "d": "美国版图南扩。",
+          "t": "佛罗里达成为美国第 27 个州",
+          "y": 1845
+        }
+      ],
+      "0304": [
+        {
+          "d": "美国政府运转起步。",
+          "t": "美国首届国会在纽约开幕",
+          "y": 1789
+        },
+        {
+          "d": "新政开启，美国直面大萧条。",
+          "t": "罗斯福首次就任美国总统，誓言战胜恐惧本身",
+          "y": 1933
+        }
+      ],
+      "0305": [
+        {
+          "d": "北美与宗主国矛盾激化。",
+          "t": "波士顿惨案，北美殖民地与宗主国矛盾激化",
+          "y": 1770
+        }
+      ],
+      "0306": [
+        {
+          "d": "得州独立悲壮一页。",
+          "t": "阿拉莫之战，得州独立战争中的悲壮一页",
+          "y": 1836
+        },
+        {
+          "d": "撒哈拉以南非洲去殖民化开端。",
+          "t": "加纳独立，撒哈拉以南非洲殖民体系开始崩塌",
+          "y": 1957
+        }
+      ],
+      "0307": [
+        {
+          "d": "人类沟通方式被永远改变。",
+          "t": "贝尔获得电话专利，人类沟通方式被永远改变",
+          "y": 1876
+        },
+        {
+          "d": "凡尔赛体系被撕开。",
+          "t": "希特勒重占莱茵兰，凡尔赛体系被撕开",
+          "y": 1936
+        }
+      ],
+      "0308": [
+        {
+          "d": "女性权益运动的重要节点。",
+          "t": "首个国际妇女节举行，女性平权登上世界舞台",
+          "y": 1911
+        },
+        {
+          "d": "沙皇统治轰然倒塌。",
+          "t": "俄国二月革命，沙皇统治轰然倒塌",
+          "y": 1917
+        }
+      ],
+      "0309": [
+        {
+          "d": "流行文化新符号诞生。",
+          "t": "芭比娃娃在纽约玩具展亮相，流行文化新符号",
+          "y": 1959
+        }
+      ],
+      "0310": [
+        {
+          "d": "电话第一次说出人声。",
+          "t": "贝尔第一次通过电话说出「沃森先生，过来一下」",
+          "y": 1876
+        }
+      ],
+      "0311": [
+        {
+          "d": "环保警钟敲响。",
+          "t": "首次发现同温层臭氧空洞，环保警钟敲响",
+          "y": 1985
+        },
+        {
+          "d": "日本近代最严重天然灾难之一。",
+          "t": "东日本大地震引发海啸，福岛核事故由此触发",
+          "y": 2011
+        }
+      ],
+      "0312": [
+        {
+          "d": "中国两千年帝制终结。",
+          "t": "清帝溥仪退位，中国两千年帝制终结",
+          "y": 1912
+        },
+        {
+          "d": "非暴力不合作走向高潮。",
+          "t": "甘地发起食盐进军，非暴力不合作走向高潮",
+          "y": 1930
+        },
+        {
+          "d": "纳粹扩张迈出危险一步。",
+          "t": "纳粹德国吞并奥地利，德奥合并",
+          "y": 1938
+        }
+      ],
+      "0313": [
+        {
+          "d": "世界时间有了统一基准。",
+          "t": "英国确立格林尼治为世界本初子午线",
+          "y": 1884
+        }
+      ],
+      "0314": [
+        {
+          "d": "相对论将重塑时空。",
+          "t": "爱因斯坦诞生，相对论将重塑时空",
+          "y": 1879
+        }
+      ],
+      "0315": [
+        {
+          "d": "罗马共和走向帝制的前夜。",
+          "t": "恺撒在元老院遇刺，留下「吾亦子也？」的千古绝响",
+          "y": 44
+        }
+      ],
+      "0316": [
+        {
+          "d": "液体火箭航天梦起飞。",
+          "t": "戈达德发射世界首枚液体燃料火箭，航天梦起飞",
+          "y": 1926
+        }
+      ],
+      "0317": [
+        {
+          "d": "爱尔兰守护圣徒的传说。",
+          "t": "据传圣帕特里克逝世，爱尔兰守护圣徒的传说流传",
+          "y": 461
+        }
+      ],
+      "0318": [
+        {
+          "d": "人类首次走出舱外。",
+          "t": "苏联上升2号宇航员完成首次太空行走",
+          "y": 1965
+        }
+      ],
+      "0319": [
+        {
+          "d": "世纪瘟疫最早的记录。",
+          "t": "西班牙大流感在堪萨斯军营首次被记录",
+          "y": 1918
+        },
+        {
+          "d": "太平洋血战之最。",
+          "t": "硫磺岛战役结束，太平洋血战之最",
+          "y": 1945
+        }
+      ],
+      "0320": [
+        {
+          "d": "反奴情绪高涨，推动废奴。",
+          "t": "斯托夫人《汤姆叔叔的小屋》出版，反奴情绪高涨",
+          "y": 1852
+        }
+      ],
+      "0321": [
+        {
+          "d": "拉美首个摆脱殖民与奴隶制的国家。",
+          "t": "海地独立，拉美首个摆脱殖民与奴隶制的国家",
+          "y": 1804
+        },
+        {
+          "d": "南非种族隔离的暴力一页。",
+          "t": "沙佩维尔惨案，南非种族隔离的暴力一页",
+          "y": 1960
+        }
+      ],
+      "0323": [
+        {
+          "d": "北美内陆绘入地图。",
+          "t": "刘易斯与克拉克远征结束，北美内陆绘入地图",
+          "y": 1806
+        },
+        {
+          "d": "军备竞赛升级。",
+          "t": "美国宣布星球大战计划，军备竞赛升级",
+          "y": 1983
+        }
+      ],
+      "0324": [
+        {
+          "d": "史上最严重海洋污染之一。",
+          "t": "埃克森瓦尔迪兹号漏油，史上最严重海洋污染之一",
+          "y": 1989
+        }
+      ],
+      "0325": [
+        {
+          "d": "废奴运动里程碑。",
+          "t": "英国通过废除奴隶贸易法案，废奴运动里程碑",
+          "y": 1807
+        },
+        {
+          "d": "欧洲经济共同体成立。",
+          "t": "《罗马条约》签署，欧洲经济共同体成立",
+          "y": 1957
+        }
+      ],
+      "0326": [
+        {
+          "d": "南亚新生国家诞生。",
+          "t": "孟加拉国宣布独立",
+          "y": 1971
+        }
+      ],
+      "0327": [
+        {
+          "d": "欧洲人抵佛罗里达。",
+          "t": "西班牙探险家庞塞·德莱昂抵达佛罗里达",
+          "y": 1513
+        }
+      ],
+      "0328": [
+        {
+          "d": "土耳其首都定名。",
+          "t": "土耳其首都正式定名为安卡拉",
+          "y": 1930
+        }
+      ],
+      "0329": [
+        {
+          "d": "医学局部麻醉开端。",
+          "t": "可卡因首次被用于医学局部麻醉",
+          "y": 1886
+        },
+        {
+          "d": "丑闻关键证据浮现。",
+          "t": "水门事件中最关键的录音带被提及",
+          "y": 1974
+        }
+      ],
+      "0330": [
+        {
+          "d": "美国廉价获得广袤领土。",
+          "t": "俄国将阿拉斯加卖给美国，每英亩仅约两美分",
+          "y": 1867
+        },
+        {
+          "d": "保守主义回潮。",
+          "t": "里根就任美国总统，保守主义回潮",
+          "y": 1981
+        }
+      ],
+      "0401": [
+        {
+          "d": "个人计算机革命起点。",
+          "t": "苹果公司在车库里成立，个人计算机革命起点",
+          "y": 1976
+        }
+      ],
+      "0402": [
+        {
+          "d": "远程兵力投送的教科书战例。",
+          "t": "英阿马岛战争爆发，远程兵力投送的教科书战例",
+          "y": 1982
+        }
+      ],
+      "0403": [
+        {
+          "d": "移动通信时代开启。",
+          "t": "第一通移动电话从街头拨出",
+          "y": 1973
+        }
+      ],
+      "0404": [
+        {
+          "d": "冷战军事同盟定型。",
+          "t": "北约成立，冷战军事同盟定型",
+          "y": 1949
+        },
+        {
+          "d": "美国民权运动失去领袖。",
+          "t": "马丁·路德·金遇刺，美国民权运动失去领袖",
+          "y": 1968
+        }
+      ],
+      "0405": [
+        {
+          "d": "跨文化交流的象征。",
+          "t": "印第安公主波卡洪塔斯在英逝世，跨文化交流的象征",
+          "y": 1614
+        }
+      ],
+      "0406": [
+        {
+          "d": "现代奥运在发源地重生。",
+          "t": "现代第一届夏季奥运会在雅典开幕",
+          "y": 1896
+        },
+        {
+          "d": "北极探险竞赛的终点。",
+          "t": "皮尔里抵达北极，探险竞赛的终点",
+          "y": 1909
+        }
+      ],
+      "0407": [
+        {
+          "d": "百日之内数十万人罹难。",
+          "t": "卢旺达大屠杀开始，百日之内数十万人罹难",
+          "y": 1994
+        }
+      ],
+      "0408": [
+        {
+          "d": "西班牙民主化启动。",
+          "t": "西班牙独裁者佛朗哥逝世，民主化启动",
+          "y": 1973
+        }
+      ],
+      "0409": [
+        {
+          "d": "美国南方败局已定。",
+          "t": "彼得斯堡失守，美国南方败局已定",
+          "y": 1865
+        },
+        {
+          "d": "四年内战走向落幕。",
+          "t": "南军统帅李向格兰特投降，美国内战接近终结",
+          "y": 1865
+        }
+      ],
+      "0410": [
+        {
+          "d": "驶向命运的不归之旅。",
+          "t": "泰坦尼克号从南安普顿启航，驶向命运",
+          "y": 1912
+        }
+      ],
+      "0411": [
+        {
+          "d": "百日王朝前奏。",
+          "t": "拿破仑被流放厄尔巴岛，百日王朝前奏",
+          "y": 1814
+        }
+      ],
+      "0412": [
+        {
+          "d": "人类首次进入太空。",
+          "t": "加加林乘东方1号升空，人类首次进入太空",
+          "y": 1961
+        },
+        {
+          "d": "超声速飞行的隐身化探索。",
+          "t": "美国首次静音超声速飞机试飞",
+          "y": 1967
+        }
+      ],
+      "0413": [
+        {
+          "d": "宗教宽容的一线曙光。",
+          "t": "法国南特敕令颁布，宗教宽容的一线曙光",
+          "y": 1598
+        },
+        {
+          "d": "惊险生还的航天奇迹。",
+          "t": "阿波罗13号氧气罐爆炸，惊险生还",
+          "y": 1970
+        }
+      ],
+      "0414": [
+        {
+          "d": "和平时期最惨烈海难之一。",
+          "t": "泰坦尼克号在北大西洋撞上冰山，两小时后沉没",
+          "y": 1912
+        },
+        {
+          "d": "美国大平原生态危机顶峰。",
+          "t": "美国沙尘暴最严重的「黑色星期天」",
+          "y": 1935
+        }
+      ],
+      "0415": [
+        {
+          "d": "灾难中的救援与希望。",
+          "t": "泰坦尼克号的幸存者被卡帕西亚号救起",
+          "y": 1912
+        }
+      ],
+      "0416": [
+        {
+          "d": "绝境中的尊严抵抗。",
+          "t": "华沙犹太区起义爆发，绝望中的抵抗",
+          "y": 1943
+        },
+        {
+          "d": "航运安全与监管受拷问。",
+          "t": "韩国世越号客轮沉没，举国哀恸",
+          "y": 2014
+        }
+      ],
+      "0417": [
+        {
+          "d": "美国干预古巴的失败。",
+          "t": "猪湾事件，美国支持的古巴流亡者登陆失败",
+          "y": 1961
+        },
+        {
+          "d": "险情之后安全回家。",
+          "t": "阿波罗13号宇航员安全返回地球",
+          "y": 1970
+        }
+      ],
+      "0418": [
+        {
+          "d": "美国独立战争打响。",
+          "t": "列克星敦枪声，美国独立战争打响",
+          "y": 1775
+        },
+        {
+          "d": "城市在火海中重生。",
+          "t": "旧金山大地震，城市在火海中重生",
+          "y": 1906
+        }
+      ],
+      "0419": [
+        {
+          "d": "独立战争第一战。",
+          "t": "列克星敦之战，美国独立战争第一战",
+          "y": 1775
+        },
+        {
+          "d": "美国执法惨剧。",
+          "t": "美国闯入韦科庄园，惨剧收场",
+          "y": 1993
+        }
+      ],
+      "0420": [
+        {
+          "d": "校园安全议题震动美国。",
+          "t": "科伦拜校园枪击案，震动美国的校园安全议题",
+          "y": 1999
+        }
+      ],
+      "0421": [
+        {
+          "d": "罗马建城的传说。",
+          "t": "传说中罗慕路斯建立罗马城",
+          "y": 753
+        },
+        {
+          "d": "得州独立决定性胜利。",
+          "t": "得州独立军在圣哈辛托大败墨军",
+          "y": 1836
+        }
+      ],
+      "0422": [
+        {
+          "d": "欧洲人抵巴西海岸。",
+          "t": "卡布拉尔抵达巴西海岸",
+          "y": 1500
+        },
+        {
+          "d": "全球环保运动兴起。",
+          "t": "首个世界地球日，全球环保运动兴起",
+          "y": 1970
+        }
+      ],
+      "0423": [
+        {
+          "d": "文学双子星同日陨落。",
+          "t": "塞万提斯与莎士比亚同日逝世，文学双子星陨落",
+          "y": 1616
+        }
+      ],
+      "0424": [
+        {
+          "d": "美国知识殿堂奠基。",
+          "t": "美国国会图书馆成立，知识殿堂奠基",
+          "y": 1800
+        },
+        {
+          "d": "爱尔兰独立运动的先声。",
+          "t": "爱尔兰复活节起义爆发",
+          "y": 1916
+        }
+      ],
+      "0425": [
+        {
+          "d": "一战中代价惨重的登陆。",
+          "t": "加里波利战役，一战中代价惨重的登陆",
+          "y": 1915
+        },
+        {
+          "d": "结构生物学诞生。",
+          "t": "DNA 双螺旋论文在《自然》发表，结构生物学诞生",
+          "y": 1953
+        }
+      ],
+      "0426": [
+        {
+          "d": "东非联合共和国成立。",
+          "t": "坦桑尼亚联合共和国成立",
+          "y": 1964
+        },
+        {
+          "d": "史上最严重核事故。",
+          "t": "切尔诺贝利核电站爆炸，史上最严重核事故",
+          "y": 1986
+        }
+      ],
+      "0427": [
+        {
+          "d": "西非摆脱殖民独立。",
+          "t": "塞拉利昂独立",
+          "y": 1961
+        }
+      ],
+      "0428": [
+        {
+          "d": "海上传奇叛变。",
+          "t": "邦蒂号军舰上发生叛变，海上传奇上演",
+          "y": 1789
+        },
+        {
+          "d": "法西斯头目伏法。",
+          "t": "墨索里尼被游击队处决",
+          "y": 1945
+        }
+      ],
+      "0429": [
+        {
+          "d": "种族矛盾的总爆发。",
+          "t": "洛杉矶骚乱，种族矛盾的总爆发",
+          "y": 1992
+        }
+      ],
+      "0430": [
+        {
+          "d": "美国首位总统履新。",
+          "t": "华盛顿就任美国首任总统",
+          "y": 1789
+        },
+        {
+          "d": "第三帝国崩塌。",
+          "t": "希特勒在柏林地堡自杀，第三帝国崩塌",
+          "y": 1945
+        }
+      ],
+      "0501": [
+        {
+          "d": "曾是世界第一高楼。",
+          "t": "帝国大厦在纽约落成，世界第一高楼桂冠加身",
+          "y": 1931
+        }
+      ],
+      "0502": [
+        {
+          "d": "欧洲战场接近尾声。",
+          "t": "柏林守军向盟军投降，欧洲战场接近尾声",
+          "y": 1945
+        },
+        {
+          "d": "基地组织头目伏法。",
+          "t": "本·拉登被击毙，反恐战争标志性节点",
+          "y": 2011
+        }
+      ],
+      "0503": [
+        {
+          "d": "南北战争题材经典问世。",
+          "t": "玛格丽特·米切尔《飘》获普利策奖",
+          "y": 1937
+        },
+        {
+          "d": "美伊对峙延续。",
+          "t": "美国驻德黑兰使馆人质危机持续",
+          "y": 1979
+        }
+      ],
+      "0504": [
+        {
+          "d": "西葡瓜分新世界。",
+          "t": "教皇划定西葡瓜分新世界的分界线",
+          "y": 1493
+        },
+        {
+          "d": "波旁王朝短暂复辟。",
+          "t": "拿破仑退位，波旁王朝短暂复辟",
+          "y": 1814
+        }
+      ],
+      "0505": [
+        {
+          "d": "一代枭雄落幕。",
+          "t": "拿破仑在圣赫勒拿岛逝世",
+          "y": 1821
+        }
+      ],
+      "0506": [
+        {
+          "d": "飞艇时代落幕。",
+          "t": "兴登堡号飞艇在新泽西坠毁，飞艇时代落幕",
+          "y": 1937
+        },
+        {
+          "d": "人类突破四分钟一英里。",
+          "t": "罗杰·班尼斯特首次在四分钟内跑完一英里",
+          "y": 1954
+        }
+      ],
+      "0507": [
+        {
+          "d": "美国参战情绪升温。",
+          "t": "卢西塔尼亚号被击沉，美国卷入一战的情绪升温",
+          "y": 1915
+        }
+      ],
+      "0508": [
+        {
+          "d": "劳工争取八小时工作制。",
+          "t": "美国劳工争取八小时工作制的示威演变成干草市场事件",
+          "y": 1886
+        },
+        {
+          "d": "欧洲胜利日。",
+          "t": "纳粹德国无条件投降，欧洲战场胜利日",
+          "y": 1945
+        }
+      ],
+      "0509": [
+        {
+          "d": "美国幽默文学名篇连载。",
+          "t": "马克·吐温的幽默名篇开始连载",
+          "y": 1864
+        },
+        {
+          "d": "电视广播公开亮相。",
+          "t": "美国电视广播先驱首次公开展示",
+          "y": 1926
+        }
+      ],
+      "0510": [
+        {
+          "d": "中欧帝国巅峰期。",
+          "t": "奥匈帝国皇帝弗朗茨·约瑟夫加冕",
+          "y": 1869
+        },
+        {
+          "d": "临危受命领导英国。",
+          "t": "丘吉尔就任英国首相，临危受命",
+          "y": 1940
+        }
+      ],
+      "0511": [
+        {
+          "d": "东亚局势动荡。",
+          "t": "朝鲜东学党起义，东亚局势动荡",
+          "y": 1894
+        }
+      ],
+      "0512": [
+        {
+          "d": "法国大革命前奏。",
+          "t": "法国三级会议开幕",
+          "y": 1789
+        },
+        {
+          "d": "冷战首场危机落幕。",
+          "t": "柏林封锁解除，冷战第一场危机落幕",
+          "y": 1949
+        }
+      ],
+      "0513": [
+        {
+          "d": "跨大西洋奴隶贸易的痛史。",
+          "t": "首批非洲奴隶被运抵北美殖民地",
+          "y": 1619
+        },
+        {
+          "d": "戴高乐即将归来。",
+          "t": "法国五月危机，戴高乐即将归来",
+          "y": 1958
+        }
+      ],
+      "0514": [
+        {
+          "d": "英国北美首个永久定居点。",
+          "t": "英国在北美建立首个永久定居点詹姆斯敦",
+          "y": 1607
+        },
+        {
+          "d": "免疫学开端。",
+          "t": "爱德华·詹纳首次为男孩接种牛痘，免疫学开端",
+          "y": 1796
+        }
+      ],
+      "0515": [
+        {
+          "d": "莫卧儿帝国终结。",
+          "t": "印度民族大起义被镇压，莫卧儿帝国终结",
+          "y": 1858
+        }
+      ],
+      "0516": [
+        {
+          "d": "电影荣誉殿堂开启。",
+          "t": "第一届奥斯卡金像奖在好莱坞颁发",
+          "y": 1929
+        },
+        {
+          "d": "犹太人反抗被扑灭。",
+          "t": "华沙犹太区起义被德军镇压",
+          "y": 1943
+        }
+      ],
+      "0517": [
+        {
+          "d": "太平洋扩张的一笔。",
+          "t": "英国宣布吞并夏威夷群岛",
+          "y": 1900
+        },
+        {
+          "d": "种族融合在教育上的突破。",
+          "t": "美国最高法院裁定公立学校种族隔离违宪",
+          "y": 1954
+        },
+        {
+          "d": "丑闻在镜头前发酵。",
+          "t": "美国参议院举行水门事件听证会",
+          "y": 1973
+        }
+      ],
+      "0518": [
+        {
+          "d": "自我加冕的皇帝。",
+          "t": "拿破仑在巴黎加冕为皇帝",
+          "y": 1804
+        },
+        {
+          "d": "美国海外步子加大。",
+          "t": "美国在太平洋的扩张进入新阶段",
+          "y": 1896
+        }
+      ],
+      "0519": [
+        {
+          "d": "亨利八世宫廷血雨。",
+          "t": "安妮·博林被斩首，亨利八世的宫廷血雨",
+          "y": 1536
+        }
+      ],
+      "0520": [
+        {
+          "d": "新大陆发现者的结局。",
+          "t": "哥伦布在西班牙逝世，新大陆发现者的结局",
+          "y": 1506
+        },
+        {
+          "d": "单人跨大西洋飞行奇迹。",
+          "t": "林白单人驾驶圣路易斯号飞越大西洋，航空史奇迹",
+          "y": 1927
+        }
+      ],
+      "0521": [
+        {
+          "d": "人道救援组织诞生。",
+          "t": "美国红十字会成立",
+          "y": 1881
+        },
+        {
+          "d": "女性航空第一人。",
+          "t": "阿米莉亚·埃尔哈特飞越大西洋，女性航空第一人",
+          "y": 1932
+        }
+      ],
+      "0522": [
+        {
+          "d": "跨洋航运提速。",
+          "t": "蒸汽明轮首次成功横渡大西洋",
+          "y": 1843
+        },
+        {
+          "d": "史上最强地震之一。",
+          "t": "智利发生史上最强地震之一，海啸波及太平洋",
+          "y": 1960
+        }
+      ],
+      "0523": [
+        {
+          "d": "转投协约国。",
+          "t": "意大利加入一战，转投协约国",
+          "y": 1915
+        },
+        {
+          "d": "大萧条时期银行大盗落网。",
+          "t": "银行大盗迪林杰被击毙",
+          "y": 1934
+        }
+      ],
+      "0524": [
+        {
+          "d": "纽约核心由此而来。",
+          "t": "荷兰人从原住民手中购得曼哈顿岛",
+          "y": 1626
+        },
+        {
+          "d": "电报通信开端。",
+          "t": "塞缪尔·莫尔斯发出第一封电报",
+          "y": 1844
+        }
+      ],
+      "0525": [
+        {
+          "d": "美国宪章成形。",
+          "t": "宪法会议在费城召开，美国宪章成形",
+          "y": 1787
+        },
+        {
+          "d": "十年登月目标确立。",
+          "t": "肯尼迪宣布登月目标，十年内把人送上月球",
+          "y": 1961
+        }
+      ],
+      "0526": [
+        {
+          "d": "外科尝试进入心脏。",
+          "t": "人类首例心脏外科手术尝试",
+          "y": 1896
+        },
+        {
+          "d": "盟军绝处逢生。",
+          "t": "敦刻尔克大撤退开始，盟军绝处逢生",
+          "y": 1940
+        }
+      ],
+      "0527": [
+        {
+          "d": "一战和约草案。",
+          "t": "巴黎和会签订对德和约草案",
+          "y": 1919
+        },
+        {
+          "d": "工程奇迹通车。",
+          "t": "金门大桥在旧金山建成通车，工程奇迹",
+          "y": 1937
+        }
+      ],
+      "0528": [
+        {
+          "d": "高加索新生共和国。",
+          "t": "亚塞拜然民主共和国成立",
+          "y": 1918
+        }
+      ],
+      "0529": [
+        {
+          "d": "千年拜占庭终结。",
+          "t": "君士坦丁堡陷落，千年拜占庭帝国终结",
+          "y": 1453
+        },
+        {
+          "d": "人类首登世界之巅。",
+          "t": "希拉里与丹增登顶珠峰，人类首次站在世界之巅",
+          "y": 1953
+        }
+      ],
+      "0530": [
+        {
+          "d": "民族女英雄被焚。",
+          "t": "圣女贞德在卢昂被烧死",
+          "y": 1431
+        },
+        {
+          "d": "铁路枢纽典范。",
+          "t": "纽约中央车站启用，铁路枢纽的典范",
+          "y": 1913
+        }
+      ],
+      "0531": [
+        {
+          "d": "巴黎地标惊艳世界。",
+          "t": "埃菲尔铁塔在巴黎世界博览会落成，惊艳世界",
+          "y": 1889
+        },
+        {
+          "d": "移民政策的歧视一页。",
+          "t": "美国排华法案延长，移民政策争议",
+          "y": 1902
+        }
+      ],
+      "0601": [
+        {
+          "d": "反种族隔离的旗帜人物诞生。",
+          "t": "纳尔逊·曼德拉诞生，反种族隔离的旗帜",
+          "y": 1879
+        },
+        {
+          "d": "罗马尼亚独裁统治开端。",
+          "t": "罗马尼亚共产党领袖齐奥塞斯库上台",
+          "y": 1967
+        }
+      ],
+      "0602": [
+        {
+          "d": "斯拉夫民族主义的聚会。",
+          "t": "斯拉夫民族主义者召开布拉格大会",
+          "y": 1848
+        },
+        {
+          "d": "英国君主制的重要时刻。",
+          "t": "伊丽莎白二世在威斯敏斯特教堂加冕",
+          "y": 1953
+        }
+      ],
+      "0603": [
+        {
+          "d": "鸦片战争的导火索。",
+          "t": "林则徐在虎门销烟，鸦片战争的导火索",
+          "y": 1839
+        },
+        {
+          "d": "载人航天持续突破。",
+          "t": "首次太空行走后的轨道任务再获成功",
+          "y": 1965
+        }
+      ],
+      "0604": [
+        {
+          "d": "人类首次载人飞天。",
+          "t": "蒙戈尔菲兄弟的热气球首次载人飞行",
+          "y": 1783
+        },
+        {
+          "d": "三十三万盟军脱险。",
+          "t": "敦刻尔克撤退结束，三十三万盟军脱险",
+          "y": 1940
+        }
+      ],
+      "0605": [
+        {
+          "d": "教育走向开放。",
+          "t": "牛津大学放宽宗教限制，教育走向开放",
+          "y": 1829
+        },
+        {
+          "d": "中东版图迅速重塑。",
+          "t": "第三次中东战争（六日战争）爆发",
+          "y": 1967
+        }
+      ],
+      "0606": [
+        {
+          "d": "太平洋战场转折点。",
+          "t": "中途岛海战，太平洋战场的转折点",
+          "y": 1942
+        },
+        {
+          "d": "史上最大规模两栖作战。",
+          "t": "诺曼底登陆，史上最大规模两栖作战开启",
+          "y": 1944
+        }
+      ],
+      "0607": [
+        {
+          "d": "西葡瓜分海外世界。",
+          "t": "西葡签订托德西利亚斯条约，瓜分海外世界",
+          "y": 1494
+        },
+        {
+          "d": "教廷成为主权国家。",
+          "t": "梵蒂冈成为主权国家，拉特兰条约签订",
+          "y": 1929
+        }
+      ],
+      "0608": [
+        {
+          "d": "国际人道组织运作。",
+          "t": "红十字国际委员会正式运作",
+          "y": 1869
+        },
+        {
+          "d": "种族隔离制度确立。",
+          "t": "南非国民党上台， apartheid 制度确立",
+          "y": 1949
+        }
+      ],
+      "0609": [
+        {
+          "d": "美国殖民扩张的一页。",
+          "t": "美国在菲律宾的殖民战争推进",
+          "y": 1898
+        }
+      ],
+      "0610": [
+        {
+          "d": "殖民时代的猎巫狂热。",
+          "t": "塞勒姆女巫审判进入高潮",
+          "y": 1692
+        },
+        {
+          "d": "二战进一步扩大。",
+          "t": "意大利对英法宣战，二战进一步扩大",
+          "y": 1940
+        }
+      ],
+      "0611": [
+        {
+          "d": "英国染指澳洲东岸。",
+          "t": "库克船长在澳大利亚东岸登陆，命名新南威尔士",
+          "y": 1770
+        },
+        {
+          "d": "冷战中的和平呼声。",
+          "t": "肯尼迪在美利坚大学发表和平演说",
+          "y": 1963
+        }
+      ],
+      "0612": [
+        {
+          "d": "二战同盟协调。",
+          "t": "罗斯福与丘吉尔会晤，二战同盟协调",
+          "y": 1942
+        },
+        {
+          "d": "自由斗士身陷囹圄。",
+          "t": "纳尔逊·曼德拉被判终身监禁，自由斗士入狱",
+          "y": 1964
+        }
+      ],
+      "0613": [
+        {
+          "d": "灾后重建的一页。",
+          "t": "温哥华大地震后重建",
+          "y": 1886
+        },
+        {
+          "d": "婚姻平权的重要裁决。",
+          "t": "美国最高法院裁定在婚姻中种族隔离违宪",
+          "y": 1966
+        }
+      ],
+      "0614": [
+        {
+          "d": "美国独立战争建军。",
+          "t": "大陆会议设立大陆军，华盛顿受命统帅",
+          "y": 1775
+        },
+        {
+          "d": "美国国旗正式定型。",
+          "t": "星条旗正式成为美国国旗",
+          "y": 1777
+        }
+      ],
+      "0615": [
+        {
+          "d": "王权首受法律限制。",
+          "t": "英格兰国王约翰签署《大宪章》，王权首受限制",
+          "y": 1215
+        },
+        {
+          "d": "太平洋战场逼近日本。",
+          "t": "美军在塞班岛登陆，太平洋战场逼近日本",
+          "y": 1944
+        }
+      ],
+      "0616": [
+        {
+          "d": "文学纪念莎士比亚。",
+          "t": "莎士比亚环球剧院原址前的文学纪念",
+          "y": 1816
+        },
+        {
+          "d": "汽车工业巨头的起点。",
+          "t": "福特汽车公司成立",
+          "y": 1903
+        }
+      ],
+      "0617": [
+        {
+          "d": "英国海上崛起。",
+          "t": "弗兰西斯·德雷克完成环球航行，英国海上崛起",
+          "y": 1579
+        },
+        {
+          "d": "法美友谊象征抵港。",
+          "t": "自由女神像抵达纽约港，法美友谊的象征",
+          "y": 1885
+        }
+      ],
+      "0618": [
+        {
+          "d": "拿破仑彻底败北。",
+          "t": "滑铁卢战役，拿破仑彻底败于反法同盟",
+          "y": 1815
+        },
+        {
+          "d": "巴黎陷落，法国溃败。",
+          "t": "法国投降，巴黎陷落",
+          "y": 1940
+        }
+      ],
+      "0619": [
+        {
+          "d": "废奴立场进一步确立。",
+          "t": "美国国会禁止联邦军队遣返逃奴",
+          "y": 1862
+        },
+        {
+          "d": "海湾国家独立。",
+          "t": "科威特宣布独立",
+          "y": 1961
+        }
+      ],
+      "0620": [
+        {
+          "d": "法国大革命的关键誓约。",
+          "t": "法国国民议会宣布网球场宣誓，不制定宪法不解散",
+          "y": 1789
+        },
+        {
+          "d": "诺曼底补给线打通。",
+          "t": "美军攻占瑟堡港，诺曼底补给线打通",
+          "y": 1944
+        }
+      ],
+      "0621": [
+        {
+          "d": "横贯欧亚的钢铁大动脉。",
+          "t": "首次横贯西伯利亚铁路客运开通",
+          "y": 1908
+        },
+        {
+          "d": "拉美左翼受挫。",
+          "t": "哥伦比亚总统遇刺，拉美左翼政治受挫",
+          "y": 1948
+        }
+      ],
+      "0622": [
+        {
+          "d": "法国附庸政权成立。",
+          "t": "法国维希政权成立",
+          "y": 1940
+        },
+        {
+          "d": "纳粹入侵苏联，东线全面开战。",
+          "t": "巴巴罗萨行动，纳粹德国入侵苏联",
+          "y": 1941
+        }
+      ],
+      "0623": [
+        {
+          "d": "美国东西贯通。",
+          "t": "美国横贯大陆铁路建成通车",
+          "y": 1868
+        },
+        {
+          "d": "一战后秩序确立。",
+          "t": "凡尔赛和约正式生效，一战后秩序确立",
+          "y": 1919
+        }
+      ],
+      "0624": [
+        {
+          "d": "英国君主加冕。",
+          "t": "亨利八世加冕英格兰国王",
+          "y": 1509
+        },
+        {
+          "d": "政治家族的丑闻插曲。",
+          "t": "肯尼迪的兄长在小报丑闻中牵连",
+          "y": 1947
+        }
+      ],
+      "0625": [
+        {
+          "d": "卡斯特全军覆没。",
+          "t": "小大角战役，卡斯特将军全军覆没",
+          "y": 1876
+        },
+        {
+          "d": "冷战转为热战。",
+          "t": "朝鲜战争爆发，冷战转为热战",
+          "y": 1950
+        }
+      ],
+      "0626": [
+        {
+          "d": "苏联文艺方针确立。",
+          "t": "社会主义现实主义成为苏联文艺方针",
+          "y": 1925
+        },
+        {
+          "d": "国际组织诞生。",
+          "t": "联合国宪章在旧金山签署，国际组织诞生",
+          "y": 1945
+        }
+      ],
+      "0627": [
+        {
+          "d": "战后驻军调整。",
+          "t": "美军从德国莱茵兰撤军",
+          "y": 1923
+        },
+        {
+          "d": "多国介入朝鲜战争。",
+          "t": "朝鲜战争联合国军介入",
+          "y": 1950
+        }
+      ],
+      "0628": [
+        {
+          "d": "一战爆发的导火索。",
+          "t": "萨拉热窝刺杀，斐迪南大公遇刺引爆第一次世界大战",
+          "y": 1914
+        },
+        {
+          "d": "德国接受苛刻条款。",
+          "t": "凡尔赛条约在镜厅签署，德国接受苛刻条款",
+          "y": 1919
+        }
+      ],
+      "0629": [
+        {
+          "d": "进化论论文联合宣读。",
+          "t": "达尔文与华莱士联合宣读进化论论文",
+          "y": 1858
+        },
+        {
+          "d": "种族隔离立法推进。",
+          "t": "南非走向种族隔离立法",
+          "y": 1949
+        }
+      ],
+      "0630": [
+        {
+          "d": "爱因斯坦奇迹年。",
+          "t": "爱因斯坦发表狭义相对论等三篇论文，奇迹年",
+          "y": 1905
+        },
+        {
+          "d": "南北战争史诗成书。",
+          "t": "玛格丽特·米切尔《飘》出版",
+          "y": 1936
+        }
+      ],
+      "0701": [
+        {
+          "d": "自治领诞生，走向独立。",
+          "t": "加拿大联邦成立，自治领诞生",
+          "y": 1867
+        },
+        {
+          "d": "百年殖民落幕，主权移交。",
+          "t": "香港回归中国，百年殖民落幕",
+          "y": 1997
+        }
+      ],
+      "0702": [
+        {
+          "d": "女飞行家神秘失踪。",
+          "t": "阿米莉亚·埃尔哈特在太平洋上空失踪",
+          "y": 1937
+        },
+        {
+          "d": "种族隔离在法律上终结。",
+          "t": "美国《民权法案》签署，种族隔离在法律上终结",
+          "y": 1964
+        }
+      ],
+      "0703": [
+        {
+          "d": "南北战争转折之战。",
+          "t": "葛底斯堡战役首日，南北战争转折之战打响",
+          "y": 1863
+        },
+        {
+          "d": "美国西部再添两州。",
+          "t": "爱达荷与怀俄明成为美国州",
+          "y": 1890
+        }
+      ],
+      "0704": [
+        {
+          "d": "美国宣告诞生。",
+          "t": "大陆会议通过《独立宣言》，美国宣告诞生",
+          "y": 1776
+        },
+        {
+          "d": "以色列远程营救成功。",
+          "t": "以色列突击队恩德培营救成功",
+          "y": 1976
+        }
+      ],
+      "0705": [
+        {
+          "d": "时尚新风。",
+          "t": "比基尼泳衣在巴黎问世，时尚新风",
+          "y": 1946
+        },
+        {
+          "d": "克隆技术轰动世界。",
+          "t": "克隆羊多莉诞生，生命科学轰动",
+          "y": 1996
+        }
+      ],
+      "0706": [
+        {
+          "d": "非洲探险史佳话。",
+          "t": "斯坦利与利文斯顿在非洲会面，探险史佳话",
+          "y": 1885
+        },
+        {
+          "d": "独立战争关键阶段。",
+          "t": "阿尔及利亚战争进入关键阶段",
+          "y": 1957
+        }
+      ],
+      "0707": [
+        {
+          "d": "卫国战争中的莫斯科。",
+          "t": "莫斯科在战争中加固城防",
+          "y": 1550
+        },
+        {
+          "d": "全面抗战爆发。",
+          "t": "卢沟桥事变，全面抗战爆发",
+          "y": 1937
+        },
+        {
+          "d": "城市公共安全的新挑战。",
+          "t": "伦敦「七七」爆炸案，欧洲本土恐袭的警示",
+          "y": 2005
+        }
+      ],
+      "0708": [
+        {
+          "d": "寻找通往印度的航路。",
+          "t": "达·伽马率船队启航，寻找通往印度的航路",
+          "y": 1497
+        },
+        {
+          "d": "财经媒体诞生。",
+          "t": "华尔街日报创刊",
+          "y": 1889
+        }
+      ],
+      "0709": [
+        {
+          "d": "南美独立浪潮。",
+          "t": "阿根廷宣布独立",
+          "y": 1816
+        },
+        {
+          "d": "海基核力量起步。",
+          "t": "美国海军首次发射潜射弹道导弹",
+          "y": 1958
+        }
+      ],
+      "0710": [
+        {
+          "d": "地球最高温纪录之一。",
+          "t": "死亡峡谷气温测得 56.7°C，地球最高温纪录之一",
+          "y": 1913
+        },
+        {
+          "d": "意大利战场开辟。",
+          "t": "盟军在西西里登陆，意大利战场开辟",
+          "y": 1943
+        }
+      ],
+      "0711": [
+        {
+          "d": "日本烟火报道的由来。",
+          "t": "日本记者首次用「花火」报道烟火大会",
+          "y": 1893
+        },
+        {
+          "d": "西非国家独立。",
+          "t": "贝宁独立",
+          "y": 1960
+        }
+      ],
+      "0712": [
+        {
+          "d": "不列颠岛内部和平。",
+          "t": "英格兰与苏格兰缔结和平条约",
+          "y": 1543
+        },
+        {
+          "d": "航天多元化推进。",
+          "t": "美国首位非洲裔宇航员进入太空计划推进",
+          "y": 1962
+        }
+      ],
+      "0713": [
+        {
+          "d": "美国西部建州框架。",
+          "t": "西北条例通过，美国西部建州框架确立",
+          "y": 1787
+        },
+        {
+          "d": "首届世界杯落幕。",
+          "t": "乌拉圭世界杯，首届世界杯足球赛落幕",
+          "y": 1930
+        }
+      ],
+      "0714": [
+        {
+          "d": "法国大革命爆发。",
+          "t": "巴黎民众攻占巴士底狱，法国大革命爆发",
+          "y": 1789
+        },
+        {
+          "d": "君主制被推翻。",
+          "t": "伊拉克革命，君主制被推翻",
+          "y": 1958
+        }
+      ],
+      "0715": [
+        {
+          "d": "破译古埃及文字的钥匙。",
+          "t": "罗塞塔石碑被发现，破译古埃及文字的钥匙",
+          "y": 1799
+        },
+        {
+          "d": "美国航天领导机构登场。",
+          "t": "美国总统艾森豪威尔设立国家航空航天局 NASA",
+          "y": 1958
+        },
+        {
+          "d": "核扩散风险暂时缓和。",
+          "t": "伊朗核协议达成，中东局势生变",
+          "y": 2015
+        }
+      ],
+      "0716": [
+        {
+          "d": "美国首都所在地。",
+          "t": "哥伦比亚特区成为美国首都所在地",
+          "y": 1790
+        },
+        {
+          "d": "曼哈顿计划成功。",
+          "t": "美国在新墨西哥州试爆首颗原子弹，曼哈顿计划成功",
+          "y": 1945
+        }
+      ],
+      "0717": [
+        {
+          "d": "罗曼诺夫王朝终结。",
+          "t": "俄国沙皇全家被处决，罗曼诺夫王朝彻底终结",
+          "y": 1918
+        },
+        {
+          "d": "二战前的大型预演。",
+          "t": "西班牙内战爆发，二战前的大型预演",
+          "y": 1936
+        }
+      ],
+      "0718": [
+        {
+          "d": "纳粹意识形态成形。",
+          "t": "《我的奋斗》第一卷出版，纳粹意识形态成形",
+          "y": 1925
+        },
+        {
+          "d": "芯片巨头诞生。",
+          "t": "英特尔公司成立",
+          "y": 1968
+        }
+      ],
+      "0720": [
+        {
+          "d": "人类一大步，登月成功。",
+          "t": "阿波罗11号登月，阿姆斯特朗迈出人类一大步",
+          "y": 1969
+        },
+        {
+          "d": "火星首批地表照片。",
+          "t": "维京1号着陆火星，发回首批地表照片",
+          "y": 1976
+        }
+      ],
+      "0721": [
+        {
+          "d": "慈善组织创立。",
+          "t": "威廉·布思创立救世军",
+          "y": 1865
+        },
+        {
+          "d": "登月成功的关键一步。",
+          "t": "阿波罗11号宇航员安全返回指令舱，登月成功",
+          "y": 1969
+        }
+      ],
+      "0722": [
+        {
+          "d": "首次单人环球飞行。",
+          "t": " Wiley Post 完成首次单人环球飞行",
+          "y": 1933
+        },
+        {
+          "d": "核试验进入环礁时代。",
+          "t": "第一次在比基尼环礁进行核试验",
+          "y": 1946
+        }
+      ],
+      "0723": [
+        {
+          "d": "汽车走向大众化。",
+          "t": "福特试制首辆汽车",
+          "y": 1903
+        }
+      ],
+      "0724": [
+        {
+          "d": "印加失落古城重见天日。",
+          "t": "宾厄姆发现马丘比丘，印加失落古城重见天日",
+          "y": 1911
+        },
+        {
+          "d": "登月任务圆满。",
+          "t": "阿波罗11号溅落太平洋，登月任务圆满",
+          "y": 1969
+        }
+      ],
+      "0725": [
+        {
+          "d": "飞越英吉利海峡。",
+          "t": "布莱里奥驾驶飞机飞越英吉利海峡",
+          "y": 1909
+        },
+        {
+          "d": "辅助生殖技术突破。",
+          "t": "首例试管婴儿路易丝·布朗诞生",
+          "y": 1978
+        }
+      ],
+      "0726": [
+        {
+          "d": "西非国家独立。",
+          "t": "利比里亚宣布独立",
+          "y": 1847
+        },
+        {
+          "d": "敦促日本投降。",
+          "t": "波茨坦公告发表，敦促日本投降",
+          "y": 1945
+        }
+      ],
+      "0727": [
+        {
+          "d": "现代央行雏形。",
+          "t": "英格兰银行成立，现代中央银行雏形",
+          "y": 1694
+        },
+        {
+          "d": "半岛分裂延续。",
+          "t": "朝鲜战争停战协定签署，半岛分裂延续",
+          "y": 1953
+        }
+      ],
+      "0728": [
+        {
+          "d": "一战全面爆发。",
+          "t": "奥匈帝国向塞尔维亚宣战，第一次世界大战全面爆发",
+          "y": 1914
+        },
+        {
+          "d": "数十万人罹难的大地震。",
+          "t": "唐山大地震，数十万人罹难",
+          "y": 1976
+        }
+      ],
+      "0729": [
+        {
+          "d": "美国航天机构正式成立。",
+          "t": "美国总统艾森豪威尔签署法案，NASA 正式成立",
+          "y": 1958
+        },
+        {
+          "d": "英国王室世纪婚礼。",
+          "t": "英国王妃戴安娜与查尔斯结婚",
+          "y": 1981
+        }
+      ],
+      "0730": [
+        {
+          "d": "北美代表制雏形。",
+          "t": "弗吉尼亚建立首个代表议会",
+          "y": 1619
+        },
+        {
+          "d": "登月进入驾车时代。",
+          "t": "阿波罗15号携带月球车登月",
+          "y": 1971
+        }
+      ],
+      "0731": [
+        {
+          "d": "洲际民航概念提出。",
+          "t": "首届世界环球旅行航班概念提出",
+          "y": 1907
+        },
+        {
+          "d": "月面机动成为现实。",
+          "t": "阿波罗15号宇航员在月球上驾驶月球车",
+          "y": 1971
+        }
+      ],
+      "0801": [
+        {
+          "d": "英国殖民帝国废奴。",
+          "t": "英国废除奴隶制法案生效，殖民帝国废奴",
+          "y": 1834
+        },
+        {
+          "d": "一战东线开启。",
+          "t": "德国向俄国宣战，一战东线开启",
+          "y": 1914
+        }
+      ],
+      "0802": [
+        {
+          "d": "独立声音传遍北美。",
+          "t": "美国独立宣言在费城公开宣读",
+          "y": 1776
+        },
+        {
+          "d": "希特勒独裁确立。",
+          "t": "兴登堡逝世，希特勒兼任总统，独裁确立",
+          "y": 1934
+        }
+      ],
+      "0803": [
+        {
+          "d": "驶向未知的新大陆。",
+          "t": "哥伦布受西班牙王命启航，驶向未知的新大陆",
+          "y": 1492
+        },
+        {
+          "d": "西线全面开战。",
+          "t": "德国向法国宣战，西线全面开战",
+          "y": 1914
+        }
+      ],
+      "0804": [
+        {
+          "d": "一战全面爆发。",
+          "t": "英国对德宣战，第一次世界大战全面爆发",
+          "y": 1914
+        },
+        {
+          "d": "越战升级。",
+          "t": "美国国会通过东京湾决议，越战升级",
+          "y": 1964
+        }
+      ],
+      "0805": [
+        {
+          "d": "全球经度标准筹备。",
+          "t": "国际 meridian 会议筹备",
+          "y": 1884
+        },
+        {
+          "d": "一代银幕偶像落幕。",
+          "t": "玛丽莲·梦露逝世，一代银幕偶像落幕",
+          "y": 1962
+        }
+      ],
+      "0806": [
+        {
+          "d": "帝国正式解体。",
+          "t": "神圣罗马帝国正式解体",
+          "y": 1806
+        },
+        {
+          "d": "人类首次核打击。",
+          "t": "美国向广岛投下原子弹，人类首次核打击",
+          "y": 1945
+        }
+      ],
+      "0807": [
+        {
+          "d": "美国国家象征定型。",
+          "t": "美国大陆会议选定国徽图案",
+          "y": 1782
+        },
+        {
+          "d": "苏联迈入导弹时代。",
+          "t": "苏联首次试射弹道导弹",
+          "y": 1947
+        }
+      ],
+      "0808": [
+        {
+          "d": "出兵中国东北，加速日本败亡。",
+          "t": "苏联对日宣战，出兵中国东北",
+          "y": 1945
+        },
+        {
+          "d": "水门丑闻终结其任期。",
+          "t": "尼克松宣布将辞去美国总统职务",
+          "y": 1974
+        },
+        {
+          "d": "奥运首次落座发展中国家。",
+          "t": "北京奥运会开幕，中国登上体育舞台中央",
+          "y": 2008
+        }
+      ],
+      "0809": [
+        {
+          "d": "西部拓荒的族群矛盾。",
+          "t": "加利福尼亚淘金热中的种族冲突",
+          "y": 1854
+        },
+        {
+          "d": "第二颗原子弹。",
+          "t": "美国向长崎投下第二颗原子弹",
+          "y": 1945
+        }
+      ],
+      "0810": [
+        {
+          "d": "美墨战争关键一役。",
+          "t": "美墨战争中的关键战役",
+          "y": 1846
+        },
+        {
+          "d": "苏联解体前兆。",
+          "t": "苏联加盟共和国相继宣布主权",
+          "y": 1990
+        }
+      ],
+      "0811": [
+        {
+          "d": "德国共和制度奠基。",
+          "t": "德国魏玛宪法生效",
+          "y": 1919
+        },
+        {
+          "d": "著名联邦监狱启用。",
+          "t": "美国联邦监狱恶魔岛启用",
+          "y": 1934
+        }
+      ],
+      "0812": [
+        {
+          "d": "声音第一次被记录。",
+          "t": "爱迪生演示留声机，声音第一次被记录下来",
+          "y": 1877
+        },
+        {
+          "d": "PC 时代开启。",
+          "t": "IBM 推出首台个人计算机，PC 时代开启",
+          "y": 1981
+        }
+      ],
+      "0813": [
+        {
+          "d": "现代气象观测起步。",
+          "t": "威廉·格雷创立首个气象观测网",
+          "y": 1889
+        },
+        {
+          "d": "分裂的钢铁象征。",
+          "t": "东德开始修筑柏林墙，分裂的钢铁象征",
+          "y": 1961
+        }
+      ],
+      "0814": [
+        {
+          "d": "庚子之变，北京沦陷。",
+          "t": "八国联军攻入北京，庚子之变",
+          "y": 1900
+        },
+        {
+          "d": "二战结束。",
+          "t": "日本宣布无条件投降，第二次世界大战结束",
+          "y": 1945
+        }
+      ],
+      "0815": [
+        {
+          "d": "亚洲战火平息。",
+          "t": "日本投降日，亚洲战火平息",
+          "y": 1945
+        },
+        {
+          "d": "南亚最大民主国诞生。",
+          "t": "印度脱离英国殖民统治宣告独立",
+          "y": 1947
+        },
+        {
+          "d": "反文化浪潮顶点。",
+          "t": "伍德斯托克音乐节开幕，反文化浪潮顶点",
+          "y": 1969
+        }
+      ],
+      "0816": [
+        {
+          "d": "工业革命扩散。",
+          "t": "瓦特改良蒸汽机后的工业扩散",
+          "y": 1819
+        },
+        {
+          "d": "摇滚时代感伤。",
+          "t": "猫王普雷斯利逝世，摇滚时代感伤",
+          "y": 1977
+        }
+      ],
+      "0817": [
+        {
+          "d": "蒸汽航运起步。",
+          "t": "富尔顿的蒸汽船在哈德逊河首航成功",
+          "y": 1807
+        },
+        {
+          "d": "东南亚最大国家诞生。",
+          "t": "印尼宣布独立",
+          "y": 1945
+        }
+      ],
+      "0818": [
+        {
+          "d": "战后城市重生。",
+          "t": "拉斐特城在战争中重建",
+          "y": 1868
+        },
+        {
+          "d": "美国妇女获选举权。",
+          "t": "美国宪法第十九修正案生效，妇女获选举权",
+          "y": 1920
+        }
+      ],
+      "0819": [
+        {
+          "d": "新政社会保障萌芽。",
+          "t": "罗斯福新政中的社会保障法案酝酿",
+          "y": 1934
+        }
+      ],
+      "0820": [
+        {
+          "d": "苏联流亡领袖遇刺。",
+          "t": "托洛茨基在墨西哥被刺杀",
+          "y": 1940
+        },
+        {
+          "d": "华约军事干预。",
+          "t": "苏联出兵布拉格之春，华约干预",
+          "y": 1968
+        }
+      ],
+      "0821": [
+        {
+          "d": "失而复得的艺术瑰宝。",
+          "t": "蒙娜丽莎在佛罗伦萨被寻回",
+          "y": 1911
+        },
+        {
+          "d": "美国第 50 个州。",
+          "t": "夏威夷成为美国第 50 个州",
+          "y": 1959
+        }
+      ],
+      "0822": [
+        {
+          "d": "都铎王朝开端。",
+          "t": "博斯沃思战役，理查三世战死，都铎王朝开端",
+          "y": 1485
+        },
+        {
+          "d": "王权与议会开战。",
+          "t": "英国内战爆发",
+          "y": 1642
+        }
+      ],
+      "0823": [
+        {
+          "d": "苏格兰独立象征被处决。",
+          "t": "苏格兰英雄华莱士被处决",
+          "y": 1305
+        },
+        {
+          "d": "欧洲局势骤变。",
+          "t": "苏德互不侵犯条约签订，欧洲局势骤变",
+          "y": 1939
+        }
+      ],
+      "0824": [
+        {
+          "d": "庞贝古城被掩埋。",
+          "t": "维苏威火山爆发，庞贝古城被掩埋",
+          "y": 79
+        },
+        {
+          "d": "改革被坦克碾碎。",
+          "t": "布拉格之春被苏军坦克碾碎",
+          "y": 1968
+        }
+      ],
+      "0825": [
+        {
+          "d": "一战意奥前线拉锯。",
+          "t": "意大利在伊松佐河畔发动攻势",
+          "y": 1916
+        },
+        {
+          "d": "法国光复。",
+          "t": "盟军解放巴黎，法国光复",
+          "y": 1944
+        }
+      ],
+      "0826": [
+        {
+          "d": "长弓手改写中世纪战争。",
+          "t": "克雷西战役，长弓手改写中世纪战争",
+          "y": 1346
+        },
+        {
+          "d": "法国大革命理念宣言。",
+          "t": "法国制宪议会通过《人权宣言》",
+          "y": 1789
+        }
+      ],
+      "0827": [
+        {
+          "d": "史上最猛烈火山之一。",
+          "t": "喀拉喀托火山大爆发，史上最猛烈的火山之一",
+          "y": 1883
+        },
+        {
+          "d": "德国潜艇战升级。",
+          "t": "德国潜艇战进入新阶段",
+          "y": 1939
+        }
+      ],
+      "0828": [
+        {
+          "d": "英国废奴扩至殖民地。",
+          "t": "英国废除殖民地的奴隶制",
+          "y": 1833
+        },
+        {
+          "d": "民权运动的灵魂演说。",
+          "t": "马丁·路德·金发表《我有一个梦想》演说",
+          "y": 1963
+        }
+      ],
+      "0829": [
+        {
+          "d": "电力时代奠基。",
+          "t": "法拉第发现电磁感应，电力时代奠基",
+          "y": 1831
+        },
+        {
+          "d": "核俱乐部再添一员。",
+          "t": "苏联成功试爆首颗原子弹",
+          "y": 1949
+        }
+      ],
+      "0830": [
+        {
+          "d": "现代大学制度奠基。",
+          "t": "普鲁士教育改革，现代大学制度奠基",
+          "y": 1802
+        },
+        {
+          "d": "民权运动达到高潮。",
+          "t": "华盛顿大游行举行，民权运动达到高潮",
+          "y": 1963
+        }
+      ],
+      "0831": [
+        {
+          "d": "伦敦悬案至今。",
+          "t": "开膛手杰克在伦敦现身，悬案至今",
+          "y": 1888
+        },
+        {
+          "d": "举世哀悼的王妃。",
+          "t": "戴安娜王妃在巴黎车祸逝世，举世哀悼",
+          "y": 1997
+        }
+      ],
+      "0901": [
+        {
+          "d": "二战欧洲战事爆发。",
+          "t": "德国闪击波兰，第二次世界大战爆发",
+          "y": 1939
+        },
+        {
+          "d": "载人登月车亮相。",
+          "t": "第一辆可载人登月车在测试中亮相",
+          "y": 1969
+        }
+      ],
+      "0902": [
+        {
+          "d": "城市化为灰烬后重建。",
+          "t": "伦敦大火，城市化为灰烬后重建",
+          "y": 1666
+        },
+        {
+          "d": "二战正式落幕。",
+          "t": "日本在密苏里号上正式签署投降书，二战落幕",
+          "y": 1945
+        }
+      ],
+      "0903": [
+        {
+          "d": "美国独立获承认。",
+          "t": "英法签订巴黎条约，美国独立获承认",
+          "y": 1783
+        },
+        {
+          "d": "二战欧洲战场开启。",
+          "t": "英法对德宣战，二战欧洲战场开启",
+          "y": 1939
+        }
+      ],
+      "0904": [
+        {
+          "d": "电影之都雏形。",
+          "t": "洛杉矶建城，日后电影之都的雏形",
+          "y": 1781
+        },
+        {
+          "d": "种族融合推进教育。",
+          "t": "美国最高法院推动校园 desegregation",
+          "y": 1957
+        }
+      ],
+      "0905": [
+        {
+          "d": "日俄战争结束。",
+          "t": "日本与俄国签订朴茨茅斯和约",
+          "y": 1905
+        },
+        {
+          "d": "飞向太阳系边缘。",
+          "t": " Voyager 1 发射，飞向太阳系边缘",
+          "y": 1977
+        }
+      ],
+      "0906": [
+        {
+          "d": "美国总统遇刺。",
+          "t": "麦金莱总统遇刺",
+          "y": 1901
+        },
+        {
+          "d": "加盟共和国独立浪潮。",
+          "t": "苏联解体进程中的加盟共和国独立浪潮",
+          "y": 1991
+        }
+      ],
+      "0907": [
+        {
+          "d": "未来女王受洗。",
+          "t": "伊丽莎白一世受洗",
+          "y": 1533
+        },
+        {
+          "d": "星际之旅开启。",
+          "t": " Voyager 探测器开启星际之旅",
+          "y": 1977
+        }
+      ],
+      "0908": [
+        {
+          "d": "轴心国瓦解开始。",
+          "t": "意大利宣布退出二战，轴心国瓦解开始",
+          "y": 1943
+        },
+        {
+          "d": "生殖医学热议。",
+          "t": "首位试管婴儿诞生的医学讨论升温",
+          "y": 1978
+        }
+      ],
+      "0909": [
+        {
+          "d": "美国第 31 个州。",
+          "t": "加州成为美国第 31 个州",
+          "y": 1850
+        },
+        {
+          "d": "朝鲜半岛分裂进一步固化。",
+          "t": "朝鲜民主主义人民共和国宣告成立",
+          "y": 1948
+        },
+        {
+          "d": "中国现代史转折点。",
+          "t": "毛泽东逝世",
+          "y": 1976
+        }
+      ],
+      "0910": [
+        {
+          "d": "文学出版繁荣。",
+          "t": "维多利亚时代的文学出版繁荣",
+          "y": 1813
+        },
+        {
+          "d": "美国工会运动先驱。",
+          "t": "尤金·德布斯创立美国铁路工会",
+          "y": 1898
+        }
+      ],
+      "0911": [
+        {
+          "d": "欧洲革命浪潮的一例。",
+          "t": "欧洲革命浪潮中的比利时独立",
+          "y": 1830
+        },
+        {
+          "d": "世界格局剧变。",
+          "t": "9·11 恐怖袭击，世贸双塔倒塌，世界格局剧变",
+          "y": 2001
+        }
+      ],
+      "0912": [
+        {
+          "d": "史前艺术瑰宝。",
+          "t": "拉斯科洞窟壁画在法国被发现，史前艺术瑰宝",
+          "y": 1940
+        },
+        {
+          "d": "首批宇航员选定。",
+          "t": "水星计划选定首批宇航员",
+          "y": 1959
+        }
+      ],
+      "0913": [
+        {
+          "d": "早期和平会议。",
+          "t": "日内瓦湖畔的和平会议",
+          "y": 1848
+        },
+        {
+          "d": "独立后政治过渡。",
+          "t": "阿尔及利亚独立后的政治过渡",
+          "y": 1968
+        }
+      ],
+      "0914": [
+        {
+          "d": "美国国歌歌词诞生。",
+          "t": "弗朗西斯·斯科特·基写下《星条旗之歌》",
+          "y": 1814
+        },
+        {
+          "d": "首个抵达月面的航天器。",
+          "t": "苏联月球2号撞击月球，首个抵达月面的航天器",
+          "y": 1959
+        }
+      ],
+      "0915": [
+        {
+          "d": "大众媒体时代。",
+          "t": "《纽约先驱报》创刊，大众媒体时代",
+          "y": 1835
+        },
+        {
+          "d": "二战最惨烈空袭日。",
+          "t": "伦敦大轰炸最惨烈的一天",
+          "y": 1940
+        }
+      ],
+      "0916": [
+        {
+          "d": "清教徒驶向新大陆。",
+          "t": "五月花号在英格兰起锚，清教徒驶向新大陆",
+          "y": 1620
+        },
+        {
+          "d": "拉美独立运动爆发。",
+          "t": "墨西哥独立运动爆发",
+          "y": 1810
+        }
+      ],
+      "0917": [
+        {
+          "d": "现代共和制范本。",
+          "t": "美国宪法在费城签署，现代共和制的范本",
+          "y": 1787
+        },
+        {
+          "d": "载人航天安全往返。",
+          "t": "美国首次成功回收从太空返回的载人飞船",
+          "y": 1969
+        }
+      ],
+      "0918": [
+        {
+          "d": "美国公民权利奠基。",
+          "t": "美国宪法的前十条修正案（权利法案）提交审议",
+          "y": 1793
+        },
+        {
+          "d": "日本侵华开端。",
+          "t": "日本关东军挑起九一八事变",
+          "y": 1931
+        }
+      ],
+      "0919": [
+        {
+          "d": "女性参政先河。",
+          "t": "新西兰成为首个赋予妇女选举权的国家",
+          "y": 1893
+        },
+        {
+          "d": "核试验持续。",
+          "t": "美国在内华达试爆核弹",
+          "y": 1957
+        }
+      ],
+      "0920": [
+        {
+          "d": "统一完成。",
+          "t": "意大利军队进入罗马，统一完成",
+          "y": 1870
+        },
+        {
+          "d": "传回清晰照片。",
+          "t": " Voyager 1 飞越木星，传回清晰照片",
+          "y": 1977
+        }
+      ],
+      "0921": [
+        {
+          "d": "法国共和国成立。",
+          "t": "法国国民公会废除君主制，共和国成立",
+          "y": 1792
+        },
+        {
+          "d": "现代橄榄球赛开端。",
+          "t": "第一场现代橄榄球赛在美举行",
+          "y": 1897
+        }
+      ],
+      "0922": [
+        {
+          "d": "废奴进程推进。",
+          "t": "林肯颁布《初步解放宣言》",
+          "y": 1862
+        },
+        {
+          "d": "中东长期热战。",
+          "t": "伊拉克入侵伊朗，两伊战争爆发",
+          "y": 1980
+        }
+      ],
+      "0923": [
+        {
+          "d": "印度战争的一役。",
+          "t": "印度马拉塔战争中的关键会战",
+          "y": 1803
+        },
+        {
+          "d": "非暴力抗争的标志。",
+          "t": "甘地与不合作运动中的绝食抗议",
+          "y": 1932
+        }
+      ],
+      "0924": [
+        {
+          "d": "早期国际体育交流。",
+          "t": "首届现代奥林匹克之外的国际赛事",
+          "y": 1896
+        },
+        {
+          "d": "种族融合的联邦介入。",
+          "t": "美国联邦军队护送黑人学生进入小石城中学",
+          "y": 1957
+        }
+      ],
+      "0925": [
+        {
+          "d": "地理大发现足迹。",
+          "t": "西班牙探险家到达太平洋",
+          "y": 1513
+        },
+        {
+          "d": "种族融合推进。",
+          "t": "小石城事件中的种族融合推进",
+          "y": 1957
+        }
+      ],
+      "0926": [
+        {
+          "d": "古迹在战火中受损。",
+          "t": "帕特农神庙在战争中受损",
+          "y": 1687
+        },
+        {
+          "d": "电视政治时代开端。",
+          "t": "首届美国总统电视辩论，肯尼迪与尼克松对决",
+          "y": 1960
+        }
+      ],
+      "0927": [
+        {
+          "d": "铁路时代开端。",
+          "t": "世界首条蒸汽机车铁路在英国通车",
+          "y": 1825
+        },
+        {
+          "d": "波兰首都沦陷。",
+          "t": "华沙在德军围攻下陷落",
+          "y": 1939
+        }
+      ],
+      "0928": [
+        {
+          "d": "首次环球航行归来。",
+          "t": "麦哲伦余部完成首次环球航行归来",
+          "y": 1542
+        },
+        {
+          "d": "抗生素时代开端。",
+          "t": "弗莱明发现青霉素，抗生素时代开端",
+          "y": 1928
+        }
+      ],
+      "0929": [
+        {
+          "d": "现代警务制度诞生。",
+          "t": "伦敦警察厅成立，现代警务制度诞生",
+          "y": 1829
+        },
+        {
+          "d": "殖民争夺的一战。",
+          "t": "意大利向奥斯曼帝国宣战",
+          "y": 1911
+        }
+      ],
+      "0930": [
+        {
+          "d": "英法绥靖德国。",
+          "t": "慕尼黑协定签署，英法绥靖德国",
+          "y": 1938
+        },
+        {
+          "d": "核武竞赛推进。",
+          "t": "第一颗氢弹构想后的核试验推进",
+          "y": 1954
+        }
+      ],
+      "1001": [
+        {
+          "d": "结束百年动荡，现代中国由此开端。",
+          "t": "中华人民共和国宣告成立，世界人口最多的国家新生",
+          "y": 1949
+        },
+        {
+          "d": "柏林墙危机前奏，两德分裂进一步固化。",
+          "t": "东德与西德在柏林的边界进一步收紧",
+          "y": 1961
+        }
+      ],
+      "1002": [
+        {
+          "d": "美国海军军官培养走向正规化。",
+          "t": "美国海军学院首次招收学员",
+          "y": 1889
+        },
+        {
+          "d": "法属西非首个独立国家，非洲去殖民化浪潮开端。",
+          "t": "几内亚宣布独立",
+          "y": 1958
+        }
+      ],
+      "1003": [
+        {
+          "d": "英国跻身影核国家，南半球核试验引发争议。",
+          "t": "英国在澳大利亚试爆原子弹",
+          "y": 1952
+        },
+        {
+          "d": "冷战格局松动，德国统一进程启动。",
+          "t": "东西德统一谈判加速",
+          "y": 1990
+        }
+      ],
+      "1004": [
+        {
+          "d": "电影从默片走向有声，观影体验彻底改变。",
+          "t": "有声电影《爵士歌手》引放映革命",
+          "y": 1927
+        },
+        {
+          "d": "人类首次把物体送入轨道，太空竞赛就此点燃。",
+          "t": "苏联发射首颗人造地球卫星斯普特尼克1号，太空时代开启",
+          "y": 1957
+        }
+      ],
+      "1005": [
+        {
+          "d": "终结君主制，葡萄牙步入共和时代。",
+          "t": "葡萄牙建立共和国",
+          "y": 1910
+        }
+      ],
+      "1006": [
+        {
+          "d": "电力开始进入千家万户，现代生活基础设施成形。",
+          "t": "托马斯·爱迪生实验室的电力网络扩张",
+          "y": 1889
+        },
+        {
+          "d": "中东第四次大战，地区格局与国际油价剧变。",
+          "t": "以色列与阿拉伯国家的赎罪日战争爆发",
+          "y": 1973
+        }
+      ],
+      "1007": [
+        {
+          "d": "二战东线转折，纳粹德国败局渐近。",
+          "t": "苏联红军推进至德国边境",
+          "y": 1944
+        },
+        {
+          "d": "冷战中首次美苏首脑面对面，缓和迹象初现。",
+          "t": "苏联领导人赫鲁晓夫访美",
+          "y": 1959
+        }
+      ],
+      "1008": [
+        {
+          "d": "灾难促生现代建筑规范与都市重建。",
+          "t": "芝加哥大火，城市重建催生摩天楼",
+          "y": 1871
+        },
+        {
+          "d": "香港前途问题的外交磋商迈出步伐。",
+          "t": "中英关于香港的共识推进",
+          "y": 1956
+        }
+      ],
+      "1009": [
+        {
+          "d": "英国工人运动登上政治舞台，左翼政党成形。",
+          "t": "英国工党成立",
+          "y": 1900
+        },
+        {
+          "d": "东非摆脱殖民统治，非洲独立浪潮延续。",
+          "t": "乌干达独立",
+          "y": 1962
+        }
+      ],
+      "1010": [
+        {
+          "d": "结束两千年帝制，中国近代共和革命开端。",
+          "t": "辛亥革命爆发，武昌起义打响",
+          "y": 1911
+        },
+        {
+          "d": "冷战核竞赛扩至南太平洋，环保与主权争议升温。",
+          "t": "太平洋上的法属岛屿核试验争议",
+          "y": 1973
+        }
+      ],
+      "1011": [
+        {
+          "d": "英国与布尔人争夺南非，现代游击战雏形。",
+          "t": "布尔战争爆发，南非局势动荡",
+          "y": 1899
+        },
+        {
+          "d": "东南亚冷战代理人战争的导火索。",
+          "t": "越南战争的前身在印度支那升温",
+          "y": 1954
+        }
+      ],
+      "1012": [
+        {
+          "d": "欧洲与美洲文明直接相遇，全球化序幕拉开。",
+          "t": "哥伦布一行在巴哈马登陆，踏上新大陆土地",
+          "y": 1492
+        },
+        {
+          "d": "西非沿海摆脱西班牙殖民，国家建设起步。",
+          "t": "赤道几内亚独立",
+          "y": 1968
+        }
+      ],
+      "1013": [
+        {
+          "d": "美国政治中枢破土，国家权力象征奠基。",
+          "t": "白宫奠基，美国总统府动工",
+          "y": 1792
+        },
+        {
+          "d": "二战意大利战场开辟，轴心国南翼崩解。",
+          "t": "盟军在西西里推进",
+          "y": 1943
+        }
+      ],
+      "1014": [
+        {
+          "d": "法国诺曼底公爵入主英格兰，英伦历史转折。",
+          "t": "黑斯廷斯战役，诺曼征服英格兰",
+          "y": 1066
+        },
+        {
+          "d": "空中力量成为独立战略军种。",
+          "t": "美国空军正式成为独立军种",
+          "y": 1947
+        }
+      ],
+      "1015": [
+        {
+          "d": "公历登场，全球时间标准逐步统一。",
+          "t": "新历法在部分天主教国家首次采用",
+          "y": 1582
+        },
+        {
+          "d": "苏联内部松动，解体趋势显现。",
+          "t": "苏联加盟共和国独立浪潮中的关键节点",
+          "y": 1990
+        }
+      ],
+      "1016": [
+        {
+          "d": "外科进入无痛时代。",
+          "t": "首次公开演示乙醚麻醉，无痛手术开启",
+          "y": 1846
+        },
+        {
+          "d": "殖民统治矛盾的早期写照。",
+          "t": "西班牙殖民者在美洲的治理争议",
+          "y": 1859
+        },
+        {
+          "d": "奥斯曼遗产终结，世俗现代化改革开启。",
+          "t": "土耳其共和国宣告成立，凯末尔改革启动",
+          "y": 1923
+        }
+      ],
+      "1017": [
+        {
+          "d": "美军首次大捷，独立战争迎来转机。",
+          "t": "萨拉托加战役，美国独立战争的转折",
+          "y": 1777
+        },
+        {
+          "d": "顶尖科学人才转移，美国成为世界科学中心之一。",
+          "t": "爱因斯坦移居美国，学界人才流向新大陆",
+          "y": 1933
+        }
+      ],
+      "1018": [
+        {
+          "d": "十九世纪欧洲列强的一次危机外交。",
+          "t": "《卢森堡危机》外交解决",
+          "y": 1867
+        },
+        {
+          "d": "洲际民航提速，世界变「小」。",
+          "t": "泛美航空首航跨太平洋喷气客机",
+          "y": 1968
+        }
+      ],
+      "1019": [
+        {
+          "d": "独立战争决定性胜利，英国认输在即。",
+          "t": "约克镇围城，英军康沃利斯投降，美国独立在望",
+          "y": 1781
+        },
+        {
+          "d": "不结盟运动领袖离世，南斯拉夫走向动荡。",
+          "t": "南斯拉夫铁托逝世",
+          "y": 1977
+        }
+      ],
+      "1020": [
+        {
+          "d": "美国领土大幅扩张，大陆帝国雏形显现。",
+          "t": "美国完成路易斯安那购地，版图翻倍",
+          "y": 1803
+        },
+        {
+          "d": "二战太平洋最大海战，日本联合舰队崩溃。",
+          "t": "美军在莱特湾与日军决战",
+          "y": 1944
+        }
+      ],
+      "1021": [
+        {
+          "d": "英国奠定百年海上霸权。",
+          "t": "特拉法尔加海战，纳尔逊击溃法西舰队",
+          "y": 1805
+        },
+        {
+          "d": "美国深陷越南泥潭的起点。",
+          "t": "越战中的早期军事顾问团扩大",
+          "y": 1959
+        }
+      ],
+      "1022": [
+        {
+          "d": "得克萨斯独立后的政治奠基。",
+          "t": "萨姆·休斯顿当选得州首任总统",
+          "y": 1836
+        },
+        {
+          "d": "人类最接近核战争的时刻，最终以妥协收场。",
+          "t": "古巴导弹危机，美苏核对抗的最危险十三天",
+          "y": 1962
+        }
+      ],
+      "1023": [
+        {
+          "d": "二战北非转折点，轴心国攻势终结。",
+          "t": "北非战场阿拉曼战役，隆美尔攻势被遏制",
+          "y": 1942
+        },
+        {
+          "d": "苏联阵营内部动荡，改革诉求遭镇压。",
+          "t": "匈牙利事件，冷战中的东欧震荡",
+          "y": 1956
+        }
+      ],
+      "1024": [
+        {
+          "d": "全球经济大衰退起点，影响波及全世界。",
+          "t": "华尔街股灾，大萧条拉开序幕",
+          "y": 1929
+        },
+        {
+          "d": "战后国际秩序核心机构诞生，多边合作平台建立。",
+          "t": "联合国正式成立，总部将设纽约",
+          "y": 1945
+        }
+      ],
+      "1025": [
+        {
+          "d": "近代火器进入日常冲突，社会安全观念变化。",
+          "t": "手枪决斗中的枪械普及",
+          "y": 1881
+        },
+        {
+          "d": "现代总体战的残酷缩影。",
+          "t": "第一次世界大战的壕沟战僵局",
+          "y": 1917
+        }
+      ],
+      "1026": [
+        {
+          "d": "美国立国精神的不朽宣言。",
+          "t": "葛底斯堡演说，林肯重申自由与平等",
+          "y": 1863
+        },
+        {
+          "d": "欧洲经济一体化早期尝试。",
+          "t": "英国与西欧的货币合作推进",
+          "y": 1977
+        }
+      ],
+      "1027": [
+        {
+          "d": "超级城市靠地下网络运转，通勤方式革新。",
+          "t": "纽约地铁首段通车，城市交通革命",
+          "y": 1904
+        },
+        {
+          "d": "核战阴云暂时散去，危机管控机制萌芽。",
+          "t": "古巴导弹危机缓和，肯尼迪与赫鲁晓夫妥协",
+          "y": 1962
+        }
+      ],
+      "1028": [
+        {
+          "d": "自由与移民的象征，迎接无数追梦者。",
+          "t": "自由女神像在纽约正式揭幕，欢迎来到新世界",
+          "y": 1886
+        },
+        {
+          "d": "一战后中东欧新国家诞生。",
+          "t": "捷克斯洛伐克独立",
+          "y": 1918
+        }
+      ],
+      "1029": [
+        {
+          "d": "大萧条深化，社会信心崩塌。",
+          "t": "黑色星期四后的股市恐慌蔓延",
+          "y": 1929
+        },
+        {
+          "d": "载人航天安全往返成为常态。",
+          "t": "美国首次成功回收登月宇航员后全国庆祝",
+          "y": 1969
+        }
+      ],
+      "1030": [
+        {
+          "d": "媒体影响力的一次惊人演示。",
+          "t": "奥森·威尔斯的广播剧《世界大战》引发全美恐慌",
+          "y": 1938
+        },
+        {
+          "d": "美国政治交接的一幕。",
+          "t": "福特就任美国副总统",
+          "y": 1974
+        }
+      ],
+      "1031": [
+        {
+          "d": "基督教世界分裂，近代思想解放开端。",
+          "t": "马丁·路德张贴九十五条论纲，宗教改革爆发",
+          "y": 1517
+        },
+        {
+          "d": "美国西部版图继续扩展。",
+          "t": "内华达成为美国第 36 个州",
+          "y": 1864
+        }
+      ],
+      "1101": [
+        {
+          "d": "文艺复兴艺术巅峰，震撼数百年。",
+          "t": "米开朗基罗完成西斯廷圣母教堂天顶画",
+          "y": 1512
+        },
+        {
+          "d": "核武威力跃升，军备竞赛进入新阶段。",
+          "t": "美国首颗氢弹构想试验",
+          "y": 1952
+        }
+      ],
+      "1102": [
+        {
+          "d": "法西斯扩张，国联威信扫地。",
+          "t": "意大利吞并埃塞俄比亚",
+          "y": 1936
+        },
+        {
+          "d": "越战各方寻求退路的迹象。",
+          "t": "河内方面的和谈试探",
+          "y": 1968
+        }
+      ],
+      "1103": [
+        {
+          "d": "革命试图重塑时间与历法。",
+          "t": "法国共和历推行",
+          "y": 1795
+        }
+      ],
+      "1104": [
+        {
+          "d": "三千年法老陵墓重见天日，考古史里程碑。",
+          "t": "英国考古队在埃及发现图坦卡蒙墓的消息震动世界",
+          "y": 1922
+        },
+        {
+          "d": "美伊关系恶化，危机旷日持久。",
+          "t": "伊朗人质危机进入第二个月",
+          "y": 1979
+        },
+        {
+          "d": "美国政治史上的里程碑。",
+          "t": "奥巴马当选美国总统，史上首位非裔总统",
+          "y": 2008
+        }
+      ],
+      "1105": [
+        {
+          "d": "英国议会制度的惊险一刻。",
+          "t": "火药阴谋，盖伊·福克斯试图炸毁议会",
+          "y": 1605
+        },
+        {
+          "d": "全球气候治理进入联合国议程。",
+          "t": "联合国安理会通过首项气候相关决议",
+          "y": 1991
+        }
+      ],
+      "1106": [
+        {
+          "d": "奴隶制分歧下的国家命运抉择。",
+          "t": "亚伯拉罕·林肯当选美国总统",
+          "y": 1860
+        },
+        {
+          "d": "世界聚焦加勒比，和平呼声高涨。",
+          "t": "联合国大会就古巴导弹危机辩论",
+          "y": 1962
+        }
+      ],
+      "1107": [
+        {
+          "d": "塑造冷战格局的关键人物登场。",
+          "t": "斯大林诞生，20 世纪举足轻重的人物",
+          "y": 1879
+        },
+        {
+          "d": "世界上第一个社会主义国家由此奠基。",
+          "t": "十月革命，布尔什维克夺取政权",
+          "y": 1917
+        }
+      ],
+      "1108": [
+        {
+          "d": "医生第一次能「看见」人体内部。",
+          "t": "伦琴发现 X 射线，医学影像革命",
+          "y": 1895
+        },
+        {
+          "d": "纳粹运动的早期失败与蛰伏。",
+          "t": "慕尼黑啤酒馆政变，希特勒首次夺权尝试",
+          "y": 1923
+        }
+      ],
+      "1109": [
+        {
+          "d": "美国国父离世，共和制度经受考验。",
+          "t": "华盛顿首任总统逝世",
+          "y": 1799
+        },
+        {
+          "d": "冷战终结的最强信号，自由跨境重启。",
+          "t": "柏林墙倒塌，东西德走向统一",
+          "y": 1989
+        }
+      ],
+      "1110": [
+        {
+          "d": "美国独立战争的海权起步。",
+          "t": "大陆会议设立海军",
+          "y": 1775
+        },
+        {
+          "d": "信息时代的基础设施破土。",
+          "t": "阿帕网首次连接，互联网的前身诞生",
+          "y": 1969
+        }
+      ],
+      "1111": [
+        {
+          "d": "一战终结，千万生灵得以安宁。",
+          "t": "第一次世界大战停战，阵亡将士纪念日之源",
+          "y": 1918
+        },
+        {
+          "d": "德国君主制落幕，魏玛共和开启。",
+          "t": "德皇威廉二世退位，德意志帝国终结",
+          "y": 1918
+        }
+      ],
+      "1112": [
+        {
+          "d": "苏联权力斗争出局，流亡开端。",
+          "t": "列夫·托洛茨基被逐出苏联共产党",
+          "y": 1927
+        },
+        {
+          "d": "北非去殖民化，君主国重生。",
+          "t": "摩洛哥独立",
+          "y": 1956
+        }
+      ],
+      "1113": [
+        {
+          "d": "去殖民化浪潮在联合国体现。",
+          "t": "联合国大会接纳新独立国家",
+          "y": 1956
+        },
+        {
+          "d": "分裂的铁幕被民众脚步踏破。",
+          "t": "柏林墙开放后，东德民众涌入西柏林",
+          "y": 1989
+        }
+      ],
+      "1114": [
+        {
+          "d": "美国西部疆域再扩展。",
+          "t": "科罗拉多成为美国州",
+          "y": 1889
+        },
+        {
+          "d": "二战同盟合作的侧面。",
+          "t": "英国与法国在战争中的海军协作",
+          "y": 1940
+        }
+      ],
+      "1115": [
+        {
+          "d": "美国早期建国蓝图，邦联条款成形。",
+          "t": "大陆会议通过《联邦条例》草案",
+          "y": 1777
+        },
+        {
+          "d": "冷战军控对话的先声。",
+          "t": "美苏限制战略武器谈判酝酿",
+          "y": 1969
+        }
+      ],
+      "1116": [
+        {
+          "d": "美国中部疆域定型。",
+          "t": "俄克拉荷马成为美国州",
+          "y": 1907
+        },
+        {
+          "d": "大屠杀阴影渐浓，人道危机逼近。",
+          "t": "纳粹对犹太人的迫害升级",
+          "y": 1938
+        }
+      ],
+      "1117": [
+        {
+          "d": "东西方贸易命脉打通，地缘价值极高。",
+          "t": "苏伊士运河通航，欧亚航路大缩短",
+          "y": 1869
+        },
+        {
+          "d": "太空竞赛中苏联持续领先。",
+          "t": "苏联的航天成就巩固",
+          "y": 1970
+        }
+      ],
+      "1118": [
+        {
+          "d": "一战后波罗的海国家重生。",
+          "t": "拉脱维亚独立",
+          "y": 1918
+        },
+        {
+          "d": "动画产业与流行文化新纪元。",
+          "t": "米老鼠卡通《威利号汽船》首映，迪士尼帝国起点",
+          "y": 1928
+        }
+      ],
+      "1119": [
+        {
+          "d": "欧洲殖民加勒比的第一步。",
+          "t": "哥伦布在第二次远航中发现波多黎各",
+          "y": 1493
+        },
+        {
+          "d": "人类第二次稳健踏上月面。",
+          "t": "阿波罗12号成功登月，精确着陆",
+          "y": 1969
+        }
+      ],
+      "1120": [
+        {
+          "d": "拉美社会革命，土地与权力重构。",
+          "t": "墨西哥革命爆发",
+          "y": 1910
+        },
+        {
+          "d": "国际法首次审判侵略罪，正义彰显。",
+          "t": "纽伦堡审判开庭，战犯接受历史审判",
+          "y": 1945
+        }
+      ],
+      "1121": [
+        {
+          "d": "通信实验推进，电话走向实用。",
+          "t": "爱迪生在实验室演示电话传声",
+          "y": 1877
+        },
+        {
+          "d": "十三天危机落幕，世界松一口气。",
+          "t": "古巴导弹危机结束，核战阴影暂消",
+          "y": 1962
+        }
+      ],
+      "1122": [
+        {
+          "d": "海盗黄金时代终结的象征。",
+          "t": "黑胡子海盗被击毙，加勒比传奇落幕",
+          "y": 1718
+        },
+        {
+          "d": "惨烈登陆换来的太平洋反攻经验。",
+          "t": "美军在塔拉瓦血战，太平洋跳岛战术推进",
+          "y": 1943
+        },
+        {
+          "d": "美国现代史最震撼的政治刺杀。",
+          "t": "美国总统肯尼迪在达拉斯遇刺，震惊世界",
+          "y": 1963
+        }
+      ],
+      "1123": [
+        {
+          "d": "体育被政治利用的著名案例。",
+          "t": "柏林奥运会闭幕，纳粹宣传的高光",
+          "y": 1936
+        },
+        {
+          "d": "中国重返国际社会，外交格局生变。",
+          "t": "中华人民共和国恢复联合国合法席位",
+          "y": 1971
+        }
+      ],
+      "1124": [
+        {
+          "d": "改写人类对生命起源的认知。",
+          "t": "达尔文《物种起源》正式出版，进化论问世",
+          "y": 1859
+        },
+        {
+          "d": "越战走向谈判桌的苗头。",
+          "t": "越南和平谈判的初步接触",
+          "y": 1963
+        }
+      ],
+      "1125": [
+        {
+          "d": "时空观革命，现代宇宙学基石。",
+          "t": "爱因斯坦提出广义相对论",
+          "y": 1915
+        },
+        {
+          "d": "英国核武起步，南半球再起波澜。",
+          "t": "英国在澳大利亚蒙特贝洛岛试爆首颗核装置",
+          "y": 1952
+        }
+      ],
+      "1126": [
+        {
+          "d": "巴以问题的历史根源之一。",
+          "t": "英国宣布托管巴勒斯坦，中东格局埋下伏笔",
+          "y": 1922
+        },
+        {
+          "d": "世界最大民主国之一立法定型。",
+          "t": "印度宪法通过，共和国体制确立",
+          "y": 1949
+        }
+      ],
+      "1127": [
+        {
+          "d": "人类智慧的最高奖励由此而来。",
+          "t": "瑞典化学家诺贝尔逝世，诺贝尔奖由此设立",
+          "y": 1895
+        },
+        {
+          "d": "国际冲突调停有了实操机制。",
+          "t": "联合国维和部队首次大规模部署",
+          "y": 1978
+        }
+      ],
+      "1128": [
+        {
+          "d": "首次环球航行关键一程，世界地图补全。",
+          "t": "麦哲伦船队穿越后来以其命名的海峡",
+          "y": 1520
+        },
+        {
+          "d": "二战北非盟军转守为攻。",
+          "t": "北非战场英军反攻",
+          "y": 1942
+        }
+      ],
+      "1129": [
+        {
+          "d": "国际争端和平解决理念萌芽。",
+          "t": "海牙和平会议，国际仲裁的早期尝试",
+          "y": 1899
+        },
+        {
+          "d": "二战同盟统一指挥的尝试。",
+          "t": "阿尔及尔会议，盟国协调对德战略",
+          "y": 1944
+        }
+      ],
+      "1130": [
+        {
+          "d": "美国独立战争的收官谈判。",
+          "t": "英美停战谈判，独立战争接近尾声",
+          "y": 1782
+        },
+        {
+          "d": "一战后的海军军备限制努力。",
+          "t": "伦敦海军条约签署",
+          "y": 1936
+        }
+      ],
+      "1201": [
+        {
+          "d": "北欧小国摆脱殖民，走向独立。",
+          "t": "冰岛成为独立王国",
+          "y": 1918
+        },
+        {
+          "d": "一位黑人女性拒让座，点燃美国非暴力民权运动。",
+          "t": " Rosa Parks 拒让座，蒙哥马利公车抵制运动点燃民权火",
+          "y": 1955
+        }
+      ],
+      "1202": [
+        {
+          "d": "欧洲人探索北美西海岸的足迹。",
+          "t": "西班牙探险家抵达太平洋西北",
+          "y": 1804
+        },
+        {
+          "d": "登月样本推动月球科学进步。",
+          "t": "阿波罗15号之后的月球科学分析",
+          "y": 1971
+        }
+      ],
+      "1203": [
+        {
+          "d": "美国中西部版图完善。",
+          "t": "伊利诺伊成为美国州",
+          "y": 1818
+        },
+        {
+          "d": "迟来的正义，原住民地位获承认。",
+          "t": "澳大利亚公投承认原住民公民权",
+          "y": 1967
+        }
+      ],
+      "1204": [
+        {
+          "d": "北美殖民地扩张的侧面。",
+          "t": "英国在美洲的殖民拓边",
+          "y": 1586
+        },
+        {
+          "d": "核能走向民用与管制框架。",
+          "t": "美国参议院通过原子能法案",
+          "y": 1954
+        }
+      ],
+      "1205": [
+        {
+          "d": "宗教裁判所权力的宗教背书。",
+          "t": "教皇批准西班牙对异教徒的裁判",
+          "y": 1484
+        },
+        {
+          "d": "核武竞赛持续升级。",
+          "t": "首颗氢弹构想后的试验",
+          "y": 1952
+        }
+      ],
+      "1206": [
+        {
+          "d": "美国建国记忆的永久地标。",
+          "t": "华盛顿纪念碑落成",
+          "y": 1877
+        },
+        {
+          "d": "美国全面卷入一战。",
+          "t": "美国加入第一次世界大战后首次大规模征兵",
+          "y": 1917
+        }
+      ],
+      "1207": [
+        {
+          "d": "宪法生效的第一步，新政府启航。",
+          "t": "特拉华率先批准美国宪法",
+          "y": 1787
+        },
+        {
+          "d": "美国放弃孤立主义，二战全面全球化。",
+          "t": "珍珠港事件，美国卷入第二次世界大战",
+          "y": 1941
+        }
+      ],
+      "1208": [
+        {
+          "d": "现代护理制度由此奠基。",
+          "t": "在克里米亚战争中，南丁格尔的护理改革",
+          "y": 1854
+        },
+        {
+          "d": "英国与欧共体磨合的写照。",
+          "t": "英国与欧洲共同体的预算争端",
+          "y": 1980
+        },
+        {
+          "d": "一代音乐人骤然落幕。",
+          "t": "披头士成员约翰·列侬在纽约遇刺",
+          "y": 1980
+        }
+      ],
+      "1209": [
+        {
+          "d": "列强瓜分非洲的一例。",
+          "t": "法国与西班牙划分摩洛哥势力范围",
+          "y": 1905
+        },
+        {
+          "d": "西班牙共和尝试，内战前奏。",
+          "t": "西班牙第二共和国成立",
+          "y": 1931
+        }
+      ],
+      "1210": [
+        {
+          "d": "人类最高荣誉之一登场。",
+          "t": "诺贝尔奖首次颁发，表彰为人类作出卓越贡献者",
+          "y": 1901
+        },
+        {
+          "d": "普世人权标准的里程碑。",
+          "t": "联合国通过《世界人权宣言》",
+          "y": 1948
+        }
+      ],
+      "1211": [
+        {
+          "d": "英国王室现代史著名插曲。",
+          "t": "爱德华八世退位，不爱江山爱美人",
+          "y": 1936
+        },
+        {
+          "d": "战争规模扩至全球。",
+          "t": "德意对美宣战，二战成为全球战争",
+          "y": 1941
+        }
+      ],
+      "1212": [
+        {
+          "d": "十九世纪远洋探险归来的寻常记录。",
+          "t": "约瑟夫·海耶斯率领的探险队归国",
+          "y": 1870
+        },
+        {
+          "d": "远距离即时通信成为现实。",
+          "t": "古列尔莫·马可尼完成首次跨大西洋无线电传输",
+          "y": 1901
+        }
+      ],
+      "1213": [
+        {
+          "d": "英国海上崛起，环球远征启航。",
+          "t": "德雷克的环球远征舰队启航",
+          "y": 1577
+        },
+        {
+          "d": "二战中最惨痛的暴行之一，须被铭记。",
+          "t": "南京大屠杀开始，惨绝人寰",
+          "y": 1937
+        }
+      ],
+      "1214": [
+        {
+          "d": "美国国父长眠，共和制度延续。",
+          "t": "乔治·华盛顿逝世，国父长眠",
+          "y": 1799
+        },
+        {
+          "d": "人类首次抵达地球最南端。",
+          "t": "阿蒙森率队抵达南极点，人类首次站在地球最南端",
+          "y": 1911
+        }
+      ],
+      "1215": [
+        {
+          "d": "美国公民自由的法律基石。",
+          "t": "美国权利法案正式生效",
+          "y": 1791
+        },
+        {
+          "d": "太平洋战场日本海军主力被重创。",
+          "t": "美军在莱特湾海战重创日本联合舰队",
+          "y": 1944
+        }
+      ],
+      "1216": [
+        {
+          "d": "北美抗税升级，独立情绪高涨。",
+          "t": "波士顿倾茶事件后的抵制升级",
+          "y": 1773
+        },
+        {
+          "d": "意大利殖民扩张的一页。",
+          "t": "意大利在厄立特里亚的殖民战争",
+          "y": 1899
+        }
+      ],
+      "1217": [
+        {
+          "d": "美国建国初期的治理框架。",
+          "t": "大陆会议通过《联邦条例》",
+          "y": 1777
+        },
+        {
+          "d": "人类首次动力飞行，航空时代开端。",
+          "t": "莱特兄弟首次动力飞行成功，人类飞天梦成真",
+          "y": 1903
+        }
+      ],
+      "1218": [
+        {
+          "d": "美国法律上废除奴隶制。",
+          "t": "第十三届宪法修正案生效，美国废除奴隶制",
+          "y": 1865
+        },
+        {
+          "d": "一战残酷拉锯的缩影。",
+          "t": "一战西线的消耗战继续",
+          "y": 1916
+        }
+      ],
+      "1219": [
+        {
+          "d": "狄更斯让圣诞节多了温情与善意。",
+          "t": "《圣诞颂歌》出版，狄更斯笔下的温情圣诞",
+          "y": 1843
+        },
+        {
+          "d": "美国政治极化下的一场宪政风波。",
+          "t": "美国众议院弹劾克林顿",
+          "y": 1998
+        }
+      ],
+      "1221": [
+        {
+          "d": "清教徒建立新英格兰殖民地的起点。",
+          "t": "五月花号抵达科德角，清教徒建立殖民地",
+          "y": 1620
+        }
+      ],
+      "1222": [
+        {
+          "d": "德军西线最后一次大规模反扑。",
+          "t": "德军在阿登反扑，突出部战役",
+          "y": 1944
+        },
+        {
+          "d": "东欧剧变中独裁政权倒台。",
+          "t": "罗马尼亚齐奥塞斯库政权被推翻",
+          "y": 1989
+        }
+      ],
+      "1223": [
+        {
+          "d": "艺术天才在孤独中燃烧的创作高峰。",
+          "t": "凡·高在阿尔勒的疯狂创作期",
+          "y": 1888
+        },
+        {
+          "d": "英国政治走向更广义的代表制。",
+          "t": "英国议会改革推进",
+          "y": 1913
+        }
+      ],
+      "1224": [
+        {
+          "d": "现代圣诞歌唱传统的由来。",
+          "t": "圣诞颂歌传统的复兴",
+          "y": 1814
+        },
+        {
+          "d": "这首圣诞颂歌传唱至今。",
+          "t": "《平安夜》在奥地利小教堂首演",
+          "y": 1818
+        }
+      ],
+      "1225": [
+        {
+          "d": "欧洲中世纪帝国的巅峰。",
+          "t": "查理大帝在罗马加冕，法兰克帝国鼎盛",
+          "y": 800
+        },
+        {
+          "d": "诺曼王朝在英格兰确立。",
+          "t": "征服者威廉在圣诞节加冕英格兰国王",
+          "y": 1066
+        }
+      ],
+      "1226": [
+        {
+          "d": "中国现代史的关键人物登场。",
+          "t": "毛泽东诞生，中国现代史的关键人物",
+          "y": 1893
+        },
+        {
+          "d": "史上最致命海啸之一。",
+          "t": "印度洋大地震引发海啸，数十国受灾",
+          "y": 2004
+        }
+      ],
+      "1227": [
+        {
+          "d": "环球考察催生进化论思想。",
+          "t": "达尔文乘小猎犬号启航，环球考察启程",
+          "y": 1831
+        },
+        {
+          "d": "战后国际货币体系的核心机构。",
+          "t": "国际货币基金组织成立",
+          "y": 1945
+        }
+      ],
+      "1228": [
+        {
+          "d": "印度民族独立运动的核心组织。",
+          "t": "印度国民大会党成立",
+          "y": 1885
+        },
+        {
+          "d": "近代中国思想变革的酝酿期。",
+          "t": "新文化运动前夕的思想孕育",
+          "y": 1895
+        }
+      ],
+      "1229": [
+        {
+          "d": "北美原住民悲歌的终章。",
+          "t": "伤膝河大屠杀，北美原住民悲剧的终章",
+          "y": 1890
+        },
+        {
+          "d": "东亚地缘格局变动的一笔。",
+          "t": "蒙古宣布独立",
+          "y": 1911
+        }
+      ],
+      "1231": [
+        {
+          "d": "人类首次绕月，遥望地球升起。",
+          "t": "NASA 完成首次载人绕月（阿波罗8号）",
+          "y": 1968
+        },
+        {
+          "d": "欧洲统一货币正式走上历史舞台。",
+          "t": "欧元正式启动，欧洲货币一体化迈出关键一步",
+          "y": 1999
+        }
+      ]
+    },
+    "note": "全球视角「历史上的今天」精选数据集：收录真正重要、有趣、日期可确证的世界事件（科学/探索/文化/体育/人类里程碑），每条配一句话解释；以质量为核心，不硬凑数量。",
+    "source": "curated-world-history"
+  }
+}

@@ -16,8 +16,6 @@ node_modules/
 # 站点相关已迁至 diuci/k12-site，本仓不再包含站点代码。
 # 以下为迁出前遗留在本地的旧站点文件，仅作本地备份，不入库。
 site/
-package.json
-package-lock.json
 tools/build-site.py
 # .github/ 先前也在这条里，结果本仓的 CI 被挡在仓外：GitHub 上最后一次跑的是 2026-10-03 的旧 Pages 流程，
 # 四十来步的护栏只活在一台机器的 .ps1 里。本仓是所有站点的唯一事实源，CI 必须入库。
