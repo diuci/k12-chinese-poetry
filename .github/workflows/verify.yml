@@ -100,6 +100,7 @@ jobs:
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git diff --stat
+            git diff -- data/source-check.json docs/source-check.md data/lexicon-checksums.json
             git status --porcelain
             echo '链条重算改了文件：提交进去的产物不是链条跑出来的。先本地重跑、提交，再推。'
             exit 1

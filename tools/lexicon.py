@@ -72,7 +72,8 @@ def build(root=ROOT):
     out.write_text(text, encoding='utf-8')
     sums = {}
     for file in sorted(lexicon.glob('*.md')):
-        sums[file.name] = hashlib.sha256(file.read_bytes()).hexdigest()
+        normalized = file.read_bytes().replace(b'\r\n', b'\n')
+        sums[file.name] = hashlib.sha256(normalized).hexdigest()
     (root / 'data' / 'lexicon-checksums.json').write_text(json.dumps(sums, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     return payload
 
@@ -98,7 +99,13 @@ def selftest():
         for name, ident, data in [('polyphones', 'p', poly), ('t2s', 't', t2s)]:
             (root / f'lexicon/{name}.md').write_text(f'---\nid: {ident}\nsource: test\n---\n\n# {name}\n\n```json\n{json.dumps(data, ensure_ascii=False)}\n```\n', encoding='utf-8')
         first = build(root)
+        sums_path = root / 'data' / 'lexicon-checksums.json'
+        lf_sums = sums_path.read_text(encoding='utf-8')
+        idioms_path = root / 'lexicon' / 'idioms.md'
+        idioms_path.write_bytes(idioms_path.read_bytes().replace(b'\r\n', b'\n').replace(b'\n', b'\r\n'))
         second = check(root)
+        if sums_path.read_text(encoding='utf-8') != lf_sums:
+            raise ValueError('自检失败：CRLF 改变了校验和')
         if first != second or first['counts'] != EXPECTED:
             raise ValueError('自检失败')
     print('[lexicon] 自检通过')
