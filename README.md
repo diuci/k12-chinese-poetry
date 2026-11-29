@@ -218,8 +218,8 @@ copyright: { text: public-domain, annotations: cc-by-4.0 }
 | 项目 | 说明 |
 |------|------|
 | [k12.diuci.com](https://k12.diuci.com) | 学习站点（[diuci/k12-site](https://github.com/diuci/k12-site)） |
-| [diuci.com](https://diuci.com) | 《丢词大作战》——用涂地射击玩诗词的 4v4 游戏 |
-| `inkwave-main` | 游戏主仓库，消费本仓 `data/poems.json` |
+| [play.diuci.com](https://play.diuci.com) | 游戏乐园，首个游戏为《遗失月冕：甲骨突围》 |
+| `play-site` | 游戏分站，使用统一核心外壳并消费甲骨文字形数据 |
 
 ## 许可
 
