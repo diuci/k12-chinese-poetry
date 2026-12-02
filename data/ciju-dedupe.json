@@ -2,8 +2,8 @@
   "after": {
     "authorProfiles": 492,
     "groups": 12,
-    "moods": 122,
-    "pieces": 11340,
+    "moods": 120,
+    "pieces": 7910,
     "places": 178,
     "scenes": 272,
     "works": 3049
@@ -11,8 +11,8 @@
   "before": {
     "authorProfiles": 492,
     "groups": 12,
-    "moods": 123,
-    "pieces": 11392,
+    "moods": 121,
+    "pieces": 7961,
     "places": 178,
     "scenes": 272,
     "works": 3049
@@ -468,27 +468,13 @@
       "reason": "同一契诃夫俄文原句的两种中译，保留“才能”主条并合并读书与打坐场景"
     },
     {
-      "alias": "c9rztd",
-      "primary": "1logo5u",
-      "reason": "同一现代穿搭句的近似改写，保留语气更完整的主条"
-    },
-    {
       "alias": "1f8ft8p",
       "primary": "exjt9p",
       "reason": "“万事开头难”的扩写与短句同义，保留信息更完整的扩写版"
     }
   ],
-  "recommendationExcluded": [
-    {
-      "id": "dailns",
-      "reason": "“每一天都是新的开始”过于泛化，保留检索但不再进入今日与随机推荐"
-    },
-    {
-      "id": "1u37jxv",
-      "reason": "“人生苦短，来日方长”语义方向含混，保留检索但不再进入今日与随机推荐"
-    }
-  ],
-  "removedPieces": 52,
+  "recommendationExcluded": [],
+  "removedPieces": 51,
   "rulesVersion": 1,
   "schemaVersion": 1,
   "tagMerges": [

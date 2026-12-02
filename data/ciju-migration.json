@@ -1,31 +1,31 @@
 {
   "baseline": {
     "composition": {
-      "classic": 6069,
-      "modern": 4113,
-      "world": 1210
+      "classic": 6009,
+      "modern": 753,
+      "world": 1199
     },
     "counts": {
       "authorProfiles": 492,
-      "authors": 1114,
+      "authors": 1112,
       "groups": 12,
-      "moods": 123,
-      "pieces": 11392,
+      "moods": 121,
+      "pieces": 7961,
       "places": 178,
       "scenes": 272,
       "works": 3049
     },
     "dedupedComposition": {
-      "classic": 6028,
-      "modern": 4105,
-      "world": 1207
+      "classic": 5968,
+      "modern": 746,
+      "world": 1196
     },
     "dedupedCounts": {
       "authorProfiles": 492,
-      "authors": 1114,
+      "authors": 1112,
       "groups": 12,
-      "moods": 122,
-      "pieces": 11340,
+      "moods": 120,
+      "pieces": 7910,
       "places": 178,
       "scenes": 272,
       "works": 3049
@@ -33,18 +33,18 @@
     "dedupedQuality": {
       "noNote": 0,
       "noScene": 0,
-      "noTranslation": 64,
-      "noWork": 3582,
-      "thinScenes20": 17,
-      "worldNoOriginal": 215
+      "noTranslation": 62,
+      "noWork": 316,
+      "thinScenes20": 117,
+      "worldNoOriginal": 207
     },
     "quality": {
       "noNote": 0,
       "noScene": 0,
-      "noTranslation": 75,
-      "noWork": 3583,
-      "thinScenes20": 17,
-      "worldNoOriginal": 217
+      "noTranslation": 73,
+      "noWork": 316,
+      "thinScenes20": 117,
+      "worldNoOriginal": 209
     }
   },
   "excluded": [
@@ -113,7 +113,7 @@
     "workTexts": false
   },
   "rights": {
-    "piecesLicenseNull": 11340,
+    "piecesLicenseNull": 7910,
     "publicDomainDeclarations": 0,
     "rule": "不按 classical origin 或朝代推定公有领域；近现代/外国/古典一律保留未核验状态，声明公有领域须逐条证据"
   },
@@ -130,8 +130,8 @@
     "sheetRows": {
       "authorProfiles": 492,
       "groups": 12,
-      "moods": 123,
-      "pieces": 11392,
+      "moods": 121,
+      "pieces": 7961,
       "places": 178,
       "scenes": 272,
       "works": 3049

@@ -43,22 +43,22 @@ CONTENT_VERSION = 'ciju-md-v2-dedupe'
 SCHEMA_VERSION = 1
 
 EXPECTED = {
-    'pieces': 11392, 'scenes': 272, 'moods': 123, 'places': 178,
-    'authors': 1114, 'works': 3049, 'authorProfiles': 492, 'groups': 12,
+    'pieces': 7961, 'scenes': 272, 'moods': 121, 'places': 178,
+    'authors': 1112, 'works': 3049, 'authorProfiles': 492, 'groups': 12,
 }
-EXPECTED_COMPOSITION = {'classic': 6069, 'modern': 4113, 'world': 1210}
+EXPECTED_COMPOSITION = {'classic': 6009, 'modern': 753, 'world': 1199}
 EXPECTED_QUALITY = {
-    'noTranslation': 75, 'noNote': 0, 'noScene': 0,
-    'noWork': 3583, 'worldNoOriginal': 217, 'thinScenes20': 17,
+    'noTranslation': 73, 'noNote': 0, 'noScene': 0,
+    'noWork': 316, 'worldNoOriginal': 209, 'thinScenes20': 117,
 }
 EXPECTED_DEDUPED = {
-    'pieces': 11340, 'scenes': 272, 'moods': 122, 'places': 178,
-    'authors': 1114, 'works': 3049, 'authorProfiles': 492, 'groups': 12,
+    'pieces': 7910, 'scenes': 272, 'moods': 120, 'places': 178,
+    'authors': 1112, 'works': 3049, 'authorProfiles': 492, 'groups': 12,
 }
-EXPECTED_DEDUPED_COMPOSITION = {'classic': 6028, 'modern': 4105, 'world': 1207}
+EXPECTED_DEDUPED_COMPOSITION = {'classic': 5968, 'modern': 746, 'world': 1196}
 EXPECTED_DEDUPED_QUALITY = {
-    'noTranslation': 64, 'noNote': 0, 'noScene': 0,
-    'noWork': 3582, 'worldNoOriginal': 215, 'thinScenes20': 17,
+    'noTranslation': 62, 'noNote': 0, 'noScene': 0,
+    'noWork': 316, 'worldNoOriginal': 207, 'thinScenes20': 117,
 }
 
 # 与 ciju-site/build/util.mjs 的归一口径一致；复制后迁移工具不依赖站点仓。
