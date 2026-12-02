@@ -169,6 +169,15 @@ def split_line_punct(s):
     return s.strip()
 
 
+# 《论语》每章末尾的（《学而》）一类注记是章节名，不是诗句。
+# 它只在供显示/拆句的 linesPunct 里剔除；正文原文、注释、台账一律不动。
+CHAPTER_NOTE = re.compile(r'（《[^》]+》）\s*$')
+
+
+def drop_chapter_note(s):
+    return CHAPTER_NOTE.sub('', s).strip()
+
+
 def body_section_names(body):
     """篇目文件里的 H2 小节名列表。
 
@@ -297,9 +306,9 @@ def build_record(md_path, fm, body):
         'textbooks': scalar(fm, 'textbooks', ['统编']) or ['统编'],
         'textbookStatus': scalar(fm, 'textbookStatus'),
         'lines': lines,
-        'linesPunct': [split_line_punct(x) for x in poem_lines],
+        'linesPunct': [split_line_punct(drop_chapter_note(x)) for x in poem_lines],
         'fullLines': full_lines,
-        'fullLinesPunct': [split_line_punct(x) for x in full_body],
+        'fullLinesPunct': [split_line_punct(drop_chapter_note(x)) for x in full_body],
         'pairs': pairs,
         'syllables': syllables,
         'render_split': render_split,
